@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shabeeh · شبيه</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday safety tool: calm, exact, a little forensic
+   IDEA a document-examiner's loupe: the link laid out letter by letter like a forged signature under inspection
+   PICTURE the pasted link split into big character tiles, impostor letters lit red and named, over a 0-100 risk scale
+   COLOUR navy ground in both themes, white ink, weather-scale accents teal -> yellow -> red for risk
+   TYPE Readex Pro (Arabic + Latin) for everything, IBM Plex Mono for Latin letters in the tiles
+   LAYOUT title + input across the top, verdict card beneath at full width; phone: title, input, verdict, tiles, reasons */
+:root{color-scheme:dark;--bg:#0b1433;--panel:#121c45;--panel2:#18245a;--line:#2a3973;--ink:#f2f4ff;--mute:#aab4dc;--safe:#4fc1c6;--low:#f7e463;--mid:#f29a3a;--high:#e8452c;--blue:#3b4fd8}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.6 "Readex Pro",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(4vw,16px)}
+header{padding:clamp(28px,5vw,56px) 0 18px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 16px;align-items:start}
+#lang{background:var(--panel2);color:var(--ink);border:1px solid var(--line);padding:0 16px;font-weight:600}
+#lang:hover{border-color:var(--safe)}
+[dir=ltr] #add{direction:ltr;text-align:left}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.05;margin:0 0 10px;font-weight:700;letter-spacing:-.01em}
+h1 small{font-size:.42em;font-weight:400;color:var(--mute);margin-inline-start:10px}
+.lede{margin:0;color:var(--mute);max-width:60ch;font-size:17px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+#q{width:100%;min-height:96px;resize:vertical;font:16px/1.6 "Readex Pro",sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;unicode-bidi:plaintext}
+#q:focus,button:focus-visible,input:focus{outline:2px solid var(--safe);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+button{font:600 16px "Readex Pro",sans-serif;min-height:44px;border-radius:10px;border:0;cursor:pointer}
+.go{background:var(--safe);color:#08112c;padding:0 26px}
+.go:hover{background:#6fd6da}
+.chip{background:var(--panel2);color:var(--ink);border:1px solid var(--line);padding:0 14px;font-weight:400;font-size:14px;min-height:38px}
+.chip:hover{border-color:var(--safe)}
+.hint{font-size:13px;color:var(--mute)}
+#out{margin:22px 0 10px;display:grid;gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.verdict{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 22px;align-items:center;padding:20px 22px;border-bottom:1px solid var(--line)}
+.score{font-size:clamp(52px,9vw,76px);font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+.score small{font-size:.3em;color:var(--mute);font-weight:400}
+.lvl{font-size:clamp(22px,3.4vw,30px);font-weight:700;line-height:1.2;margin:0}
+.tgt{margin:4px 0 0;color:var(--mute)}
+.tgt b{color:var(--ink);unicode-bidi:isolate}
+.scale{grid-column:1/-1;position:relative;height:12px;border-radius:6px;margin:14px 0 6px;background:linear-gradient(to right,var(--safe),var(--low) 45%,var(--mid) 65%,var(--high))}
+[dir=rtl] .scale{background:linear-gradient(to left,var(--safe),var(--low) 45%,var(--mid) 65%,var(--high))}
+.scale i{position:absolute;top:-6px;width:4px;height:24px;border-radius:2px;background:var(--ink);box-shadow:0 0 0 3px var(--bg);transition:inset-inline-start .5s ease}
+.ticks{grid-column:1/-1;display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
+.lens{padding:22px;background:var(--panel2);border-bottom:1px solid var(--line)}
+.lens h3,.why h3{margin:0 0 12px;font-size:15px;font-weight:600;color:var(--mute)}
+.tiles{display:flex;flex-wrap:wrap;gap:6px;align-items:flex-start}
+.lab{display:flex;gap:6px;flex-wrap:wrap;flex-shrink:0;max-width:100%}
+.t{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:40px}
+.t b{display:grid;place-items:center;min-width:40px;height:52px;padding:0 6px;border-radius:8px;background:var(--bg);border:1px solid var(--line);font:500 28px "IBM Plex Mono","Readex Pro",monospace}
+.t span{unicode-bidi:plaintext;width:0;display:flex;justify-content:center;white-space:nowrap;font-size:12px;line-height:1.2;color:var(--mute)}
+.tiles{row-gap:26px;padding-bottom:4px}
+.t.bad b{border-color:var(--high);background:color-mix(in srgb,var(--high) 22%,var(--bg));color:#fff}
+.t.bad span{color:#ff9d8a}
+.t.warn b{border-color:var(--low);background:color-mix(in srgb,var(--low) 14%,var(--bg))}
+.t.warn span{color:var(--low)}
+.t.dot b{background:none;border:0;min-width:14px;padding:0;color:var(--mute)}
+.real{margin:14px 0 0;font-size:14px;color:var(--mute)}
+.real code{color:var(--ink);font:500 15px "IBM Plex Mono",monospace;overflow-wrap:anywhere;unicode-bidi:isolate}
+.why{padding:20px 22px}
+.why ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.why li{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:12px;align-items:baseline}
+.pts{font-weight:700;font-variant-numeric:tabular-nums;color:var(--mid);white-space:nowrap;text-align:center;background:var(--bg);border-radius:6px;padding:2px 0}
+.why li strong{display:block;font-weight:600}
+.why li em{font-style:normal;color:var(--mute);font-size:15px;overflow-wrap:anywhere}
+.ok{padding:20px 22px;color:var(--mute)}
+.note{font-size:13px;color:var(--mute);margin:0}
+section{padding:34px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(24px,3.4vw,32px);line-height:1.15;margin:0 0 18px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.steps p{margin:6px 0 0;color:var(--mute);font-size:15px}
+.steps h3{margin:0;font-size:18px}
+.demo{font:500 20px "IBM Plex Mono","Readex Pro",monospace;margin-top:10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.demo s{text-decoration:none;color:#ff9d8a}
+.plist{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.plist span{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:4px 10px;font-size:14px;unicode-bidi:isolate}
+.plist span.mine{border-color:var(--safe)}
+#add{font:16px "Readex Pro",sans-serif;min-height:44px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);flex:1 1 220px;direction:ltr;text-align:right}
+footer{padding:26px 0 40px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer p{margin:0 0 6px}
+@media(max-width:720px){.steps{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.verdict{grid-template-columns:minmax(0,1fr)}.lab{gap:3px}.tiles{gap:3px;row-gap:24px}.t,.t b{min-width:26px}.t b{height:40px;padding:0 2px;font-size:18px;border-radius:6px}.t.dot,.t.dot b{min-width:10px}.lens,.why,.verdict{padding:16px}}
+@media(prefers-reduced-motion:reduce){.scale i{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div>
+    <h1><span data-t="name"></span> <small data-t="alt"></small></h1>
+    <p class="lede" data-t="lede"></p>
+  </div>
+  <button id="lang" lang="en">English</button>
+</header>
+
+<div class="box">
+  <label for="q" class="hint" data-t="label"></label>
+  <textarea id="q" spellcheck="false"></textarea>
+  <div class="row">
+    <button class="go" id="go" data-t="go"></button>
+    <span class="hint" data-t="examples"></span>
+    <button class="chip" data-ex="https://xn--pple-43d.com/login" data-t="ex1"></button>
+    <button class="chip" data-ex="الراجحی.السعودية" data-t="ex2"></button>
+    <button class="chip" data-ex="pay&#8203;pal.com" data-t="ex3"></button>
+    <button class="chip" data-ex="https://paypal.com@secure-login.xyz" data-t="ex4"></button>
+    <button class="chip" data-ex="absher-update.net" data-t="ex5"></button>
+  </div>
+</div>
+
+<div id="out" aria-live="polite"></div>
+<p class="note" id="sample" data-t="sample"></p>
+
+<section>
+  <h2 data-t="howTitle"></h2>
+  <div class="steps">
+    <div><h3 data-t="s1h"></h3><p data-t="s1p"></p></div>
+    <div><h3 data-t="s2h"></h3><p data-t="s2p"></p>
+      <div class="demo" dir="rtl"><span>الراجح<s>ى</s></span><span>←</span><span>الراجحي</span></div>
+      <div class="demo" dir="ltr"><span>payp<s>a</s>1</span><span>→</span><span>paypal</span></div></div>
+    <div><h3 data-t="s3h"></h3><p data-t="s3p"></p></div>
+  </div>
+</section>
+
+<section>
+  <h2 data-t="protTitle"></h2>
+  <p class="note" data-t="protNote"></p>
+  <div class="plist" id="plist"></div>
+  <div class="row"><input id="add" placeholder="example.com.sa"><button class="chip" id="addBtn" data-t="add"></button><button class="chip" id="resetBtn" data-t="reset"></button></div>
+</section>
+
+<footer>
+  <p data-t="f1"></p>
+  <p data-t="f2"></p>
+  <p data-t="f3"></p>
+</footer>
+</div>
+
+<script>
+// Shabeeh detection engine - JavaScript port of shabeeh/detector.py (v0.4)
+// Runs entirely in the browser: nothing is sent anywhere.
+const Shabeeh = (() => {
+  const LATIN = {"а":"a","в":"b","е":"e","ё":"e","һ":"h","і":"i","ї":"i","ј":"j","к":"k","м":"m","н":"h","о":"o","р":"p","с":"c","т":"t","у":"y","х":"x","ѕ":"s","ԁ":"d","ԛ":"q","ԝ":"w","ɡ":"g","ӏ":"l","ь":"b",
+    "α":"a","β":"b","ε":"e","η":"n","ι":"i","κ":"k","ν":"v","ο":"o","ρ":"p","τ":"t","υ":"u","χ":"x","ω":"w","γ":"y",
+    "ı":"i","ɩ":"i","ł":"l","ʟ":"l","ɑ":"a","ǝ":"e","ɛ":"e","ɵ":"o","ø":"o","ß":"b"};
+  const ASCII = {"0":"o","1":"l","i":"l","|":"l","3":"e","5":"s","@":"a","$":"s"};
+  const MULTI = [["rn","m"],["vv","w"],["cl","d"]];
+  const AR = {"ک":"ك","ڪ":"ك","ی":"ي","ى":"ي","ې":"ي","ۍ":"ي","ئ":"ي",
+    "ة":"ه","ھ":"ه","ہ":"ه","ە":"ه","أ":"ا","إ":"ا","آ":"ا","ٱ":"ا","ؤ":"و"};
+  const CHAR = {...LATIN, ...AR};
+  for (let i = 0; i < 10; i++) { CHAR[String.fromCharCode(0x660 + i)] = String(i); CHAR[String.fromCharCode(0x6F0 + i)] = String(i); }
+  const PERSIAN = new Set(["ک","ڪ","ی","ھ","ہ","ې","ۍ","ە"]);
+  const INVISIBLE = new Set(["​","‌","‍","⁠","﻿","­","‎","‏","؜"]);
+  const TATWEEL = "ـ";
+  const isDiacritic = c => { const p = c.codePointAt(0); return (p >= 0x64B && p <= 0x65F) || p === 0x670; };
+  const SUFFIXES = new Set(["com.sa","gov.sa","net.sa","org.sa","edu.sa","med.sa","sch.sa","co.ae","gov.ae","ac.ae","net.ae","org.ae","com.kw","gov.kw","edu.kw","com.qa","gov.qa","edu.qa","com.bh","gov.bh","com.om","gov.om","co.om","com.eg","gov.eg","com.jo","gov.jo","co.uk","org.uk","gov.uk","com.au","com.my","gov.my"]);
+  const KEYWORDS = ["login","signin","secure","security","update","verify","verification","account","support","help","service","billing","payment","pay","confirm","auth","wallet","refund","reward","gift","bonus","online","portal","app","customer","alert","unlock","track","delivery","تحديث","دخول","تسجيل","حساب","تفعيل","تحقق","دفع","خدمة","بنك"];
+  const SCRIPTS = [["LATIN",/\p{Script=Latin}/u],["CYRILLIC",/\p{Script=Cyrillic}/u],["GREEK",/\p{Script=Greek}/u],["ARABIC",/\p{Script=Arabic}/u],["HEBREW",/\p{Script=Hebrew}/u],["ARMENIAN",/\p{Script=Armenian}/u],["CJK",/\p{Script=Han}/u],["OTHER",/./u]];
+  const script = c => !/\p{L}/u.test(c) ? null : c === TATWEEL ? "ARABIC" : /\p{Script=Common}|\p{Script=Inherited}/u.test(c) ? null : SCRIPTS.find(([, r]) => r.test(c))[0];
+  const digitSystem = c => { const p = c.codePointAt(0); if (c >= "0" && c <= "9") return "ASCII"; if (p >= 0x660 && p <= 0x669) return "ARABIC-INDIC"; if (p >= 0x6F0 && p <= 0x6F9) return "PERSIAN"; return null; };
+
+  // RFC 3492 punycode decoder
+  function punyDecode(input) {
+    const base = 36, tMin = 1, tMax = 26, skew = 38, damp = 700;
+    const out = []; let n = 128, i = 0, bias = 72;
+    let b = input.lastIndexOf("-"); if (b < 0) b = 0;
+    for (let j = 0; j < b; j++) out.push(input.charCodeAt(j));
+    const adapt = (delta, num, first) => { let k = 0; delta = first ? Math.floor(delta / damp) : delta >> 1; delta += Math.floor(delta / num);
+      for (; delta > ((base - tMin) * tMax) >> 1; k += base) delta = Math.floor(delta / (base - tMin)); return k + Math.floor((base - tMin + 1) * delta / (delta + skew)); };
+    for (let idx = b > 0 ? b + 1 : 0; idx < input.length;) {
+      const oldi = i; let w = 1;
+      for (let k = base; ; k += base) {
+        if (idx >= input.length) throw new Error("bad punycode");
+        const c = input.charCodeAt(idx++);
+        const digit = c - 48 < 10 ? c - 22 : c - 65 < 26 ? c - 65 : c - 97 < 26 ? c - 97 : base;
+        if (digit >= base) throw new Error("bad punycode");
+        i += digit * w; const t = k <= bias ? tMin : k >= bias + tMax ? tMax : k - bias;
+        if (digit < t) break; w *= base - t;
+      }
+      bias = adapt(i - oldi, out.length + 1, oldi === 0); n += Math.floor(i / (out.length + 1)); i %= out.length + 1;
+      out.splice(i++, 0, n);
+    }
+    return String.fromCodePoint(...out);
+  }
+
+  // "https://paypal.com@evil.com" opens evil.com: the part before @ is ignored.
+  function userinfo(d) {
+    const auth = d.trim().replace(/^[a-z]+:\/\//i, "").split(/[\/?#]/)[0];
+    return auth.includes("@") ? auth.slice(0, auth.lastIndexOf("@")) : null;
+  }
+  function toUnicode(d) {
+    d = d.trim().toLowerCase().replace(/^[a-z]+:\/\//, "").split(/[\/?#]/)[0];
+    d = d.slice(d.lastIndexOf("@") + 1).replace(/:\d+$/, "").replace(/^\.+|\.+$/g, "");
+    return d.split(".").map(l => { if (l.startsWith("xn--")) { try { return punyDecode(l.slice(4)); } catch (e) { return l; } } return l; }).join(".");
+  }
+  function splitDomain(d) {
+    const L = d.split(".").filter(Boolean);
+    if (L.length >= 3 && SUFFIXES.has(L.slice(-2).join("."))) return { sub: L.slice(0, -3), core: L[L.length - 3], suffix: L.slice(-2).join(".") };
+    if (L.length >= 2) return { sub: L.slice(0, -2), core: L[L.length - 2], suffix: L[L.length - 1] };
+    return { sub: [], core: L[0] || "", suffix: "" };
+  }
+  const reg = p => p.suffix ? p.core + "." + p.suffix : p.core;
+  const stripInvisible = t => [...t].filter(c => !INVISIBLE.has(c) && c !== TATWEEL && !isDiacritic(c)).join("");
+  function skeleton(t) {
+    t = stripInvisible(t.normalize("NFKC").toLowerCase());
+    t = [...t].map(c => CHAR[c] ?? c).map(c => ASCII[c] ?? c).join("");
+    for (const [a, b] of MULTI) t = t.split(a).join(b);
+    return t.replace(/[-_]/g, "");
+  }
+  function editDistance(a, b) {
+    if (a === b) return 0; a = [...a]; b = [...b];
+    const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]);
+    for (let j = 0; j <= b.length; j++) d[0][j] = j;
+    for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) {
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] !== b[j - 1] ? 1 : 0));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+    }
+    return d[a.length][b.length];
+  }
+  const F = (kind, pts, info) => ({ kind, pts, info });
+
+  function structural(raw, dec) {
+    const out = [];
+    if (raw.toLowerCase().includes("xn--")) out.push(F("punycode", 10, { real: dec }));
+    const hidden = [...dec].filter(c => INVISIBLE.has(c)).map(c => "U+" + c.codePointAt(0).toString(16).toUpperCase().padStart(4, "0"));
+    if (hidden.length) out.push(F("invisible", 40, { codes: hidden }));
+    for (const label of dec.split(".")) {
+      const chars = [...label];
+      const scripts = new Set(chars.map(script).filter(Boolean));
+      if (scripts.size > 1) out.push(F("mixed-scripts", 35, { label, scripts: [...scripts] }));
+      const digits = new Set(chars.map(digitSystem).filter(Boolean));
+      if (digits.size > 1) out.push(F("mixed-digits", 25, { label }));
+      if (label.includes(TATWEEL)) out.push(F("tatweel", 15, { label }));
+      const pers = [...new Set(chars.filter(c => PERSIAN.has(c)))];
+      if (pers.length && scripts.has("ARABIC")) out.push(F("persian", 15, { label, chars: pers }));
+    }
+    return out;
+  }
+  function keywordBonus(text) {
+    const tokens = new Set(text.split(/[-_.\d]+/));
+    const hits = KEYWORDS.filter(k => tokens.has(k) || ([...k].length >= 5 && text.includes(k))).sort();
+    return [Math.min(15, 5 * hits.length), hits];
+  }
+  function matchTarget(c, p) {
+    const cs = skeleton(c.core), ps = skeleton(p.core); let best = null;
+    const keep = f => { if (!best || f.pts > best.pts) best = f; };
+    const plen = [...ps].length;
+    if (cs && cs === ps) {
+      if (c.core !== p.core) keep(F("homoglyph", 60, { fake: c.core, real: p.core }));
+      else if (c.suffix !== p.suffix) keep(F("tld-swap", 35, { real: reg(p), suffix: c.suffix }));
+    } else if (plen >= 5) {
+      const dist = editDistance(cs, ps);
+      if (dist === 1) keep(F("typosquat", 45, { fake: c.core, real: p.core, n: 1 }));
+      else if (dist === 2 && plen >= 8) keep(F("typosquat", 30, { fake: c.core, real: p.core, n: 2 }));
+    }
+    const tokens = new Set(c.core.split(/[-_]/).filter(Boolean).map(skeleton));
+    if (cs !== ps && plen >= 3 && (tokens.has(ps) || (plen >= 6 && cs.includes(ps)))) keep(F("combosquat", 35, { fake: c.core, real: p.core }));
+    if (plen >= 3 && c.sub.map(skeleton).includes(ps) && cs !== ps) keep(F("subdomain", 45, { real: p.core, host: reg(c) }));
+    return best;
+  }
+  const level = s => s >= 60 ? "HIGH" : s >= 30 ? "MEDIUM" : s > 0 ? "LOW" : "NONE";
+
+  function analyze(domain, protectedList, allow = []) {
+    const dec = toUnicode(domain);
+    const r = { domain, unicode: dec, score: 0, level: "NONE", target: null, official: false, findings: [] };
+    for (const p of [...protectedList, ...allow]) if (dec === p || dec.endsWith("." + p)) { r.official = true; r.target = p; return r; }
+    const findings = structural(domain, dec);
+    const fake = userinfo(domain);
+    let atBrand = null;
+    if (fake) {
+      const fu = toUnicode(fake);
+      atBrand = protectedList.find(p => fu === p || fu.endsWith("." + p)) || null;
+      findings.push(F("at-trick", atBrand ? 60 : 40, { fake, host: dec }));
+    }
+    const cand = splitDomain(dec); let best = null;
+    for (const p of protectedList) { const f = matchTarget(cand, splitDomain(p)); if (f && (!best || f.pts > best.pts)) { best = f; r.target = p; } }
+    if (best) {
+      const [bonus, words] = keywordBonus(dec);
+      if (best.kind === "combosquat" && !words.length) {
+        if ([...splitDomain(r.target).core].length <= 3) { best = null; r.target = null; } else best.pts = 25;
+      }
+      if (best) { findings.push(best); if (bonus) findings.push(F("keywords", bonus, { words })); }
+    }
+    if (atBrand && !best) r.target = atBrand;
+    if (!best && !atBrand) findings.forEach(f => f.pts = Math.floor(f.pts / 2));
+    r.findings = findings;
+    r.score = Math.min(100, findings.reduce((s, f) => s + f.pts, 0));
+    r.level = level(r.score);
+    return r;
+  }
+
+  // Pull every domain-looking token out of pasted text (an SMS, an email...)
+  function extract(text) {
+    const re = /(?:[a-z]+:\/\/)?(?:[^\s\/@]+@)?((?:[\p{L}\p{N}\p{M}​-‏⁠﻿­-]+\.)+[\p{L}\p{N}\p{M}-]{2,})/giu;
+    const found = [];
+    for (const m of text.matchAll(re)) { const d = m[0].replace(/[.\-]+$/, ""); if (!found.includes(d)) found.push(d); }
+    return found;
+  }
+  return { analyze, extract, toUnicode, skeleton, splitDomain, script, CHAR, ASCII, PERSIAN, INVISIBLE, TATWEEL };
+})();
+if (typeof module !== "undefined") module.exports = Shabeeh;
+
+</script>
+<script>
+{
+const BASE = ["paypal.com","apple.com","google.com","microsoft.com","amazon.com","netflix.com","alrajhibank.com.sa","emiratesnbd.com","nbk.com","kfh.com","qnb.com","absher.sa","stc.com.sa","etisalat.ae","du.ae","aramex.com","noon.com","الراجحي.السعودية"];
+const ALLOW = ["googleapis.com","googleusercontent.com","gstatic.com","amazonaws.com","cloudfront.net","paypalobjects.com","microsoftonline.com","icloud.com"];
+
+const I18N = {
+ ar: {
+  dir: "rtl", other: "English", otherLang: "en",
+  name: "شبيه", alt: "Shabeeh",
+  lede: "الصق رسالة أو رابط مشبوه، ونكشف لك إذا كان يقلد بنك أو جهة رسمية: حروف روسية متخفية، أو ى بدل ي، أو حرف مخفي ما ينشاف.",
+  label: "الرسالة أو الرابط", go: "افحص", examples: "أمثلة:",
+  ex1: "آبل بحرف روسي", ex2: "الراجحي بـ ی فارسية", ex3: "حرف مخفي", ex4: "خدعة @", ex5: "أبشر مزيف",
+  sample: "الرسالة المعروضة مثال للتجربة.",
+  sampleText: "عميلنا العزيز، تم إيقاف بطاقتك مؤقتاً. لتفعيلها حدّث بياناتك خلال 24 ساعة:\nhttps://xn--pple-43d.com/verify",
+  howTitle: "كيف يكشف شبيه الانتحال؟",
+  s1h: "يفك الترميز", s1p: "روابط تبدأ بـ xn-- تخفي شكلها الحقيقي. نحوّلها للحروف اللي بتشوفها فعلاً في المتصفح.",
+  s2h: "يبني الهيكل", s2p: "كل حرف يشبه غيره يتحول لحرف موحد. إذا تطابق الهيكل مع موقع رسمي، فالشكل واحد عند الإنسان.",
+  s3h: "يعطي نقاط", s3p: "حرف شبيه 60، حرف مخفي 40، خلط أبجديات 35، خطأ كتابي 45، كلمات طُعم مثل login و تحديث 5 لكل كلمة.",
+  protTitle: "المواقع المحمية", protNote: "يقارن شبيه أي رابط بهذي المواقع الرسمية. تقدر تضيف موقعك وينحفظ على جهازك.",
+  add: "أضف", reset: "رجّع القائمة الأصلية",
+  f1: "الفحص يصير على جهازك بالكامل، وما نرسل الرابط لأي مكان.",
+  f2: "النتيجة تحليل آلي. إذا ما طلع تحذير، ما يعني إن الرابط آمن أكيد، فتأكد دائماً من التطبيق الرسمي.",
+  f3: "شبيه مشروع مفتوح المصدر: محرك كشف بـ Python يراقب سجلات الشهادات، وهذي نسخته للمتصفح.",
+  empty: "الصق رسالة أو رابط فوق واضغط افحص.", nolink: "ما لقينا رابط في النص. تأكد إنه فيه نطاق مثل example.com.",
+  levels: {HIGH: "خطير: لا تفتحه", MEDIUM: "مشبوه: انتبه", LOW: "علامة بسيطة", NONE: "ما لقينا علامات انتحال", OFFICIAL: "موقع رسمي معروف"},
+  ticks: ["آمن", "انتباه", "مشبوه", "خطير"],
+  lens: "الرابط حرف حرف", why: "ليش؟", asReceived: "كما وصلك:",
+  belongs: t => `يتبع <b>${t}</b>`, imitates: t => `يقلد <b dir="auto">${t}</b>`, nomatch: "ما يشبه أي موقع في قائمة الحماية",
+  okOfficial: "هذا نطاق رسمي أو تابع له.", okNone: "ما لقينا حروف شبيهة ولا تقليد لموقع محمي. هذا ما يعني إنه آمن أكيد.",
+  scripts: {LATIN: "لاتيني", CYRILLIC: "روسي", GREEK: "يوناني", ARABIC: "عربي", HEBREW: "عبري", ARMENIAN: "أرمني", CJK: "صيني", OTHER: "أبجدية ثانية"},
+  and: " و ", sep: "، ",
+  tile: {hidden: "حرف مخفي", tatweel: "تطويل", persian: "فارسي", instead: c => `بدل ${c}`, looks: (a, m) => `${a} ≈ ${m}`},
+  find: {
+   "homoglyph": ["حروف شبيهة", i => `«${i.fake}» شكله مطابق لـ «${i.real}» بس حروفه مختلفة`],
+   "typosquat": ["خطأ كتابي مقصود", i => `«${i.fake}» يختلف عن «${i.real}» ${i.n === 1 ? "بحرف واحد" : "بحرفين"}`],
+   "tld-swap": ["امتداد مختلف", i => `نفس اسم ${i.real} بس ينتهي بـ .${i.suffix}`],
+   "combosquat": ["اسم العلامة مع كلمات زيادة", i => `يحط «${i.real}» داخل «${i.fake}»`],
+   "subdomain": ["الاسم في بداية الرابط فقط", i => `«${i.real}» مجرد بداية، والموقع الحقيقي هو ${i.host}`],
+   "at-trick": ["خدعة @", i => `كل شي قبل @ («${i.fake}») يتجاهله المتصفح، والرابط يفتح ${i.host}`],
+   "punycode": ["ترميز يخفي الشكل", i => `الرابط مكتوب بترميز xn-- وشكله الحقيقي ${i.real}`],
+   "invisible": ["حروف مخفية", i => `فيه ${i.codes.length} حرف ما ينشاف بالعين (${i.codes.join("، ")})`],
+   "mixed-scripts": ["خلط أبجديات", (i, L) => `«${i.label}» يخلط ${i.scripts.map(s => L.scripts[s] || s).join(" و ")}`],
+   "mixed-digits": ["خلط أرقام", i => `«${i.label}» يخلط أرقام عربية وفارسية متشابهة`],
+   "tatweel": ["تطويل", i => `«${i.label}» فيه تطويل (ـ) يغيّر الشكل بدون ما يغيّر الكلمة`],
+   "persian": ["حروف فارسية", i => `يستخدم ${i.chars.join(" ")} الفارسية بدل الحرف العربي`],
+   "keywords": ["كلمات طُعم", i => i.words.join("، ")]
+  }
+ },
+ en: {
+  dir: "ltr", other: "العربية", otherLang: "ar",
+  name: "Shabeeh", alt: "شبيه",
+  lede: "Paste a suspicious message or link and we'll tell you if it imitates a bank or a government service: hidden Cyrillic letters, Arabic look-alikes, or characters you can't see.",
+  label: "Message or link", go: "Check", examples: "Try:",
+  ex1: "Apple with a Cyrillic a", ex2: "Al Rajhi with Persian ی", ex3: "Invisible character", ex4: "The @ trick", ex5: "Fake Absher",
+  sample: "The message shown is a sample.",
+  sampleText: "Dear customer, your card has been temporarily suspended. Update your details within 24 hours:\nhttps://xn--pple-43d.com/verify",
+  howTitle: "How Shabeeh spots impersonation",
+  s1h: "Decode", s1p: "Links starting with xn-- hide their real shape. We turn them back into the letters your browser actually shows.",
+  s2h: "Build a skeleton", s2p: "Every look-alike character is folded into one canonical letter. If the skeleton matches an official site, a human sees the same thing.",
+  s3h: "Score", s3p: "Look-alike letters 60, invisible characters 40, mixed alphabets 35, typo 45, bait words such as login or verify 5 each.",
+  protTitle: "Protected sites", protNote: "Every link is compared with these official domains. Add your own; it is saved on this device only.",
+  add: "Add", reset: "Restore default list",
+  f1: "Everything runs on your device. The link is never sent anywhere.",
+  f2: "This is an automated check. No warning does not guarantee a link is safe: when in doubt, use the official app.",
+  f3: "Shabeeh is open source: a Python engine that watches Certificate Transparency logs, and this browser edition.",
+  empty: "Paste a message or link above and press Check.", nolink: "No link found in the text. Make sure it contains a domain like example.com.",
+  levels: {HIGH: "Dangerous: don't open it", MEDIUM: "Suspicious: be careful", LOW: "Minor warning sign", NONE: "No impersonation signs found", OFFICIAL: "Known official site"},
+  ticks: ["Safe", "Caution", "Suspicious", "Dangerous"],
+  lens: "The link, letter by letter", why: "Why?", asReceived: "As received:",
+  belongs: t => `Belongs to <b>${t}</b>`, imitates: t => `Imitates <b dir="auto">${t}</b>`, nomatch: "Doesn't resemble any protected site",
+  okOfficial: "This is an official domain or one of its subdomains.", okNone: "No look-alike letters or imitation of a protected site. That alone doesn't prove it is safe.",
+  scripts: {LATIN: "Latin", CYRILLIC: "Cyrillic", GREEK: "Greek", ARABIC: "Arabic", HEBREW: "Hebrew", ARMENIAN: "Armenian", CJK: "Chinese", OTHER: "other script"},
+  and: " and ", sep: ", ",
+  tile: {hidden: "invisible", tatweel: "tatweel", persian: "Persian", instead: c => `for ${c}`, looks: (a, m) => `${a} ≈ ${m}`},
+  find: {
+   "homoglyph": ["Look-alike letters", i => `“${i.fake}” looks identical to “${i.real}” but uses different characters`],
+   "typosquat": ["Deliberate typo", i => `“${i.fake}” is ${i.n === 1 ? "one character" : "two characters"} away from “${i.real}”`],
+   "tld-swap": ["Different ending", i => `Same name as ${i.real} but ends in .${i.suffix}`],
+   "combosquat": ["Brand name plus extra words", i => `Puts “${i.real}” inside “${i.fake}”`],
+   "subdomain": ["Brand only at the start", i => `“${i.real}” is just a prefix; the real site is ${i.host}`],
+   "at-trick": ["The @ trick", i => `Browsers ignore everything before @ (“${i.fake}”); the link really opens ${i.host}`],
+   "punycode": ["Encoding hides the shape", i => `Written in xn-- encoding; it really reads ${i.real}`],
+   "invisible": ["Invisible characters", i => `${i.codes.length} character(s) you cannot see (${i.codes.join(", ")})`],
+   "mixed-scripts": ["Mixed alphabets", (i, L) => `“${i.label}” mixes ${i.scripts.map(s => L.scripts[s] || s).join(" and ")}`],
+   "mixed-digits": ["Mixed digits", i => `“${i.label}” mixes look-alike Arabic and Persian digits`],
+   "tatweel": ["Tatweel stretching", i => `“${i.label}” contains a tatweel (ـ) that changes its shape, not its word`],
+   "persian": ["Persian letters", i => `Uses Persian ${i.chars.join(" ")} instead of the Arabic letter`],
+   "keywords": ["Bait words", i => i.words.join(", ")]
+  }
+ }
+};
+
+let lang = "ar";
+try { lang = localStorage.getItem("shabeeh-lang") || ((navigator.language || "").startsWith("ar") ? "ar" : "en"); } catch (e) {}
+if (!I18N[lang]) lang = "ar";
+let L = I18N[lang];
+let mine = [];
+try { mine = JSON.parse(localStorage.getItem("shabeeh-mine") || "[]"); } catch (e) { mine = []; }
+const protectedList = () => [...BASE, ...mine].map(Shabeeh.toUnicode);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const COLOR = {HIGH: "var(--high)", MEDIUM: "var(--mid)", LOW: "var(--low)", NONE: "var(--safe)", OFFICIAL: "var(--safe)"};
+
+function tiles(r) {
+  const target = r.target ? Shabeeh.splitDomain(r.target).core : "";
+  const want = [...target].map(Shabeeh.script).find(Boolean);
+  const hasDigit = /\d/.test(target);
+  const typo = r.findings.some(f => ["homoglyph","typosquat"].includes(f.kind));
+  const coreLabel = Shabeeh.splitDomain(r.unicode).core;
+  const labels = r.unicode.split(".");
+  return labels.map((label, li) => {
+    const counts = {};
+    [...label].forEach(c => { const s = Shabeeh.script(c); if (s) counts[s] = (counts[s] || 0) + 1; });
+    const main = want && counts[want] ? want : Object.keys(counts).sort((a, b) => counts[b] - counts[a])[0];
+    const pairs = {};
+    if (typo && label === coreLabel) for (const [a, m] of [["rn","m"],["vv","w"],["cl","d"]]) {
+      let i = label.indexOf(a);
+      while (i >= 0) { if (!target.includes(a)) { pairs[i] = L.tile.looks(a, m); pairs[i + 1] = " "; } i = label.indexOf(a, i + 1); }
+    }
+    const group = [...label].map((c, ci) => {
+      let cls = "", note = "", glyph = c;
+      const s = Shabeeh.script(c);
+      if (Shabeeh.INVISIBLE.has(c)) { cls = "bad"; note = L.tile.hidden; glyph = "?"; }
+      else if (c === Shabeeh.TATWEEL) { cls = "warn"; note = L.tile.tatweel; }
+      else if (Shabeeh.PERSIAN.has(c)) { cls = "bad"; note = L.tile.persian; }
+      else if (s && main && s !== main) { cls = "bad"; note = L.scripts[s] || s; }
+      else if (typo && !hasDigit && /[0-9]/.test(c) && Shabeeh.ASCII[c]) { cls = "warn"; note = L.tile.instead(Shabeeh.ASCII[c]); }
+      else if (pairs[ci]) { cls = "warn"; note = pairs[ci].trim(); }
+      else if (typo && label === coreLabel && Shabeeh.CHAR[c] && /\p{Script=Arabic}/u.test(c) && !target.includes(c)) { cls = "warn"; note = L.tile.instead(Shabeeh.CHAR[c]); }
+      return `<div class="t ${cls}"><b>${esc(glyph)}</b>${note ? `<span>${esc(note)}</span>` : ""}</div>`;
+    });
+    if (li < labels.length - 1) group.push(`<div class="t dot"><b>.</b></div>`);
+    return `<div class="lab">${group.join("")}</div>`;
+  }).join("");
+}
+
+function card(r) {
+  const key = r.official ? "OFFICIAL" : r.level;
+  const color = COLOR[key];
+  const arabic = /\p{Script=Arabic}/u.test(r.unicode);
+  const tgt = r.official ? L.belongs(esc(r.target)) : r.target ? L.imitates(esc(r.target)) : esc(L.nomatch);
+  const raw = r.domain !== r.unicode ? `<p class="real">${esc(L.asReceived)} <code dir="ltr">${esc(r.domain)}</code></p>` : "";
+  const reasons = r.findings.map(f => {
+    const [title, fn] = L.find[f.kind] || [f.kind, () => ""];
+    return `<li><span class="pts">+${f.pts}</span><div><strong>${esc(title)}</strong><em>${esc(fn(f.info, L))}</em></div></li>`;
+  }).join("");
+  return `<article class="card">
+    <div class="verdict">
+      <div class="score" style="color:${color}">${r.score}<small>/100</small></div>
+      <div><p class="lvl" style="color:${color}">${esc(L.levels[key])}</p><p class="tgt">${tgt}</p></div>
+      <div class="scale" aria-hidden="true"><i style="inset-inline-start:calc(${r.score}% - 2px)"></i></div>
+      <div class="ticks" aria-hidden="true">${L.ticks.map(t => `<span>${esc(t)}</span>`).join("")}</div>
+    </div>
+    <div class="lens"><h3>${esc(L.lens)}</h3><div class="tiles" dir="${arabic ? "rtl" : "ltr"}">${tiles(r)}</div>${raw}</div>
+    ${reasons ? `<div class="why"><h3>${esc(L.why)}</h3><ul>${reasons}</ul></div>` : `<div class="ok">${esc(r.official ? L.okOfficial : L.okNone)}</div>`}
+  </article>`;
+}
+
+const q = document.getElementById("q"), out = document.getElementById("out");
+function run() {
+  const text = q.value.trim();
+  if (!text) { out.innerHTML = `<div class="box ok">${esc(L.empty)}</div>`; return; }
+  const found = Shabeeh.extract(text);
+  if (!found.length) { out.innerHTML = `<div class="box ok">${esc(L.nolink)}</div>`; return; }
+  const P = protectedList();
+  out.innerHTML = found.map(d => Shabeeh.analyze(d, P, ALLOW)).sort((a, b) => b.score - a.score).map(card).join("");
+}
+function renderList() {
+  document.getElementById("plist").innerHTML = BASE.map(d => `<span dir="auto">${esc(d)}</span>`).join("") + mine.map(d => `<span class="mine" dir="auto">${esc(d)}</span>`).join("");
+}
+function applyLang(next) {
+  const wasSample = !q.value || q.value === L.sampleText;
+  lang = next; L = I18N[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = L.dir;
+  document.querySelectorAll("[data-t]").forEach(el => { el.textContent = L[el.dataset.t]; });
+  const btn = document.getElementById("lang");
+  btn.textContent = L.other; btn.lang = L.otherLang;
+  document.getElementById("add").setAttribute("aria-label", L.add);
+  if (wasSample) q.value = L.sampleText;
+  try { localStorage.setItem("shabeeh-lang", lang); } catch (e) {}
+  run();
+}
+document.getElementById("lang").addEventListener("click", () => applyLang(L.otherLang));
+document.getElementById("go").addEventListener("click", () => { document.getElementById("sample").hidden = true; run(); });
+q.addEventListener("keydown", e => { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) run(); });
+document.querySelectorAll("[data-ex]").forEach(b => b.addEventListener("click", () => { q.value = b.dataset.ex; document.getElementById("sample").hidden = false; run(); }));
+document.getElementById("addBtn").addEventListener("click", () => {
+  const v = Shabeeh.toUnicode(document.getElementById("add").value || "");
+  if (v.includes(".") && !mine.includes(v) && !BASE.includes(v)) { mine.push(v); try { localStorage.setItem("shabeeh-mine", JSON.stringify(mine)); } catch (e) {} }
+  document.getElementById("add").value = ""; renderList(); run();
+});
+document.getElementById("resetBtn").addEventListener("click", () => { mine = []; try { localStorage.removeItem("shabeeh-mine"); } catch (e) {} renderList(); run(); });
+renderList(); applyLang(lang);
+}
+</script>
+</body>
+</html>

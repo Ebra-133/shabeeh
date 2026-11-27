@@ -1,0 +1,31 @@
+# Official domains to protect - one per line. Edit this list freely.
+# Arabic (IDN) domains can be written in Arabic or as xn-- punycode.
+
+# Global brands (most imitated worldwide)
+paypal.com
+apple.com
+google.com
+microsoft.com
+amazon.com
+netflix.com
+
+# Banks
+alrajhibank.com.sa
+emiratesnbd.com
+nbk.com
+kfh.com
+qnb.com
+
+# Government / telecom
+absher.sa
+stc.com.sa
+etisalat.ae
+du.ae
+
+# Shipping / shopping (very common in SMS scams)
+aramex.com
+noon.com
+
+# Arabic-script demo entry (to show Arabic homoglyph detection).
+# Replace with the real Arabic domains you want to protect.
+الراجحي.السعودية
