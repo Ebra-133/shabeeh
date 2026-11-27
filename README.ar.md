@@ -134,7 +134,7 @@ python -m shabeeh email samples/emails/arabic_bank_phish.eml
 - **أيقونة ملونة في شريط المتصفح:** `!` خطير، و `?` مشبوه، و `✓` رسمي. وتضغطها عشان تشوف الأسباب وتفحص أي رابط.
 - عربي أو إنجليزي حسب لغة المتصفح، وما ينرسل أي شي من جهازك.
 
-**[⬇ حمّل الإضافة](https://ebra-133.github.io/shabeeh/shabeeh-extension.zip)**، وفك ضغطها، وافتح `chrome://extensions`، وفعّل **Developer mode**، واضغط **Load unpacked**، واختر مجلد `shabeeh-extension`.
+**[⬇ حمّل الإضافة](https://ebra-133.github.io/shabeeh/shabeeh-extension.zip)**، وفك ضغطها، وافتح `chrome://extensions`، وفعّل **Developer mode**، واضغط **Load unpacked**، واختر المجلد اللي فيه ملف `manifest.json` مباشرة (ويندوز أحياناً يسوي مجلد ثاني بنفس الاسم داخله).
 
 ## ⚙️ الإعدادات
 - `protected_domains.txt`: النطاقات الرسمية اللي تبي تحميها. عدّلها على كيفك.
