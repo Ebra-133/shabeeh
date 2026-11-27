@@ -16,6 +16,7 @@ It comes in three parts:
 | **Detection engine** (Python) | Scores any domain 0–100 and explains why |
 | **Live monitor** (Python) | Reads Certificate Transparency logs directly (RFC 6962) and flags new lookalike domains as soon as they get a TLS certificate |
 | **Website** (JavaScript) | Paste an SMS or link; see the domain letter by letter with fake characters highlighted. Runs fully in the browser, in Arabic and English |
+| **Browser extension** (Chrome / Edge / Brave) | Red warning banner on lookalike sites, warnings when hovering suspicious links, and a coloured toolbar badge |
 
 ## ✨ What it detects
 
@@ -98,6 +99,17 @@ domains downgraded to LOW unless they contain bait words.
 `python web/build.py` inlines it into `docs/index.html`, a single file ready for **GitHub Pages**
 (Settings → Pages → Branch `main`, folder `/docs`).
 
+## 🧩 Browser extension
+
+The `extension/` folder is a Manifest V3 extension for Chrome, Edge and Brave, built on the same engine:
+
+- **Warning banner** on any site that imitates a protected domain, with a button to the real site.
+- **Hover warnings:** point at a suspicious link and see who it imitates before you click.
+- **Toolbar badge:** `!` dangerous, `?` suspicious, `✓` official; the popup shows the reasons and checks any link you paste.
+- Arabic or English, following the browser language. Nothing leaves the device.
+
+**Install (developer mode):** open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and choose the `extension` folder.
+
 ## ⚙️ Configuration
 
 - `protected_domains.txt`: official domains to protect (the Arabic `الراجحي.السعودية` entry is a demo).
@@ -116,7 +128,8 @@ shabeeh/
 │   └── cli.py           # command line
 ├── web/                 # website sources (engine.js, template.html, build.py)
 ├── docs/                # built website for GitHub Pages
-├── tests/               # 40 tests, including Python/JavaScript parity
+├── extension/           # Chrome / Edge / Brave extension (Manifest V3)
+├── tests/               # 41 tests, including Python/JavaScript parity
 ├── tools/
 ├── protected_domains.txt
 ├── allowlist.txt
@@ -128,6 +141,7 @@ shabeeh/
 - [x] Detection engine with Arabic homoglyph support
 - [x] Live monitoring from Certificate Transparency logs
 - [x] "Check a link" website (Arabic / English)
+- [x] Browser extension
 - [ ] Enrichment: domain age (WHOIS), DNS, page screenshot
 - [ ] Telegram alerts and a monitoring dashboard
 - [ ] A one-month report on lookalike domains targeting Gulf brands

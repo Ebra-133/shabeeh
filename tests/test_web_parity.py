@@ -34,3 +34,10 @@ class TestWebParity(unittest.TestCase):
             py = [r.score, r.target,
                   sorted(NAMES.get(f.kind, f.kind) + ":" + str(f.points) for f in r.findings)]
             self.assertEqual(py, js, d)
+
+
+class TestExtensionEngine(unittest.TestCase):
+    def test_extension_uses_same_engine(self):
+        web = (ROOT / "web" / "engine.js").read_text(encoding="utf-8")
+        ext = (ROOT / "extension" / "engine.js").read_text(encoding="utf-8")
+        self.assertEqual(web, ext, "run: python web/build.py")
