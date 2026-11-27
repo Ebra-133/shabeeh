@@ -81,6 +81,12 @@ h2{font-size:clamp(24px,3.4vw,32px);line-height:1.15;margin:0 0 18px}
 .plist span{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:4px 10px;font-size:14px;unicode-bidi:isolate}
 .plist span.mine{border-color:var(--safe)}
 #add{font:16px "Readex Pro",sans-serif;min-height:44px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);flex:1 1 220px;direction:ltr;text-align:right}
+.ext{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 32px;align-items:start}
+.ext p{margin:0 0 14px;color:var(--mute)}
+.dl{display:inline-flex;align-items:center;text-decoration:none;border-radius:10px;font-weight:600;min-height:44px;margin-bottom:12px}
+.ext ol{margin:0;padding-inline-start:22px;display:grid;gap:8px}
+.ext code{background:var(--panel2);padding:1px 6px;border-radius:5px;font:500 14px "IBM Plex Mono",monospace}
+@media(max-width:720px){.ext{grid-template-columns:minmax(0,1fr)}}
 footer{padding:26px 0 40px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 footer p{margin:0 0 6px}
 @media(max-width:720px){.steps{grid-template-columns:minmax(0,1fr)}}
@@ -126,6 +132,21 @@ footer p{margin:0 0 6px}
   </div>
 </section>
 
+<section id="extension">
+  <h2 data-t="extTitle"></h2>
+  <div class="ext">
+    <div>
+      <p data-t="extNote"></p>
+      <a class="go dl" href="https://ebra-133.github.io/shabeeh/shabeeh-extension.zip" data-t="extBtn"></a>
+      <p class="note" data-t="extFoot"></p>
+    </div>
+    <ol>
+      <li data-t="e1"></li><li data-t="e2"></li><li><span data-t="e3a"></span> <code dir="ltr">chrome://extensions</code></li>
+      <li data-t="e4"></li><li data-t="e5"></li><li data-t="e6"></li>
+    </ol>
+  </div>
+</section>
+
 <section>
   <h2 data-t="protTitle"></h2>
   <p class="note" data-t="protNote"></p>
@@ -161,6 +182,9 @@ const I18N = {
   s1h: "يفك الترميز", s1p: "روابط تبدأ بـ xn-- تخفي شكلها الحقيقي. نحوّلها للحروف اللي بتشوفها فعلاً في المتصفح.",
   s2h: "يبني الهيكل", s2p: "كل حرف يشبه غيره يتحول لحرف موحد. إذا تطابق الهيكل مع موقع رسمي، فالشكل واحد عند الإنسان.",
   s3h: "يعطي نقاط", s3p: "حرف شبيه 60، حرف مخفي 40، خلط أبجديات 35، خطأ كتابي 45، كلمات طُعم مثل login و تحديث 5 لكل كلمة.",
+  extTitle: "إضافة المتصفح", extNote: "تحميك وأنت تتصفح: شريط تحذير أحمر فوق أي موقع يقلد بنك أو جهة رسمية، وتنبيه لما تمرّر الماوس على رابط مزيف. تشتغل على Chrome و Edge و Brave.",
+  extBtn: "حمّل الإضافة (ZIP)", extFoot: "مجانية ومفتوحة المصدر، وما ترسل أي بيانات من جهازك.",
+  e1: "حمّل الملف وفك ضغطه.", e2: "افتح المتصفح على الكمبيوتر.", e3a: "اكتب في شريط العنوان:", e4: "فعّل Developer mode (فوق).", e5: "اضغط Load unpacked واختر مجلد shabeeh-extension.", e6: "ثبّت أيقونة شبيه في الشريط من زر 🧩.",
   protTitle: "المواقع المحمية", protNote: "يقارن شبيه أي رابط بهذي المواقع الرسمية. تقدر تضيف موقعك وينحفظ على جهازك.",
   add: "أضف", reset: "رجّع القائمة الأصلية",
   f1: "الفحص يصير على جهازك بالكامل، وما نرسل الرابط لأي مكان.",
@@ -203,6 +227,9 @@ const I18N = {
   s1h: "Decode", s1p: "Links starting with xn-- hide their real shape. We turn them back into the letters your browser actually shows.",
   s2h: "Build a skeleton", s2p: "Every look-alike character is folded into one canonical letter. If the skeleton matches an official site, a human sees the same thing.",
   s3h: "Score", s3p: "Look-alike letters 60, invisible characters 40, mixed alphabets 35, typo 45, bait words such as login or verify 5 each.",
+  extTitle: "Browser extension", extNote: "Protects you while you browse: a red warning bar on any site that imitates a bank or government service, and a warning when you hover a fake link. Works in Chrome, Edge and Brave.",
+  extBtn: "Download the extension (ZIP)", extFoot: "Free and open source. It never sends any data from your device.",
+  e1: "Download the file and unzip it.", e2: "Open your browser on a computer.", e3a: "Type in the address bar:", e4: "Turn on Developer mode (top corner).", e5: "Click Load unpacked and choose the shabeeh-extension folder.", e6: "Pin Shabeeh to the toolbar from the 🧩 button.",
   protTitle: "Protected sites", protNote: "Every link is compared with these official domains. Add your own; it is saved on this device only.",
   add: "Add", reset: "Restore default list",
   f1: "Everything runs on your device. The link is never sent anywhere.",

@@ -4,6 +4,8 @@
 
 **[English](README.md)** · العربية
 
+**[🌐 جرّب الموقع](https://ebra-133.github.io/shabeeh)** · **[🧩 حمّل إضافة المتصفح](https://ebra-133.github.io/shabeeh/shabeeh-extension.zip)**
+
 أداة تكشف **النطاقات المزيفة** اللي تقلد البنوك والجهات الحكومية والشركات المشهورة، مع دعم خاص للحروف **العربية** المتشابهة.
 
 ## 🇸🇦 الفكرة
@@ -121,7 +123,7 @@ python -m shabeeh hunt --keyword alrajhi --days 30
 - **أيقونة ملونة في شريط المتصفح:** `!` خطير، و `?` مشبوه، و `✓` رسمي. وتضغطها عشان تشوف الأسباب وتفحص أي رابط.
 - عربي أو إنجليزي حسب لغة المتصفح، وما ينرسل أي شي من جهازك.
 
-**التثبيت:** افتح `chrome://extensions`، وفعّل **Developer mode**، واضغط **Load unpacked**، واختر مجلد `extension`.
+**[⬇ حمّل الإضافة](https://ebra-133.github.io/shabeeh/shabeeh-extension.zip)**، وفك ضغطها، وافتح `chrome://extensions`، وفعّل **Developer mode**، واضغط **Load unpacked**، واختر مجلد `shabeeh-extension`.
 
 ## ⚙️ الإعدادات
 - `protected_domains.txt`: النطاقات الرسمية اللي تبي تحميها. عدّلها على كيفك.
