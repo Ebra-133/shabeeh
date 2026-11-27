@@ -135,7 +135,7 @@ The `extension/` folder is a Manifest V3 extension for Chrome, Edge and Brave, b
 - **Toolbar badge:** `!` dangerous, `?` suspicious, `✓` official; the popup shows the reasons and checks any link you paste.
 - Arabic or English, following the browser language. Nothing leaves the device.
 
-**[⬇ Download the extension](https://ebra-133.github.io/shabeeh/shabeeh-extension.zip)**, unzip it, open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and choose the folder that contains `manifest.json` (Windows may create a second folder with the same name inside).
+**[⬇ Download the extension](https://ebra-133.github.io/shabeeh/shabeeh-extension.zip)**, unzip it, open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and choose the unzipped folder (the one with `manifest.json`).
 
 ## ⚙️ Configuration
 

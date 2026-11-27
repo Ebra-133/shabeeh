@@ -24,5 +24,5 @@ ext = here.parent / "extension"
 with zipfile.ZipFile(here.parent / "docs" / "shabeeh-extension.zip", "w", zipfile.ZIP_DEFLATED) as z:
     for f in sorted(ext.rglob("*")):
         if f.is_file() and "__pycache__" not in f.parts:
-            z.write(f, "shabeeh-extension/" + f.relative_to(ext).as_posix())
+            z.write(f, f.relative_to(ext).as_posix())  # files at the root: no nested folder after unzipping
 print("zipped extension to docs/shabeeh-extension.zip")
