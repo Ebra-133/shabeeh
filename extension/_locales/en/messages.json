@@ -1,0 +1,4 @@
+{
+  "name": { "message": "Shabeeh: lookalike link guard" },
+  "description": { "message": "Warns you when a site or link imitates a bank or government service, including Arabic look-alike letters. Runs fully offline." }
+}
