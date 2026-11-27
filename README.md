@@ -1,0 +1,138 @@
+# Shabeeh · شبيه 🔍
+
+English · **[العربية](README.ar.md)**
+
+**A lookalike-domain detector with first-class support for Arabic homoglyphs.**
+
+Phishers register domains that *look* like your bank: `paypa1.com`, `аpple.com` with a Cyrillic `а`,
+or a link with an invisible character in the middle. Most detection tools only understand Latin tricks.
+Shabeeh also catches **Arabic and Persian lookalikes** in Arabic domains (IDN) such as `.السعودية`:
+`ى` / `ي` / `ی`, `ك` / `ک`, `ة` / `ه`, tatweel stretching (`ـ`) and mixed Arabic and Persian digits (`٤` / `۴`).
+
+It comes in three parts:
+
+| Part | What it does |
+|---|---|
+| **Detection engine** (Python) | Scores any domain 0–100 and explains why |
+| **Live monitor** (Python) | Reads Certificate Transparency logs directly (RFC 6962) and flags new lookalike domains as soon as they get a TLS certificate |
+| **Website** (JavaScript) | Paste an SMS or link; see the domain letter by letter with fake characters highlighted. Runs fully in the browser, in Arabic and English |
+
+## ✨ What it detects
+
+| Technique | Example | Points |
+|---|---|---|
+| `homoglyph`: lookalike characters | `аpple.com` (Cyrillic а), `paypa1.com` | 60 |
+| `homoglyph`, Arabic ⭐ | `الراجحى` (ى instead of ي) | 60 |
+| `mixed-scripts`: alphabets mixed in one word | Latin + Cyrillic | 35 |
+| `persian-variant` ⭐: Persian letters in an Arabic domain | `ی`, `ک` | 15 |
+| `mixed-digits` ⭐: mixed digit systems | `٤` with `۴` | 25 |
+| `tatweel` ⭐: kashida stretching | `الراجـحي` | 15 |
+| `invisible-chars`: zero-width characters | `pay​pal.com` | 40 |
+| `typosquat`: deliberate typo | `arammex.com`, `alrajhibnak.com.sa` | 30–45 |
+| `tld-swap`: same name, other ending | `alrajhibank.com` | 35 |
+| `combosquat`: brand plus extra words | `absher-update.net` | 25–35 |
+| `subdomain-abuse`: brand only as a prefix | `alrajhibank.com.sa.verify-now.xyz` | 45 |
+| `at-trick`: text before `@` is ignored | `https://paypal.com@evil.com` opens evil.com | 40–60 |
+| `phishing-keywords`: bait words | login, verify, تحديث | +5 each (max 15) |
+
+**Risk levels:** `HIGH` ≥ 60 · `MEDIUM` 30–59 · `LOW` 1–29.
+
+## 🧠 How it works
+
+1. **Decode:** punycode (`xn--`) labels are turned back into the characters a browser displays.
+2. **Skeleton:** every lookalike character is folded into one canonical form (`ى`/`ی` → `ي`, `0` → `o`, `rn` → `m`). Two domains with the same skeleton look the same to a human.
+3. **Structural checks:** mixed alphabets, invisible characters, tatweel, the `@` trick.
+4. **Compare:** against each protected domain using Damerau-Levenshtein distance, brand embedding and subdomain checks.
+5. **Score:** points add up to a 0–100 risk score, with one human-readable reason per point.
+
+## 🚀 Quick start
+
+The engine and the live monitor need only Python 3.9+ (standard library).
+
+```bash
+# Check domains
+python -m shabeeh check xn--pple-43d.com alrajhibank-login.com
+
+# Scan a file
+python -m shabeeh scan sample_domains.txt --min-score 30
+
+# See the skeleton of any text
+python -m shabeeh skeleton "الراجحى"
+
+# Generate lookalikes of your own domain (defensive) and check them
+python tools/generate_variants.py paypal.com | python -m shabeeh scan -
+
+# Run the tests
+python -m unittest -v
+```
+
+## 📡 Live monitoring
+
+Every TLS certificate is published in public **Certificate Transparency** logs. A phishing site needs a
+certificate to show the padlock, so Shabeeh watches the logs and catches lookalikes **before the scam SMS goes out**.
+It talks to the logs directly (Google, Cloudflare, DigiCert…) following RFC 6962 and parses certificates itself,
+with no third-party feed.
+
+```bash
+python -m shabeeh monitor --demo                    # offline simulation
+python -m shabeeh monitor                           # live, HIGH alerts only
+python -m shabeeh monitor --min-score 30 --logs 10  # MEDIUM and up, 10 logs
+```
+
+Alerts are appended to `alerts/alerts.jsonl` (one JSON object per line), one alert per registrable domain.
+
+Alternative sources: `--source certstream` (needs `pip install websockets`) and
+`python -m shabeeh hunt --keyword alrajhi --days 30`, which searches crt.sh. Both public services are often down,
+which is why direct log reading is the default.
+
+### Tuned on real traffic
+
+A first live run over ~68,000 domains raised 107 alerts, many of them false positives
+(`microsoft-int.com`, `moon.church` vs `noon`, `stc-plumblng.com`). Each one became a regression test, and the rules were tuned:
+one alert per registrable domain, no typo matching on brands shorter than 5 letters, and brand-plus-neutral-word
+domains downgraded to LOW unless they contain bait words.
+
+## 🌐 Website
+
+`web/engine.js` is a JavaScript port of the engine; a test checks it returns exactly the same results as the Python version.
+`python web/build.py` inlines it into `docs/index.html`, a single file ready for **GitHub Pages**
+(Settings → Pages → Branch `main`, folder `/docs`).
+
+## ⚙️ Configuration
+
+- `protected_domains.txt`: official domains to protect (the Arabic `الراجحي.السعودية` entry is a demo).
+- `allowlist.txt`: genuine domains that resemble a brand and must never be flagged, such as `googleapis.com`.
+
+## 📁 Layout
+
+```
+shabeeh/
+├── shabeeh/
+│   ├── confusables.py   # lookalike tables (Latin + Arabic)
+│   ├── detector.py      # detection engine and scoring
+│   ├── ctlog.py         # direct CT log reader (RFC 6962) + DER certificate parser
+│   ├── sources.py       # certstream, crt.sh and demo sources
+│   ├── monitor.py       # monitoring loop and alerts
+│   └── cli.py           # command line
+├── web/                 # website sources (engine.js, template.html, build.py)
+├── docs/                # built website for GitHub Pages
+├── tests/               # 40 tests, including Python/JavaScript parity
+├── tools/
+├── protected_domains.txt
+├── allowlist.txt
+└── sample_domains.txt
+```
+
+## 🗺️ Roadmap
+
+- [x] Detection engine with Arabic homoglyph support
+- [x] Live monitoring from Certificate Transparency logs
+- [x] "Check a link" website (Arabic / English)
+- [ ] Enrichment: domain age (WHOIS), DNS, page screenshot
+- [ ] Telegram alerts and a monitoring dashboard
+- [ ] A one-month report on lookalike domains targeting Gulf brands
+
+## ⚠️ Disclaimer
+
+Shabeeh is a **defensive** tool. Every flagged domain is an automated finding and needs human verification
+before anyone is accused or a report is filed. No warning does not mean a link is safe.

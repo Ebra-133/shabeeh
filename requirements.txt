@@ -1,0 +1,8 @@
+# The tool itself needs only the Python standard library (3.9+).
+websockets>=12      # optional: --source certstream
+cryptography>=42    # optional: only for tests/test_ctlog.py
+# Later phases will add:
+# python-whois        # Phase 3: domain age
+# dnspython           # Phase 3: DNS lookups
+# python-telegram-bot # Phase 4: alerts
+# streamlit           # Phase 4: dashboard

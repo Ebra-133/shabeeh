@@ -1,0 +1,10 @@
+# Legitimate domains that look like brand variants but are genuine.
+# They are treated as official and never flagged.
+googleapis.com
+googleusercontent.com
+gstatic.com
+amazonaws.com
+cloudfront.net
+paypalobjects.com
+microsoftonline.com
+icloud.com

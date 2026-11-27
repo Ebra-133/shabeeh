@@ -1,0 +1,26 @@
+# Demo list: mix of official, legit and malicious-looking domains
+paypal.com
+login.apple.com
+example.org
+# --- homoglyphs (Latin/Cyrillic) ---
+xn--pple-43d.com
+paypa1.com
+rnicrosoft.com
+gοοgle.com
+# --- typos / TLD swap ---
+alrajhibnak.com.sa
+alrajhibank.com
+arammex.com
+# --- combosquatting / keywords ---
+alrajhibank-login.com
+absher-update.net
+stc-pay-verify.com
+netflix-billing-support.com
+# --- subdomain abuse ---
+alrajhibank.com.sa.verify-now.xyz
+# --- invisible characters ---
+pay​pal.com
+# --- Arabic homoglyphs ---
+الراجحى.السعودية
+الراجحی.السعودية
+الراجـحي.السعودية
