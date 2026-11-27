@@ -87,6 +87,28 @@ h2{font-size:clamp(24px,3.4vw,32px);line-height:1.15;margin:0 0 18px}
 .ext ol{margin:0;padding-inline-start:22px;display:grid;gap:8px}
 .ext code{background:var(--panel2);padding:1px 6px;border-radius:5px;font:500 14px "IBM Plex Mono",monospace}
 @media(max-width:720px){.ext{grid-template-columns:minmax(0,1fr)}}
+.tabs{display:flex;gap:6px;margin:0 0 12px;flex-wrap:wrap}
+.tab{background:var(--panel2);color:var(--mute);border:1px solid var(--line);padding:0 18px;font-weight:600}
+.tab[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.file{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:10px;border:1px dashed var(--line);color:var(--ink);cursor:pointer;font-size:14px}
+.file input{position:absolute;opacity:0;width:1px;height:1px}
+.file:focus-within{outline:2px solid var(--safe)}
+.meta{padding:16px 22px;border-bottom:1px solid var(--line);display:grid;gap:6px;font-size:15px}
+.meta>div{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:10px}
+.meta bdi{font:500 14px 'IBM Plex Mono',monospace;color:var(--mute)}
+.meta dt{color:var(--mute)}
+.meta dd{margin:0;overflow-wrap:anywhere}
+.auth{display:flex;flex-wrap:wrap;gap:6px}
+.auth span{font:500 13px "IBM Plex Mono",monospace;padding:2px 8px;border-radius:6px;background:var(--bg);border:1px solid var(--line)}
+.auth .pass{border-color:var(--safe);color:var(--safe)}.auth .fail,.auth .softfail{border-color:var(--high);color:#ff9d8a}
+.links{padding:16px 22px;border-top:1px solid var(--line)}
+.links h3{margin:0 0 10px;font-size:15px;font-weight:600;color:var(--mute)}
+.links ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.links li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:baseline;font-size:14px}
+.links b{font-variant-numeric:tabular-nums;min-width:2.4em;text-align:center;border-radius:6px;padding:1px 4px;background:var(--bg)}
+.links code{font:500 14px "IBM Plex Mono",monospace;overflow-wrap:anywhere}
+.links small{display:block;color:var(--mute)}
+.hint2{font-size:14px;color:var(--mute);margin:10px 0 0}
 footer{padding:26px 0 40px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 footer p{margin:0 0 6px}
 @media(max-width:720px){.steps{grid-template-columns:minmax(0,1fr)}}
@@ -104,7 +126,26 @@ footer p{margin:0 0 6px}
   <button id="lang" lang="en">English</button>
 </header>
 
-<div class="box">
+<div class="tabs" role="tablist">
+  <button class="tab" role="tab" id="tabLink" aria-selected="true" data-t="tabLink"></button>
+  <button class="tab" role="tab" id="tabMail" aria-selected="false" data-t="tabMail"></button>
+</div>
+
+<div class="box" id="mailBox" hidden>
+  <label for="qe" class="hint" data-t="mailLabel"></label>
+  <textarea id="qe" spellcheck="false" style="min-height:150px;width:100%;resize:vertical;font:14px/1.5 'IBM Plex Mono','Readex Pro',monospace;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px;unicode-bidi:plaintext"></textarea>
+  <div class="row">
+    <button class="go" id="goMail" data-t="go"></button>
+    <label class="file"><input type="file" id="eml" accept=".eml,.txt,message/rfc822"><span data-t="upload"></span></label>
+    <span class="hint" data-t="examples"></span>
+    <button class="chip" data-mail="ar" data-t="mx1"></button>
+    <button class="chip" data-mail="pp" data-t="mx2"></button>
+    <button class="chip" data-mail="ok" data-t="mx3"></button>
+  </div>
+  <p class="hint2" data-t="mailHow"></p>
+</div>
+
+<div class="box" id="linkBox">
   <label for="q" class="hint" data-t="label"></label>
   <textarea id="q" spellcheck="false"></textarea>
   <div class="row">
@@ -165,6 +206,9 @@ footer p{margin:0 0 6px}
 /*ENGINE*/
 </script>
 <script>
+/*EMAIL*/
+</script>
+<script>
 {
 const BASE = ["paypal.com","apple.com","google.com","microsoft.com","amazon.com","netflix.com","alrajhibank.com.sa","emiratesnbd.com","nbk.com","kfh.com","qnb.com","absher.sa","stc.com.sa","etisalat.ae","du.ae","aramex.com","noon.com","الراجحي.السعودية"];
 const ALLOW = ["googleapis.com","googleusercontent.com","gstatic.com","amazonaws.com","cloudfront.net","paypalobjects.com","microsoftonline.com","icloud.com"];
@@ -173,7 +217,7 @@ const I18N = {
  ar: {
   dir: "rtl", other: "English", otherLang: "en",
   name: "شبيه", alt: "Shabeeh",
-  lede: "الصق رسالة أو رابط مشبوه، ونكشف لك إذا كان يقلد بنك أو جهة رسمية: حروف روسية متخفية، أو ى بدل ي، أو حرف مخفي ما ينشاف.",
+  lede: "الصق رسالة أو رابط أو إيميل مشبوه، ونكشف لك إذا كان يقلد بنك أو جهة رسمية: حروف روسية متخفية، أو ى بدل ي، أو حرف مخفي ما ينشاف.",
   label: "الرسالة أو الرابط", go: "افحص", examples: "أمثلة:",
   ex1: "آبل بحرف روسي", ex2: "الراجحي بـ ی فارسية", ex3: "حرف مخفي", ex4: "خدعة @", ex5: "أبشر مزيف",
   sample: "الرسالة المعروضة مثال للتجربة.",
@@ -182,6 +226,24 @@ const I18N = {
   s1h: "يفك الترميز", s1p: "روابط تبدأ بـ xn-- تخفي شكلها الحقيقي. نحوّلها للحروف اللي بتشوفها فعلاً في المتصفح.",
   s2h: "يبني الهيكل", s2p: "كل حرف يشبه غيره يتحول لحرف موحد. إذا تطابق الهيكل مع موقع رسمي، فالشكل واحد عند الإنسان.",
   s3h: "يعطي نقاط", s3p: "حرف شبيه 60، حرف مخفي 40، خلط أبجديات 35، خطأ كتابي 45، كلمات طُعم مثل login و تحديث 5 لكل كلمة.",
+  tabLink: "رابط أو رسالة", tabMail: "إيميل",
+  mailLabel: "الصق الإيميل كامل (يفضّل مع الـ headers)", upload: "📎 ارفع ملف ‎.eml", mx1: "تصيّد بنك عربي", mx2: "PayPal مزيف + مرفق", mx3: "إيميل حقيقي",
+  mailHow: "تجيب الإيميل كامل من Gmail: افتح الإيميل ← ⋮ ← Show original ← Copy to clipboard. ومن Outlook: ... ← Save as أو View message source.",
+  noHeaders: "ما فيه headers، فحصنا النص والروابط بس. الصق الإيميل كامل عشان نفحص المرسل.",
+  mFrom: "من", mReply: "الرد يروح لـ", mSubject: "الموضوع", mAuth: "التحقق", mLinks: "الروابط في الإيميل", mAtt: "المرفقات",
+  shows: "مكتوب", opens: "يفتح",
+  mfind: {
+   "auth-fail": ["فشل التحقق من المرسل", i => `الإيميل فشل في ${i.checks.join("، ")}، يعني غالباً مو من الجهة اللي يدّعيها`],
+   "sender-lookalike": ["نطاق المرسل مزيف", i => `${i.domain} يقلد ${i.target}`],
+   "display-spoof": ["اسم المرسل مخادع", i => `الاسم «${i.name}» يدّعي إنه ${i.brand}، بس الإيميل من ${i.domain}`],
+   "freemail": ["جهة رسمية من إيميل مجاني", i => `البنوك والجهات الرسمية ما ترسل من ${i.domain}`],
+   "reply-to": ["الرد يروح لمكان ثاني", i => `لو رديت يروح ردك لـ ${i.reply} مو ${i.from}`],
+   "bad-link": ["رابط مزيف", i => `${i.host}${i.target ? ` يقلد ${i.target}` : ""}`],
+   "link-mismatch": ["رابط يكذب", i => `النص يقول ${i.shown} بس الرابط يفتح ${i.real}`],
+   "ip-link": ["رابط لعنوان IP", () => "المواقع الرسمية ما تستخدم أرقام بدل الاسم"],
+   "pressure": ["أسلوب ضغط واستعجال", i => i.words.join("، ")],
+   "attachment": ["مرفق خطير", i => i.files.join("، ")]
+  },
   extTitle: "إضافة المتصفح", extNote: "تحميك وأنت تتصفح: شريط تحذير أحمر فوق أي موقع يقلد بنك أو جهة رسمية، وتنبيه لما تمرّر الماوس على رابط مزيف. تشتغل على Chrome و Edge و Brave.",
   extBtn: "حمّل الإضافة (ZIP)", extFoot: "مجانية ومفتوحة المصدر، وما ترسل أي بيانات من جهازك.",
   e1: "حمّل الملف وفك ضغطه.", e2: "افتح المتصفح على الكمبيوتر.", e3a: "اكتب في شريط العنوان:", e4: "فعّل Developer mode (فوق).", e5: "اضغط Load unpacked واختر مجلد shabeeh-extension.", e6: "ثبّت أيقونة شبيه في الشريط من زر 🧩.",
@@ -218,7 +280,7 @@ const I18N = {
  en: {
   dir: "ltr", other: "العربية", otherLang: "ar",
   name: "Shabeeh", alt: "شبيه",
-  lede: "Paste a suspicious message or link and we'll tell you if it imitates a bank or a government service: hidden Cyrillic letters, Arabic look-alikes, or characters you can't see.",
+  lede: "Paste a suspicious message, link or email and we'll tell you if it imitates a bank or a government service: hidden Cyrillic letters, Arabic look-alikes, or characters you can't see.",
   label: "Message or link", go: "Check", examples: "Try:",
   ex1: "Apple with a Cyrillic a", ex2: "Al Rajhi with Persian ی", ex3: "Invisible character", ex4: "The @ trick", ex5: "Fake Absher",
   sample: "The message shown is a sample.",
@@ -227,6 +289,24 @@ const I18N = {
   s1h: "Decode", s1p: "Links starting with xn-- hide their real shape. We turn them back into the letters your browser actually shows.",
   s2h: "Build a skeleton", s2p: "Every look-alike character is folded into one canonical letter. If the skeleton matches an official site, a human sees the same thing.",
   s3h: "Score", s3p: "Look-alike letters 60, invisible characters 40, mixed alphabets 35, typo 45, bait words such as login or verify 5 each.",
+  tabLink: "Link or message", tabMail: "Email",
+  mailLabel: "Paste the full email (headers included if you can)", upload: "📎 Upload .eml file", mx1: "Arabic bank phish", mx2: "Fake PayPal + attachment", mx3: "Genuine email",
+  mailHow: "Get the full email in Gmail: open it → ⋮ → Show original → Copy to clipboard. In Outlook: … → Save as, or View message source.",
+  noHeaders: "No headers found, so only the text and links were checked. Paste the full email to check the sender.",
+  mFrom: "From", mReply: "Replies to", mSubject: "Subject", mAuth: "Authentication", mLinks: "Links in the email", mAtt: "Attachments",
+  shows: "shows", opens: "opens",
+  mfind: {
+   "auth-fail": ["Sender authentication failed", i => `Failed ${i.checks.join(", ")}: it probably isn't from who it claims`],
+   "sender-lookalike": ["Lookalike sender domain", i => `${i.domain} imitates ${i.target}`],
+   "display-spoof": ["Deceptive sender name", i => `The name “${i.name}” claims to be ${i.brand}, but the mail comes from ${i.domain}`],
+   "freemail": ["Official brand on a free mailbox", i => `Banks and agencies don't write from ${i.domain}`],
+   "reply-to": ["Replies go elsewhere", i => `Your reply would go to ${i.reply}, not ${i.from}`],
+   "bad-link": ["Fake link", i => `${i.host}${i.target ? ` imitates ${i.target}` : ""}`],
+   "link-mismatch": ["Lying link", i => `The text says ${i.shown} but the link opens ${i.real}`],
+   "ip-link": ["Link to an IP address", () => "Official sites don't use numbers instead of a name"],
+   "pressure": ["Pressure and urgency", i => i.words.join(", ")],
+   "attachment": ["Dangerous attachment", i => i.files.join(", ")]
+  },
   extTitle: "Browser extension", extNote: "Protects you while you browse: a red warning bar on any site that imitates a bank or government service, and a warning when you hover a fake link. Works in Chrome, Edge and Brave.",
   extBtn: "Download the extension (ZIP)", extFoot: "Free and open source. It never sends any data from your device.",
   e1: "Download the file and unzip it.", e2: "Open your browser on a computer.", e3a: "Type in the address bar:", e4: "Turn on Developer mode (top corner).", e5: "Click Load unpacked and choose the shabeeh-extension folder.", e6: "Pin Shabeeh to the toolbar from the 🧩 button.",
@@ -327,6 +407,57 @@ function card(r) {
   </article>`;
 }
 
+const SAMPLE_MAILS = /*SAMPLES*/{};
+function mailCard(r) {
+  const key = r.level, color = COLOR[key];
+  const tgt = r.target ? L.imitates(esc(r.target)) : esc(L.nomatch);
+  const row = (k, v) => v ? `<div><dt>${esc(k)}</dt><dd>${v}</dd></div>` : "";
+  const auth = Object.entries(r.auth).map(([k, v]) => `<span class="${esc(v)}">${esc(k)}=${esc(v)}</span>`).join("");
+  const meta = r.hasHeaders ? `<dl class="meta" style="margin:0">
+      ${row(L.mFrom, (r.from.name ? `<span dir="auto">${esc(r.from.name)}</span><br>` : "") + `<bdi dir="ltr">${esc(r.from.address)}</bdi>`)}
+      ${row(L.mReply, r.replyTo.address ? `<bdi dir="ltr">${esc(r.replyTo.address)}</bdi>` : "")}
+      ${row(L.mSubject, esc(r.subject))}
+      ${row(L.mAuth, auth ? `<div class="auth">${auth}</div>` : "")}
+    </dl>` : `<div class="meta">${esc(L.noHeaders)}</div>`;
+  const reasons = r.findings.map(f => {
+    const [title, fn] = L.mfind[f.kind] || [f.kind, () => ""];
+    return `<li><span class="pts">+${f.pts}</span><div><strong>${esc(title)}</strong><em>${esc(fn(f.info))}</em></div></li>`;
+  }).join("");
+  const links = r.links.map(l => `<li><b style="color:${COLOR[l.level]}">${l.score}</b><div><code dir="ltr">${esc(l.host)}</code>
+      ${l.shown ? `<small>${esc(L.shows)}: ${esc(l.shown)}</small>` : ""}</div></li>`).join("");
+  const att = r.attachments.length ? `<div class="links"><h3>${esc(L.mAtt)}</h3><ul>${r.attachments.map(a => `<li><b>📎</b><code dir="ltr">${esc(a)}</code></li>`).join("")}</ul></div>` : "";
+  return `<article class="card">
+    <div class="verdict">
+      <div class="score" style="color:${color}">${r.score}<small>/100</small></div>
+      <div><p class="lvl" style="color:${color}">${esc(L.levels[key])}</p><p class="tgt">${tgt}</p></div>
+      <div class="scale" aria-hidden="true"><i style="inset-inline-start:calc(${r.score}% - 2px)"></i></div>
+      <div class="ticks" aria-hidden="true">${L.ticks.map(t => `<span>${esc(t)}</span>`).join("")}</div>
+    </div>
+    ${meta}
+    ${reasons ? `<div class="why"><h3>${esc(L.why)}</h3><ul>${reasons}</ul></div>` : `<div class="ok">${esc(L.okNone)}</div>`}
+    ${links ? `<div class="links"><h3>${esc(L.mLinks)}</h3><ul>${links}</ul></div>` : ""}
+    ${att}
+  </article>`;
+}
+const qe = document.getElementById("qe");
+let mode = "link";
+function runMail() {
+  const text = qe.value.trim();
+  if (!text) { out.innerHTML = `<div class="box ok">${esc(L.empty)}</div>`; return; }
+  out.innerHTML = mailCard(ShabeehEmail.analyzeEmail(text, protectedList(), ALLOW));
+}
+function setMode(m) {
+  mode = m;
+  document.getElementById("tabLink").setAttribute("aria-selected", m === "link");
+  document.getElementById("tabMail").setAttribute("aria-selected", m === "mail");
+  document.getElementById("linkBox").hidden = m !== "link";
+  document.getElementById("mailBox").hidden = m !== "mail";
+  document.getElementById("sample").hidden = true;
+  if (m === "mail" && !qe.value) qe.value = SAMPLE_MAILS.ar || "";
+  try { history.replaceState(null, "", m === "mail" ? "#email" : location.pathname + location.search); } catch (e) {}
+  refreshOut();
+}
+function refreshOut() { if (mode === "mail") runMail(); else run(); }
 const q = document.getElementById("q"), out = document.getElementById("out");
 function run() {
   const text = q.value.trim();
@@ -350,7 +481,7 @@ function applyLang(next) {
   document.getElementById("add").setAttribute("aria-label", L.add);
   if (wasSample) q.value = L.sampleText;
   try { localStorage.setItem("shabeeh-lang", lang); } catch (e) {}
-  run();
+  refreshOut();
 }
 document.getElementById("lang").addEventListener("click", () => applyLang(L.otherLang));
 document.getElementById("go").addEventListener("click", () => { document.getElementById("sample").hidden = true; run(); });
@@ -359,10 +490,22 @@ document.querySelectorAll("[data-ex]").forEach(b => b.addEventListener("click", 
 document.getElementById("addBtn").addEventListener("click", () => {
   const v = Shabeeh.toUnicode(document.getElementById("add").value || "");
   if (v.includes(".") && !mine.includes(v) && !BASE.includes(v)) { mine.push(v); try { localStorage.setItem("shabeeh-mine", JSON.stringify(mine)); } catch (e) {} }
-  document.getElementById("add").value = ""; renderList(); run();
+  document.getElementById("add").value = ""; renderList(); refreshOut();
 });
-document.getElementById("resetBtn").addEventListener("click", () => { mine = []; try { localStorage.removeItem("shabeeh-mine"); } catch (e) {} renderList(); run(); });
+document.getElementById("resetBtn").addEventListener("click", () => { mine = []; try { localStorage.removeItem("shabeeh-mine"); } catch (e) {} renderList(); refreshOut(); });
+document.getElementById("tabLink").addEventListener("click", () => setMode("link"));
+document.getElementById("tabMail").addEventListener("click", () => setMode("mail"));
+document.getElementById("goMail").addEventListener("click", runMail);
+document.querySelectorAll("[data-mail]").forEach(b => b.addEventListener("click", () => { qe.value = SAMPLE_MAILS[b.dataset.mail] || ""; runMail(); }));
+document.getElementById("eml").addEventListener("change", e => {
+  const f = e.target.files && e.target.files[0];
+  if (!f) return;
+  const rd = new FileReader();
+  rd.onload = () => { qe.value = String(rd.result); runMail(); };
+  rd.readAsText(f);
+});
 renderList(); applyLang(lang);
+if (location.hash === "#email") setMode("mail");
 }
 </script>
 </body>

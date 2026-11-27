@@ -5,7 +5,14 @@ page = (here / "template.html").read_text(encoding="utf-8")
 engine = (here / "engine.js").read_text(encoding="utf-8")
 out = here.parent / "docs" / "index.html"
 out.parent.mkdir(exist_ok=True)
-out.write_text(page.replace("/*ENGINE*/", engine), encoding="utf-8")
+import json
+email = (here / "email.js").read_text(encoding="utf-8")
+samples_dir = here.parent / "samples" / "emails"
+samples = {key: (samples_dir / name).read_text(encoding="utf-8") for key, name in
+           [("ar", "arabic_bank_phish.eml"), ("pp", "paypal_limited_phish.eml"), ("ok", "paypal_genuine.eml")]}
+page = page.replace("/*ENGINE*/", engine).replace("/*EMAIL*/", email)
+page = page.replace("/*SAMPLES*/{}", json.dumps(samples, ensure_ascii=False).replace("</", "<\\/"))
+out.write_text(page, encoding="utf-8")
 print(f"built {out}")
 # The browser extension uses the same engine.
 (here.parent / "extension" / "engine.js").write_text(engine, encoding="utf-8")

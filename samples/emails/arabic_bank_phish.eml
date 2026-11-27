@@ -1,0 +1,35 @@
+From: =?utf-8?b?2YXYtdix2YEg2KfZhNix2KfYrNit2Yo=?= <alerts@alrajhi-secure.com>
+Reply-To: rajhi.support.center@gmail.com
+To: customer@example.com
+Subject: =?utf-8?b?2KrZhtio2YrZhyDYudin2KzZhDog2KrZhSDYpdmK2YLYp9mBINio2LfYp9mC2Ko=?=
+ =?utf-8?b?2YM=?=
+Date: Thu, 26 Nov 2026 09:14:00 +0300
+Authentication-Results: mx.example.com;
+ spf=fail smtp.mailfrom=alrajhi-secure.com;
+ dkim=none; dmarc=fail header.from=alrajhi-secure.com
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="b1"
+
+--b1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+=D8=B9=D9=85=D9=8A=D9=84=D9=86=D8=A7 =D8=A7=D9=84=D8=B9=D8=B2=D9=8A=D8=B2=
+=D8=8C =D8=AA=D9=85 =D8=A5=D9=8A=D9=82=D8=A7=D9=81 =D8=A8=D8=B7=D8=A7=D9=82=
+=D8=AA=D9=83 =D9=85=D8=A4=D9=82=D8=AA=D8=A7=D9=8B. =D8=AD=D8=AF=D9=91=D8=AB=
+ =D8=A8=D9=8A=D8=A7=D9=86=D8=A7=D8=AA=D9=83 =D8=AE=D9=84=D8=A7=D9=84 24 =D8=
+=B3=D8=A7=D8=B9=D8=A9: https://alrajhibank.com.sa.verify-now.xyz/login?id=
+=3D8841
+--b1
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGJvZHkgZGlyPSJydGwiPjxwPti52YXZitmE2YbYpyDYp9mE2LnYstmK2LLYjDwvcD48
+cD7YqtmFINil2YrZgtin2YEg2KjYt9in2YLYqtmDINmF2KTZgtiq2KfZiyDYqNiz2KjYqCDZhti0
+2KfYtyDYutmK2LEg2YXYudiq2KfYry4g2YrYsdis2Ykg2KrYrdiv2YrYqyDYqNmK2KfZhtin2KrZ
+gyDYrtmE2KfZhCAyNCDYs9in2LnYqSDYudio2LEg2KfZhNix2KfYqNi3OjwvcD4KPHA+PGEgaHJl
+Zj0iaHR0cHM6Ly9hbHJhamhpYmFuay5jb20uc2EudmVyaWZ5LW5vdy54eXovbG9naW4/aWQ9ODg0
+MSI+YWxyYWpoaWJhbmsuY29tLnNhPC9hPjwvcD48cD7Zhdi12LHZgSDYp9mE2LHYp9is2K3Zijwv
+cD48L2JvZHk+PC9odG1sPg==
+
+--b1--

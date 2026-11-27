@@ -18,6 +18,7 @@ It comes in three parts:
 | **Detection engine** (Python) | Scores any domain 0–100 and explains why |
 | **Live monitor** (Python) | Reads Certificate Transparency logs directly (RFC 6962) and flags new lookalike domains as soon as they get a TLS certificate |
 | **Website** (JavaScript) | Paste an SMS or link; see the domain letter by letter with fake characters highlighted. Runs fully in the browser, in Arabic and English |
+| **Phishing email check** (Python + JavaScript) | Paste an email or upload a `.eml` file: lookalike sender, deceptive display name, Reply-To, SPF/DKIM/DMARC, lying links, pressure words, risky attachments |
 | **Browser extension** (Chrome / Edge / Brave) | Red warning banner on lookalike sites, warnings when hovering suspicious links, and a coloured toolbar badge |
 
 ## ✨ What it detects
@@ -68,6 +69,30 @@ python tools/generate_variants.py paypal.com | python -m shabeeh scan -
 # Run the tests
 python -m unittest -v
 ```
+
+## 📧 Phishing emails
+
+```bash
+python -m shabeeh email samples/emails/arabic_bank_phish.eml
+python -m shabeeh email message.eml --json
+```
+
+| Check | Example | Points |
+|---|---|---|
+| `auth-fail`: SPF / DKIM / DMARC failed | `spf=fail dmarc=fail` | 30 |
+| `sender-lookalike`: sender domain imitates a brand | `service@paypa1-billing.com` | up to 60 |
+| `display-spoof`: display name claims a brand | `"مصرف الراجحي" <alerts@alrajhi-secure.com>` | 45 |
+| `freemail`: brand writing from a free mailbox | `"Absher" <…@gmail.com>` | +15 |
+| `reply-to`: replies go somewhere else | Reply-To a Gmail address | 20–25 |
+| `link-mismatch`: link text shows one site, opens another | text `alrajhibank.com.sa` → `…verify-now.xyz` | 40 |
+| `bad-link`: lookalike link domain | `absher-update.net` | up to 60 |
+| `ip-link`: link to a bare IP address | `http://185.23.44.10/login` | 30 |
+| `pressure`: urgency words (Arabic + English) | "عاجل", "خلال 24 ساعة", "verify your account" | 5 each (max 20) |
+| `attachment`: risky attachment | `invoice.pdf.html`, `.exe`, `.iso` | 15–50 |
+
+The parser handles MIME multipart, base64, quoted-printable and RFC 2047 encoded Arabic headers.
+It is small on purpose and mirrors `web/email.js`, and a test checks that both give identical results.
+Sample emails live in `samples/emails/`.
 
 ## 📡 Live monitoring
 
@@ -127,11 +152,13 @@ shabeeh/
 │   ├── ctlog.py         # direct CT log reader (RFC 6962) + DER certificate parser
 │   ├── sources.py       # certstream, crt.sh and demo sources
 │   ├── monitor.py       # monitoring loop and alerts
+│   ├── email_check.py   # phishing-email analyzer
 │   └── cli.py           # command line
 ├── web/                 # website sources (engine.js, template.html, build.py)
 ├── docs/                # built website for GitHub Pages
 ├── extension/           # Chrome / Edge / Brave extension (Manifest V3)
-├── tests/               # 41 tests, including Python/JavaScript parity
+├── samples/emails/      # phishing and genuine sample emails
+├── tests/               # 50 tests, including Python/JavaScript parity
 ├── tools/
 ├── protected_domains.txt
 ├── allowlist.txt
@@ -144,6 +171,8 @@ shabeeh/
 - [x] Live monitoring from Certificate Transparency logs
 - [x] "Check a link" website (Arabic / English)
 - [x] Browser extension
+- [x] Phishing email analysis
+- [ ] Email warnings inside Gmail / Outlook web (extension)
 - [ ] Enrichment: domain age (WHOIS), DNS, page screenshot
 - [ ] Telegram alerts and a monitoring dashboard
 - [ ] A one-month report on lookalike domains targeting Gulf brands
