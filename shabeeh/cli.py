@@ -111,6 +111,32 @@ def cmd_hunt(args, protected, allow, color):
     return 0
 
 
+def cmd_email(args, protected, allow, color):
+    from .email_check import analyze_email, describe
+    for path in args.files:
+        raw = sys.stdin.read() if path == "-" else Path(path).read_text(encoding="utf-8", errors="replace")
+        r = analyze_email(raw, protected, allow)
+        if args.json:
+            print(json.dumps({"file": path, **r.to_dict()}, ensure_ascii=False))
+            continue
+        print(paint(f"[{r.level:<6} {r.score:>3}] {path}", r.level, color)
+              + (f"  imitates: {r.target}" if r.target else ""))
+        if r.has_headers:
+            s = r.sender
+            print(f"      From:    {s['name'] + ' ' if s['name'] else ''}<{s['address']}>")
+            if r.reply_to.get("address"):
+                print(f"      Reply-To: {r.reply_to['address']}")
+            print(f"      Subject: {r.subject}")
+            if r.auth:
+                print("      Auth:    " + "  ".join(f"{k}={v}" for k, v in r.auth.items()))
+        else:
+            print("      (no headers: paste the full email for sender checks)")
+        for f in r.findings:
+            print(f"      - {f.kind} (+{f.points}): {describe(f)}")
+        print()
+    return 0
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(
         prog="shabeeh",
@@ -160,6 +186,10 @@ def main(argv=None):
                    help="search word (repeatable). Default: protected brand names")
     h.add_argument("--min-score", type=int, default=30)
 
+    e = sub.add_parser("email", parents=[common],
+                       help="analyse a phishing email (.eml file or pasted text, '-' = stdin)")
+    e.add_argument("files", nargs="+")
+
     args = ap.parse_args(argv)
     if args.cmd == "skeleton":
         print(skeleton(args.text))
@@ -174,6 +204,8 @@ def main(argv=None):
         return cmd_monitor(args, protected, allow, color)
     if args.cmd == "hunt":
         return cmd_hunt(args, protected, allow, color)
+    if args.cmd == "email":
+        return cmd_email(args, protected, allow, color)
     domains = args.domains if args.cmd == "check" else read_domains(args.file)
     min_score = getattr(args, "min_score", 0)
 

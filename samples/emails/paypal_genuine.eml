@@ -1,0 +1,9 @@
+From: PayPal <service@paypal.com>
+To: you@example.com
+Subject: You sent a payment
+Date: Wed, 25 Nov 2026 18:20:00 +0000
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=paypal.com; dkim=pass header.d=paypal.com; dmarc=pass header.from=paypal.com
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<html><body><p>You sent $25.00 USD to Sara.</p><p><a href="https://www.paypal.com/myaccount/transactions">View transaction</a></p></body></html>
