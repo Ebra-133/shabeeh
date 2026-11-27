@@ -19,7 +19,7 @@ It comes in three parts:
 | **Live monitor** (Python) | Reads Certificate Transparency logs directly (RFC 6962) and flags new lookalike domains as soon as they get a TLS certificate |
 | **Website** (JavaScript) | Paste an SMS or link; see the domain letter by letter with fake characters highlighted. Runs fully in the browser, in Arabic and English |
 | **Phishing email check** (Python + JavaScript) | Paste an email or upload a `.eml` file: lookalike sender, deceptive display name, Reply-To, SPF/DKIM/DMARC, lying links, pressure words, risky attachments |
-| **Browser extension** (Chrome / Edge / Brave) | Red warning banner on lookalike sites, warnings when hovering suspicious links, and a coloured toolbar badge |
+| **Browser extension** (Chrome / Edge / Brave) | Red warning banner on lookalike sites, warnings when hovering suspicious links, phishing warnings inside Gmail, and a coloured toolbar badge |
 
 ## ✨ What it detects
 
@@ -132,6 +132,7 @@ The `extension/` folder is a Manifest V3 extension for Chrome, Edge and Brave, b
 
 - **Warning banner** on any site that imitates a protected domain, with a button to the real site.
 - **Hover warnings:** point at a suspicious link and see who it imitates before you click.
+- **Gmail warnings:** open a phishing email in Gmail and a red warning appears above it, with the reasons. Gmail does not show raw headers, so this uses the sender, subject, body and links; for SPF/DKIM/DMARC checks paste the full email on the website.
 - **Toolbar badge:** `!` dangerous, `?` suspicious, `✓` official; the popup shows the reasons and checks any link you paste.
 - Arabic or English, following the browser language. Nothing leaves the device.
 
@@ -172,7 +173,8 @@ shabeeh/
 - [x] "Check a link" website (Arabic / English)
 - [x] Browser extension
 - [x] Phishing email analysis
-- [ ] Email warnings inside Gmail / Outlook web (extension)
+- [x] Email warnings inside Gmail (extension)
+- [ ] Outlook web support
 - [ ] Enrichment: domain age (WHOIS), DNS, page screenshot
 - [ ] Telegram alerts and a monitoring dashboard
 - [ ] A one-month report on lookalike domains targeting Gulf brands
