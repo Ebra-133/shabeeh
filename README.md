@@ -2,6 +2,8 @@
 
 English · **[العربية](README.ar.md)**
 
+**[🌐 Live demo](https://ebra-133.github.io/shabeeh)** · **[🧩 Download the browser extension](https://ebra-133.github.io/shabeeh/shabeeh-extension.zip)**
+
 **A lookalike-domain detector with first-class support for Arabic homoglyphs.**
 
 Phishers register domains that *look* like your bank: `paypa1.com`, `аpple.com` with a Cyrillic `а`,
@@ -108,7 +110,7 @@ The `extension/` folder is a Manifest V3 extension for Chrome, Edge and Brave, b
 - **Toolbar badge:** `!` dangerous, `?` suspicious, `✓` official; the popup shows the reasons and checks any link you paste.
 - Arabic or English, following the browser language. Nothing leaves the device.
 
-**Install (developer mode):** open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and choose the `extension` folder.
+**[⬇ Download the extension](https://ebra-133.github.io/shabeeh/shabeeh-extension.zip)**, unzip it, open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and choose the `shabeeh-extension` folder.
 
 ## ⚙️ Configuration
 
