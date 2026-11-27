@@ -2,7 +2,7 @@
 const SHB = (() => {
   const BASE = ["paypal.com","apple.com","google.com","microsoft.com","amazon.com","netflix.com","alrajhibank.com.sa","emiratesnbd.com","nbk.com","kfh.com","qnb.com","absher.sa","stc.com.sa","etisalat.ae","du.ae","aramex.com","noon.com","الراجحي.السعودية"];
   const ALLOW = ["googleapis.com","googleusercontent.com","gstatic.com","amazonaws.com","cloudfront.net","paypalobjects.com","microsoftonline.com","icloud.com"];
-  const lang = (navigator.language || "en").startsWith("ar") ? "ar" : "en";
+  const browserLang = (navigator.language || "en").startsWith("ar") ? "ar" : "en";
 
   const T = {
     ar: {
@@ -58,8 +58,9 @@ const SHB = (() => {
   };
 
   const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  const load = () => new Promise(res => chrome.storage.local.get({mine: [], ignored: []}, res));
+  // lang: the user's choice from the popup, or the browser language.
+  const load = () => new Promise(res => chrome.storage.local.get({mine: [], ignored: [], lang: browserLang}, res));
   const protectedList = mine => [...BASE, ...mine].map(Shabeeh.toUnicode);
   const levelOf = r => r.official ? "OFFICIAL" : r.level;
-  return { BASE, ALLOW, lang, t: T[lang], esc, load, protectedList, levelOf };
+  return { BASE, ALLOW, T, esc, load, protectedList, levelOf };
 })();

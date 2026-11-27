@@ -1,8 +1,8 @@
 // Runs on every page: checks the site itself and links the user hovers.
 (async () => {
-  const { mine, ignored } = await SHB.load();
+  const { mine, ignored, lang } = await SHB.load();
   const P = SHB.protectedList(mine);
-  const L = SHB.t;
+  const L = SHB.T[lang] || SHB.T.en;
   const host = location.hostname;
   const r = Shabeeh.analyze(host, P, SHB.ALLOW);
 
