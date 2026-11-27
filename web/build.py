@@ -16,6 +16,7 @@ out.write_text(page, encoding="utf-8")
 print(f"built {out}")
 # The browser extension uses the same engine.
 (here.parent / "extension" / "engine.js").write_text(engine, encoding="utf-8")
+(here.parent / "extension" / "email.js").write_text(email, encoding="utf-8")
 print("copied engine.js to extension/")
 
 # Downloadable extension for the website: docs/shabeeh-extension.zip

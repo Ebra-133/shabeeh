@@ -15,6 +15,7 @@ function applyTexts() {
   $("go").textContent = L.checkBtn;
   $("addBtn").textContent = L.add;
   $("foot").textContent = L.footer;
+  $("fullMail").textContent = L.fullMail;
 }
 function card(r) {
   const key = SHB.levelOf(r);
