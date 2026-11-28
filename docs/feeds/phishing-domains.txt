@@ -1,16 +1,17 @@
-# Shabeeh phishing-domain mirror - 791 domains
+# Shabeeh phishing-domain mirror - 784 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-11-28T15:40+00:00
+# Updated: 2026-11-28T23:45+00:00
+098532-kraken.com
 1056804.com
 19349144-coinbase.com
 199281-coinbase.com
 2017-facebook.blogspot.com
+258660e1-client.id
 3177550-coinbase.com
 58733.sbs
 6710014.cc
 6zq29sv30sj6vz12va7.cfd
 822312-coinbase.com
-879512.top
 a2zapk.co
 a2zapk.dev
 a3.coinbase-secured.com
@@ -36,6 +37,7 @@ amazon-slots.buzz
 amazon-slots.digital
 amnesiacuracao.com
 anacms1.coinbase-secured.com
+antimoney-laundering.org
 apexrecoveryconsulting.com.glovonetwork.com
 apis.coinbase-secured.com
 app-trezor-starts.pages.dev
@@ -45,6 +47,7 @@ apple-supportt.click
 appleid-icloudmac.com
 appleinc-support.info
 argocts.com
+armazon.me
 ashy-moss-0bc074f03.5.azurestaticapps.net
 asso-entrautres.fr
 att-mail-com-110087.square.site
@@ -56,10 +59,10 @@ bankofamericatreasury.info
 barclaysea.com
 barclaysiportalfraudcentre.com
 barclaysnetchatinfo.com
+bbdbw.shop
 bbvaexperiences.com
 bbvalues.uk
 bdbddb.sbs
-bddbdb.sbs
 berbagi-facebook.blogspot.com
 beritanasional.eu.org
 beta-instagram.vercel.app
@@ -77,6 +80,7 @@ binancelivetrade.blogspot.com
 binancenn.com
 binanceokc.com
 binancereferralid.github.io
+binancethperks.com
 binanceuz.co
 binancewallett.blogspot.com
 bnext.es
@@ -130,7 +134,7 @@ com-microsoftonline-ondrive.ca
 coma3.coinbase-secured.com
 comcastupdate1b.weebly.com
 comtqnxbwrc.coinbase-secured.com
-comunamazon.org
+comwellsfargo.com
 comwtsfiopg.coinbase-secured.com
 correosicri.cc
 correosncr.cc
@@ -145,7 +149,6 @@ dhl-paketstatus.de
 dhlexpressservice.com
 dir.com.my
 discoveryloft.com
-dk-oferta9157.sbs
 docs--trezr-css.gitbook.io
 docs-google.com
 dogsitters.ie
@@ -247,7 +250,6 @@ facebookaccountsmanager.blogspot.com
 facebookahla.blogspot.com
 facebookbfacebook.blogspot.com
 facebookbusiines.github.io
-facebookcomprimisingourrights.blogspot.com
 facebookctf.vercel.app
 facebookcustomersupportnumber25.blogspot.com
 facebookfakelogin.blogspot.com
@@ -284,6 +286,7 @@ facebookwebsite9.blogspot.com
 fedexdelivery.pages.dev
 fedexinvoicedelivery.pages.dev
 fedexsv.com
+fnamazon.com
 foroshgahma.com
 forsakens-crew-teman-facebook.blogspot.com
 fotos-icloud.info
@@ -296,6 +299,7 @@ get-googlemeet.com
 getdigicore.com
 ggzh-google.com.cn
 glallegro.com
+gls-groaup.bond
 goku8.workers.dev
 google-8t7.pages.dev
 google-advertising.co.za
@@ -332,7 +336,6 @@ googlesupportt.netlify.app
 granometrics.io
 gruposuplidores.com
 hashnode.dev
-hke-whatsapp.com
 hkk-whatsapp.com
 hotmail-two.vercel.app
 hotmail666.com
@@ -347,11 +350,8 @@ icloud-my.rip
 icloud-ny.rip
 icloud.you
 icloudhelp.com
-icloudservice.nl
-icloudsupportpr.ink
 id-paypalservice.dev
 id53455.shop
-ideeo.mx
 info-eng-ledgerlive-learn.typedream.app
 info-facebook.blogspot.com
 ingdirect-accesoweb-login.com
@@ -417,7 +417,6 @@ itcserv.net
 jayaram0550.github.io
 jfdaily.sbs
 jp-coinbase.com
-jrni.com
 kinoloft.de
 klarnaplayes.shop
 kraken--17att.net
@@ -465,7 +464,6 @@ m-microsoft.com
 m.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site
 m365cloud-microsoft.com
 m4ntapaset.ink
-macieladvogados.com
 mail.cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 mail.cashapp-account-security-check.165-154-255-254.cpanel.site
 mail.cashapp-secure-account-access.165-154-255-254.cpanel.site
@@ -504,6 +502,7 @@ microsoftjk.eu.org
 microsoftonline-sharepoint.online
 microsoftsignin.azurewebsites.net
 microsoftwordob.blogspot.com
+milkbreakers.com
 mirror-google.com
 monjaro-amazon.com
 moonstream-instagram-com.vercel.app
@@ -516,14 +515,12 @@ mybluehost.me
 mylogin-microsoftonline.com
 mytemp.website
 neda-facebook.blogspot.com
-netflix-bobby.web.app
-netflix-clon-eight-beta.vercel.app
+netflix-actualizar.com
 netflix-col.vercel.app
 netflix-coral-zeta.vercel.app
 netflix-dashboard-login.03-022-22-000.cpanel.site
 netflix-dashboard-login.8-219-97-148.cpanel.site
 netflix-homepage-pi.vercel.app
-netflix-seven-rose.vercel.app
 netflix-signin-update-payment-secured-billing-mainapp.35-179-33-128.cpanel.site
 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
 netflix-support-center.com
@@ -536,7 +533,6 @@ netflix6.com
 netflixa.shop
 netflixbymanoj.vercel.app
 netflixfeitoaqui.com.br
-netflixinyourneighborhoodnm.com
 netflixmedia.com
 netflixquebec.blogspot.com
 netflixuae.com
@@ -551,9 +547,8 @@ o356.ee
 oauthe-xfinity-comm.weebly.com
 oauthe-xfinity.weebly.com
 oauthes-xfinity.weebly.com
-oe63rtaa.cfd
 ofe.lol
-oferta-9511.sbs
+oferta2568902.top
 office365licensingsupport.com
 onedrive-live-shared-folder-attachment-microsoft365.com
 onedrive.business
@@ -564,9 +559,9 @@ openseadeals.shop
 opensealogin1.blogspot.com
 openseaproks007.vercel.app
 openseavxr.vercel.app
-ospwpw.sbs
 ossama-instagram.vercel.app
 outlook-8.onrender.com
+outlook-cloud-microsoft-aakalgaaaaaahyqdeapmec2bya.com
 outlook-live365.github.io
 outlook-mailer.com
 outlook-notifications.com
@@ -578,7 +573,6 @@ page-instagram.vercel.app
 page-kucoin-en-us.typedream.app
 pagina-inicial-instagram-anesoledar.vercel.app
 pagina-inicial-instagram.vercel.app
-paivudinho.github.io
 paxgold-binance.com.cn
 paykmc.com
 paypal-com-aspi-dll.us
@@ -591,9 +585,9 @@ perfectgiftchoice.life
 ph-whatsapp.com
 photos-instagram.vercel.app
 phpmyadmin.coinbase-secured.com
-pl-oferta90230982390.cfd
 platform-kraken.cc
 play-amazon.site
+pm-offera12812.top
 poland321.sbs
 porrtal-stpmex.com
 portall-stpmex.com
@@ -646,13 +640,10 @@ signin.broker
 sk-facebook.blogspot.com
 sklsklpss.top
 skylar.web.id
-slsaadsss.top
 smallflyingarts.net
 snmxtehc.coinbase-secured.com
-spellapp.com
 spotify-client-beta.vercel.app
 spotify-login-teal.vercel.app
-spotify-react-omega-murex.vercel.app
 spotifymode.org
 spotifypremiumapk.pk
 spotifypremiummodapk.com.co
@@ -703,12 +694,15 @@ trustwallet-ownership.net
 trustwallet-page.com
 trustwallet-tokentwtowner.vercel.app
 trustwalletindia-beta.vercel.app
+trustwalletinternational.com
 tunishopia.tn
 twitterbikeusahq.shop
+under-security.in
 uniswap-binance.cn
 updata.net.cn
 uppdw.sbs
 us23zoom.us
+us24zoom.us
 user.coinbase-secured.com
 usps-vmts.azurewebsites.net
 uspsaunitedworkforce.com
@@ -735,7 +729,7 @@ webaccess-alert.com
 webmail.glovonetwork.com
 webpage-edge-start-trezo.pages.dev
 wellsfargobanking.app
-wellsfargocentersuites.com
+wellsfargocustomerservice.com
 whatsapp-dp-images.in
 whatsapp-fast.vercel.app
 whatsapp-iamsuyash.vercel.app
@@ -753,6 +747,8 @@ wolfpackadventure.surf
 worldtk-whatsapp.com.cn
 wthpqpte.login.microsoftonline-billing-verification-secured-help.54-037-73-097.cpanel.site
 ww-facebook.blogspot.com
+wwvw-iclouds.help
+www-kucoin.pages.dev
 www.netflix-signin-update-payment-secured-billing-mainsec.54-037-73-097.cpanel.site
 www.www.amazon-signin-update-payment-secure-verify-billing-mainsec.54-037-73-097.cpanel.site
 www.www.amazon-signin-update-payment-secure-verify-billing-mainsec.8-219-97-148.cpanel.site
@@ -775,11 +771,8 @@ xfinityteamhelper.weebly.com
 xfinityteamlogin.weebly.com
 xfinitywebslogin.weebly.com
 xucoxuqh.amazon-signin-update-payment-secure-verify-billing-mainsec.54-037-73-097.cpanel.site
-yahoo-9game.com.cn
-yahoo-c7entertainment.com.cn
 yahoo888.xyz
 yahooinfo.coinbase-secured.com
-youknowwho-67.github.io
 yunjin-tec.com
 yuwenmi.sbs
 yzz.me
