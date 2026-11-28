@@ -109,6 +109,11 @@ h2{font-size:clamp(24px,3.4vw,32px);line-height:1.15;margin:0 0 18px}
 .links code{font:500 14px "IBM Plex Mono",monospace;overflow-wrap:anywhere}
 .links small{display:block;color:var(--mute)}
 .hint2{font-size:14px;color:var(--mute);margin:10px 0 0}
+.tog{display:flex;align-items:center;gap:10px;margin-top:14px;font-weight:600;cursor:pointer}
+.tog input{width:20px;height:20px;accent-color:var(--safe)}
+.onl{display:flex;flex-wrap:wrap;gap:8px 18px;padding:12px 22px;border-bottom:1px solid var(--line);font-size:14px;color:var(--mute)}
+.onl b{color:var(--ink);font-weight:600}
+.onl .bad{color:#ff9d8a}.onl .ok{color:var(--safe)}
 footer{padding:26px 0 40px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 footer p{margin:0 0 6px}
 @media(max-width:720px){.steps{grid-template-columns:minmax(0,1fr)}}
@@ -157,6 +162,8 @@ footer p{margin:0 0 6px}
     <button class="chip" data-ex="https://paypal.com@secure-login.xyz" data-t="ex4"></button>
     <button class="chip" data-ex="absher-update.net" data-t="ex5"></button>
   </div>
+  <label class="tog"><input type="checkbox" id="onl" checked> <span data-t="onlToggle"></span></label>
+  <p class="hint2" data-t="onlNote"></p>
 </div>
 
 <div id="out" aria-live="polite"></div>
@@ -362,7 +369,27 @@ const Shabeeh = (() => {
     for (const m of text.matchAll(re)) { const d = m[0].replace(/[.\-]+$/, ""); if (!found.includes(d)) found.push(d); }
     return found;
   }
-  return { analyze, extract, toUnicode, skeleton, splitDomain, script, CHAR, ASCII, PERSIAN, INVISIBLE, TATWEEL };
+  // Is a host (or one of its parent domains) on a phishing blocklist?
+  function isListed(host, list) {
+    if (!list || !list.size) return false;
+    const labels = toUnicode(host).replace(/^www\./, "").split(".");
+    for (let i = 0; i < labels.length - 1; i++) if (list.has(labels.slice(i).join("."))) return true;
+    return false;
+  }
+  // Add online evidence (blocklist hit, domain age) to an offline result.
+  function enrich(r, info) {
+    if (r.official || !info) return r;
+    const out = { ...r, findings: r.findings.map(f => ({ ...f, info: { ...f.info } })), online: info };
+    if (info.listed) out.findings.push(F("blocklisted", 80, {}));
+    if (info.ageDays != null && info.ageDays >= 0) {
+      if (info.ageDays < 30) out.findings.push(F("new-domain", 30, { days: info.ageDays }));
+      else if (info.ageDays < 90) out.findings.push(F("new-domain", 15, { days: info.ageDays }));
+    }
+    out.score = Math.min(100, out.findings.reduce((a, f) => a + f.pts, 0));
+    out.level = level(out.score);
+    return out;
+  }
+  return { analyze, extract, enrich, isListed, toUnicode, skeleton, splitDomain, script, CHAR, ASCII, PERSIAN, INVISIBLE, TATWEEL };
 })();
 if (typeof module !== "undefined") module.exports = Shabeeh;
 
@@ -541,6 +568,90 @@ if (typeof module !== "undefined") module.exports = ShabeehEmail;
 
 </script>
 <script>
+// Optional online checks for the website (mirrors shabeeh/online.py).
+// - Phishing list: downloaded once and matched locally (nothing is sent).
+// - Domain age: RDAP lookup; only the registrable domain name is sent.
+const ShabeehOnline = (() => {
+  const FEED = "https://raw.githubusercontent.com/Ebra-133/shabeeh/main/docs/feeds/phishing-domains.txt";
+  const BOOTSTRAP = "https://data.iana.org/rdap/dns.json";
+  let listPromise = null, bootPromise = null;
+  const ages = new Map();
+
+  function parseFeed(text) {
+    const out = new Set();
+    for (let line of text.split(/\r?\n/)) {
+      line = line.split("#")[0].trim();
+      if (!line) continue;
+      let t = line.split(/\s+/).pop().replace(/^[a-z]+:\/\//i, "").split("/")[0].split(":")[0].toLowerCase().replace(/^\.+|\.+$/g, "");
+      if (t.startsWith("www.")) t = t.slice(4);
+      if (t.includes(".") && !/^\d{1,3}(\.\d{1,3}){3}$/.test(t)) out.add(Shabeeh.toUnicode(t));
+    }
+    return out;
+  }
+  async function get(url, ms = 9000) {
+    const ctl = new AbortController();
+    const timer = setTimeout(() => ctl.abort(), ms);
+    try {
+      const r = await fetch(url, { signal: ctl.signal, headers: { Accept: "application/rdap+json, application/json, text/plain" } });
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r;
+    } finally { clearTimeout(timer); }
+  }
+  function blocklist(url = FEED) {
+    if (!listPromise) listPromise = get(url, 20000).then(r => r.text()).then(parseFeed).catch(() => { listPromise = null; return null; });
+    return listPromise;
+  }
+  function registered(rdap) {
+    const ev = (rdap.events || []).find(e => e.eventAction === "registration" && e.eventDate);
+    const d = ev ? new Date(ev.eventDate) : null;
+    return d && !isNaN(d) ? d : null;
+  }
+  async function rdapBase(tld) {
+    if (!bootPromise) bootPromise = get(BOOTSTRAP).then(r => r.json()).then(j => {
+      const map = {};
+      for (const [tlds, urls] of j.services || []) {
+        const base = (urls.find(u => u.startsWith("https://")) || urls[0]).replace(/\/?$/, "/");
+        for (const t of tlds) map[t.toLowerCase()] = base;
+      }
+      return map;
+    }).catch(() => ({}));
+    return (await bootPromise)[tld];
+  }
+  // Days since registration, or null when unknown (some ccTLDs have no RDAP).
+  async function ageDays(domain, now = new Date()) {
+    const p = Shabeeh.splitDomain(Shabeeh.toUnicode(domain));
+    const reg = p.suffix ? p.core + "." + p.suffix : p.core;
+    if (ages.has(reg)) return ages.get(reg);
+    const job = (async () => {
+      let ascii;
+      try { ascii = new URL("http://" + reg).hostname; } catch (e) { return null; }
+      const urls = [];
+      const base = await rdapBase(ascii.split(".").pop());
+      if (base) urls.push(base + "domain/" + ascii);
+      urls.push("https://rdap.org/domain/" + ascii);
+      for (const u of urls) {
+        try {
+          const d = registered(await (await get(u)).json());
+          if (d) return { days: Math.max(0, Math.floor((now - d) / 86400000)), created: d.toISOString().slice(0, 10) };
+        } catch (e) { /* try the next server */ }
+      }
+      return null;
+    })();
+    ages.set(reg, job);
+    return job;
+  }
+  // Everything the page needs for one result.
+  async function lookup(host) {
+    const [list, age] = await Promise.all([blocklist(), ageDays(host)]);
+    return { listed: list ? Shabeeh.isListed(host, list) : false, listOk: !!list, listSize: list ? list.size : 0,
+             ageDays: age ? age.days : null, created: age ? age.created : null };
+  }
+  return { lookup, parseFeed, ageDays, blocklist };
+})();
+if (typeof module !== "undefined") module.exports = ShabeehOnline;
+
+</script>
+<script>
 {
 const BASE = ["paypal.com","apple.com","google.com","microsoft.com","amazon.com","netflix.com","alrajhibank.com.sa","emiratesnbd.com","nbk.com","kfh.com","qnb.com","absher.sa","stc.com.sa","etisalat.ae","du.ae","aramex.com","noon.com","الراجحي.السعودية"];
 const ALLOW = ["googleapis.com","googleusercontent.com","gstatic.com","amazonaws.com","cloudfront.net","paypalobjects.com","microsoftonline.com","icloud.com"];
@@ -558,6 +669,13 @@ const I18N = {
   s1h: "يفك الترميز", s1p: "روابط تبدأ بـ xn-- تخفي شكلها الحقيقي. نحوّلها للحروف اللي بتشوفها فعلاً في المتصفح.",
   s2h: "يبني الهيكل", s2p: "كل حرف يشبه غيره يتحول لحرف موحد. إذا تطابق الهيكل مع موقع رسمي، فالشكل واحد عند الإنسان.",
   s3h: "يعطي نقاط", s3p: "حرف شبيه 60، حرف مخفي 40، خلط أبجديات 35، خطأ كتابي 45، كلمات طُعم مثل login و تحديث 5 لكل كلمة.",
+  onlToggle: "🌐 فحص من الإنترنت: عمر النطاق وقوائم مواقع التصيّد",
+  onlNote: "قائمة مواقع التصيّد تنزل لجهازك وتنفحص عندك. وعشان نعرف عمر النطاق، ينرسل اسم النطاق بس للسجل الرسمي (RDAP).",
+  oAge: "عمر النطاق", oList: "قوائم التصيّد", oWait: "جاري الفحص…", oUnknown: "غير معروف",
+  oDays: (d, c) => d < 1 ? `انسجل اليوم (${c})` : d < 365 ? `${d} يوم (من ${c})` : `${Math.floor(d / 365)} سنة (من ${c})`,
+  oListed: "⚠ موجود كموقع تصيّد معروف", oClean: "غير موجود", oListFail: "ما قدرنا نحمّل القائمة",
+  fBlock: ["موقع تصيّد معروف", () => "هذا النطاق موجود في قائمة مواقع التصيّد النشطة"],
+  fNew: ["نطاق جديد", i => `انسجل قبل ${i.days} يوم بس، ومواقع التصيّد عادة عمرها أيام`],
   tabLink: "رابط أو رسالة", tabMail: "إيميل",
   mailLabel: "الصق الإيميل كامل (يفضّل مع الـ headers)", upload: "📎 ارفع ملف ‎.eml", mx1: "تصيّد بنك عربي", mx2: "PayPal مزيف + مرفق", mx3: "إيميل حقيقي",
   mailHow: "تجيب الإيميل كامل من Gmail: افتح الإيميل ← ⋮ ← Show original ← Copy to clipboard. ومن Outlook: ... ← Save as أو View message source.",
@@ -581,7 +699,7 @@ const I18N = {
   e1: "حمّل الملف وفك ضغطه.", e2: "افتح المتصفح على الكمبيوتر.", e3a: "اكتب في شريط العنوان:", e4: "فعّل Developer mode (فوق).", e5: "اضغط Load unpacked واختر المجلد اللي فكيت فيه الملف (اللي فيه manifest.json).", e6: "ثبّت أيقونة شبيه في الشريط من زر 🧩.",
   protTitle: "المواقع المحمية", protNote: "يقارن شبيه أي رابط بهذي المواقع الرسمية. تقدر تضيف موقعك وينحفظ على جهازك.",
   add: "أضف", reset: "رجّع القائمة الأصلية",
-  f1: "الفحص يصير على جهازك بالكامل، وما نرسل الرابط لأي مكان.",
+  f1: "الفحص الأساسي يصير على جهازك. وإذا فعّلت الفحص من الإنترنت، ينرسل اسم النطاق بس لمعرفة عمره.",
   f2: "النتيجة تحليل آلي. إذا ما طلع تحذير، ما يعني إن الرابط آمن أكيد، فتأكد دائماً من التطبيق الرسمي.",
   f3: "شبيه مشروع مفتوح المصدر: محرك كشف بـ Python يراقب سجلات الشهادات، وهذي نسخته للمتصفح.",
   empty: "الصق رسالة أو رابط فوق واضغط افحص.", nolink: "ما لقينا رابط في النص. تأكد إنه فيه نطاق مثل example.com.",
@@ -621,6 +739,13 @@ const I18N = {
   s1h: "Decode", s1p: "Links starting with xn-- hide their real shape. We turn them back into the letters your browser actually shows.",
   s2h: "Build a skeleton", s2p: "Every look-alike character is folded into one canonical letter. If the skeleton matches an official site, a human sees the same thing.",
   s3h: "Score", s3p: "Look-alike letters 60, invisible characters 40, mixed alphabets 35, typo 45, bait words such as login or verify 5 each.",
+  onlToggle: "🌐 Online check: domain age and phishing lists",
+  onlNote: "The phishing list is downloaded and checked on your device. To find a domain's age, only the domain name is sent to the official registry (RDAP).",
+  oAge: "Domain age", oList: "Phishing lists", oWait: "Checking…", oUnknown: "unknown",
+  oDays: (d, c) => d < 1 ? `registered today (${c})` : d < 365 ? `${d} days (since ${c})` : `${Math.floor(d / 365)} years (since ${c})`,
+  oListed: "⚠ listed as a known phishing site", oClean: "not listed", oListFail: "list unavailable",
+  fBlock: ["Known phishing site", () => "This domain is on a list of active phishing sites"],
+  fNew: ["Brand-new domain", i => `Registered only ${i.days} days ago; phishing sites are usually days old`],
   tabLink: "Link or message", tabMail: "Email",
   mailLabel: "Paste the full email (headers included if you can)", upload: "📎 Upload .eml file", mx1: "Arabic bank phish", mx2: "Fake PayPal + attachment", mx3: "Genuine email",
   mailHow: "Get the full email in Gmail: open it → ⋮ → Show original → Copy to clipboard. In Outlook: … → Save as, or View message source.",
@@ -644,7 +769,7 @@ const I18N = {
   e1: "Download the file and unzip it.", e2: "Open your browser on a computer.", e3a: "Type in the address bar:", e4: "Turn on Developer mode (top corner).", e5: "Click Load unpacked and select the folder you unzipped (the one with manifest.json).", e6: "Pin Shabeeh to the toolbar from the 🧩 button.",
   protTitle: "Protected sites", protNote: "Every link is compared with these official domains. Add your own; it is saved on this device only.",
   add: "Add", reset: "Restore default list",
-  f1: "Everything runs on your device. The link is never sent anywhere.",
+  f1: "The core check runs on your device. With the online check on, only the domain name is sent, to look up its age.",
   f2: "This is an automated check. No warning does not guarantee a link is safe: when in doubt, use the official app.",
   f3: "Shabeeh is open source: a Python engine that watches Certificate Transparency logs, and this browser edition.",
   empty: "Paste a message or link above and press Check.", nolink: "No link found in the text. Make sure it contains a domain like example.com.",
@@ -724,9 +849,13 @@ function card(r) {
   const tgt = r.official ? L.belongs(esc(r.target)) : r.target ? L.imitates(esc(r.target)) : esc(L.nomatch);
   const raw = r.domain !== r.unicode ? `<p class="real">${esc(L.asReceived)} <code dir="ltr">${esc(r.domain)}</code></p>` : "";
   const reasons = r.findings.map(f => {
-    const [title, fn] = L.find[f.kind] || [f.kind, () => ""];
+    const [title, fn] = (f.kind === "blocklisted" ? L.fBlock : f.kind === "new-domain" ? L.fNew : L.find[f.kind]) || [f.kind, () => ""];
     return `<li><span class="pts">+${f.pts}</span><div><strong>${esc(title)}</strong><em>${esc(fn(f.info, L))}</em></div></li>`;
   }).join("");
+  const o = r.online;
+  const onl = r.official || !o ? "" : o.pending ? `<div class="onl">${esc(L.oWait)}</div>` :
+    `<div class="onl"><span>${esc(L.oAge)}: <b class="${o.ageDays != null && o.ageDays < 90 ? "bad" : ""}">${esc(o.ageDays != null ? L.oDays(o.ageDays, o.created) : L.oUnknown)}</b></span>
+     <span>${esc(L.oList)}: <b class="${o.listed ? "bad" : o.listOk ? "ok" : ""}">${esc(o.listed ? L.oListed : o.listOk ? L.oClean : L.oListFail)}</b></span></div>`;
   return `<article class="card">
     <div class="verdict">
       <div class="score" style="color:${color}">${r.score}<small>/100</small></div>
@@ -734,6 +863,7 @@ function card(r) {
       <div class="scale" aria-hidden="true"><i style="inset-inline-start:calc(${r.score}% - 2px)"></i></div>
       <div class="ticks" aria-hidden="true">${L.ticks.map(t => `<span>${esc(t)}</span>`).join("")}</div>
     </div>
+    ${onl}
     <div class="lens"><h3>${esc(L.lens)}</h3><div class="tiles" dir="${arabic ? "rtl" : "ltr"}">${tiles(r)}</div>${raw}</div>
     ${reasons ? `<div class="why"><h3>${esc(L.why)}</h3><ul>${reasons}</ul></div>` : `<div class="ok">${esc(r.official ? L.okOfficial : L.okNone)}</div>`}
   </article>`;
@@ -797,8 +927,16 @@ function run() {
   const found = Shabeeh.extract(text);
   if (!found.length) { out.innerHTML = `<div class="box ok">${esc(L.nolink)}</div>`; return; }
   const P = protectedList();
-  out.innerHTML = found.map(d => Shabeeh.analyze(d, P, ALLOW)).sort((a, b) => b.score - a.score).map(card).join("");
+  const base = found.map(d => Shabeeh.analyze(d, P, ALLOW));
+  const useOnline = document.getElementById("onl").checked && typeof ShabeehOnline !== "undefined";
+  const draw = list => { out.innerHTML = [...list].sort((a, b) => b.score - a.score).map(card).join(""); };
+  if (!useOnline) { draw(base); return; }
+  const token = ++runToken;
+  draw(base.map(r => r.official ? r : { ...r, online: { pending: true } }));
+  Promise.all(base.map(async r => r.official ? r : Shabeeh.enrich(r, await ShabeehOnline.lookup(r.unicode))))
+    .then(list => { if (token === runToken) draw(list); });
 }
+let runToken = 0;
 function renderList() {
   document.getElementById("plist").innerHTML = BASE.map(d => `<span dir="auto">${esc(d)}</span>`).join("") + mine.map(d => `<span class="mine" dir="auto">${esc(d)}</span>`).join("");
 }
@@ -825,6 +963,9 @@ document.getElementById("addBtn").addEventListener("click", () => {
   document.getElementById("add").value = ""; renderList(); refreshOut();
 });
 document.getElementById("resetBtn").addEventListener("click", () => { mine = []; try { localStorage.removeItem("shabeeh-mine"); } catch (e) {} renderList(); refreshOut(); });
+const onl = document.getElementById("onl");
+try { onl.checked = localStorage.getItem("shabeeh-online") !== "off"; } catch (e) {}
+onl.addEventListener("change", () => { try { localStorage.setItem("shabeeh-online", onl.checked ? "on" : "off"); } catch (e) {} run(); });
 document.getElementById("tabLink").addEventListener("click", () => setMode("link"));
 document.getElementById("tabMail").addEventListener("click", () => setMode("mail"));
 document.getElementById("goMail").addEventListener("click", runMail);

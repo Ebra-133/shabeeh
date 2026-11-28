@@ -16,6 +16,9 @@ function applyTexts() {
   $("addBtn").textContent = L.add;
   $("foot").textContent = L.footer;
   $("fullMail").textContent = L.fullMail;
+  $("lSet").textContent = L.settings;
+  $("tAge").textContent = L.setAge;
+  $("tLists").textContent = L.setLists;
 }
 function card(r) {
   const key = SHB.levelOf(r);
@@ -36,11 +39,32 @@ async function refresh() {
   P = SHB.protectedList(s.mine);
   $("chips").innerHTML = [...SHB.BASE, ...s.mine].map(d => `<span dir="auto">${esc(d)}</span>`).join("");
   const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
+  const st = await new Promise(r => chrome.storage.local.get({ onlineAge: true, onlineLists: true, blocklist: [] }, r));
+  $("sAge").checked = st.onlineAge;
+  $("sLists").checked = st.onlineLists;
+  $("lCount").textContent = st.onlineLists && st.blocklist.length ? L.listCount(st.blocklist.length) : "";
   let html = `<div class="card">${esc(L.noSite)}</div>`;
+  $("onl").innerHTML = "";
+  let host = null;
   try {
     const u = new URL(tab.url);
-    if (u.protocol === "http:" || u.protocol === "https:") html = card(Shabeeh.analyze(u.hostname, P, SHB.ALLOW));
+    if (u.protocol === "http:" || u.protocol === "https:") host = u.hostname;
   } catch (e) {}
+  if (host) {
+    const base = Shabeeh.analyze(host, P, SHB.ALLOW);
+    html = card(base);
+    if (!base.official) {
+      $("onl").textContent = L.oWait;
+      SHB.ask({ type: "enrich", host }).then(info => {
+        if (!info) { $("onl").textContent = ""; return; }
+        $("site").innerHTML = card(Shabeeh.enrich(base, info));
+        const age = !info.ageOn ? L.oOff : info.ageDays != null ? L.oDays(info.ageDays, info.created) : L.oUnknown;
+        const lst = !info.listsOn ? L.oOff : info.listed ? L.oListed : L.oClean;
+        $("onl").innerHTML = `<span>${esc(L.oAge)}: <b class="${info.ageDays != null && info.ageDays < 90 ? "bad" : ""}">${esc(age)}</b></span>
+          <span>${esc(L.oList)}: <b class="${info.listed ? "bad" : info.listsOn ? "ok" : ""}">${esc(lst)}</b></span>`;
+      });
+    }
+  }
   $("site").innerHTML = html;
   check();
 }
@@ -51,6 +75,12 @@ function check() {
 }
 $("lang").addEventListener("click", async () => {
   await chrome.storage.local.set({ lang: lang === "ar" ? "en" : "ar" });
+  refresh();
+});
+$("sAge").addEventListener("change", async e => { await chrome.storage.local.set({ onlineAge: e.target.checked }); refresh(); });
+$("sLists").addEventListener("change", async e => {
+  await chrome.storage.local.set({ onlineLists: e.target.checked });
+  if (e.target.checked) await SHB.ask({ type: "refreshFeeds" });
   refresh();
 });
 $("go").addEventListener("click", check);

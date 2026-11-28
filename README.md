@@ -126,6 +126,25 @@ domains downgraded to LOW unless they contain bait words.
 `python web/build.py` inlines it into `docs/index.html`, a single file ready for **GitHub Pages**
 (Settings → Pages → Branch `main`, folder `/docs`).
 
+## 🌐 Online checks: domain age and known phishing sites
+
+The offline engine catches *impersonation*. Online checks add two signals that catch dangerous sites that imitate nobody:
+
+| Check | How | Points | Privacy |
+|---|---|---|---|
+| `blocklisted`: known phishing site | Lists of active phishing domains are **downloaded and matched on the device** | 80 | nothing about the user is sent |
+| `new-domain`: registered days ago | **RDAP** (the standard successor of WHOIS) asks the domain's registry for its registration date | 30 (< 30 days), 15 (< 90 days) | only the domain name is sent |
+
+Sources: a mirror of the [phishunt.io](https://phishunt.io) blocklist (CC0), refreshed every 6 hours by
+`.github/workflows/update-feeds.yml` into `docs/feeds/phishing-domains.txt`, and the
+[OpenPhish community feed](https://github.com/openphish/public_feed) (non-commercial use).
+
+- **Website:** "Online check" toggle (on by default, remembered).
+- **Extension:** lists refresh every 6 hours in the background; domain age is cached for 7 days; both can be switched off in the popup.
+- **Command line:** add `--online`, e.g. `python -m shabeeh check suspicious-site.top --online`.
+
+Some country-code domains (such as `.sa`) may not publish RDAP; their age then shows as unknown.
+
 ## 🧩 Browser extension
 
 The `extension/` folder is a Manifest V3 extension for Chrome, Edge and Brave, built on the same engine:
@@ -154,12 +173,13 @@ shabeeh/
 │   ├── sources.py       # certstream, crt.sh and demo sources
 │   ├── monitor.py       # monitoring loop and alerts
 │   ├── email_check.py   # phishing-email analyzer
+│   ├── online.py        # RDAP domain age + phishing blocklists
 │   └── cli.py           # command line
 ├── web/                 # website sources (engine.js, template.html, build.py)
 ├── docs/                # built website for GitHub Pages
 ├── extension/           # Chrome / Edge / Brave extension (Manifest V3)
 ├── samples/emails/      # phishing and genuine sample emails
-├── tests/               # 50 tests, including Python/JavaScript parity
+├── tests/               # 55 tests, including Python/JavaScript parity
 ├── tools/
 ├── protected_domains.txt
 ├── allowlist.txt
@@ -175,7 +195,8 @@ shabeeh/
 - [x] Phishing email analysis
 - [x] Email warnings inside Gmail (extension)
 - [ ] Outlook web support
-- [ ] Enrichment: domain age (WHOIS), DNS, page screenshot
+- [x] Domain age (RDAP) and known-phishing blocklists
+- [ ] DNS and page screenshot enrichment
 - [ ] Telegram alerts and a monitoring dashboard
 - [ ] A one-month report on lookalike domains targeting Gulf brands
 

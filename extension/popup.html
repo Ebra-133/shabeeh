@@ -34,18 +34,27 @@ input:focus,button:focus-visible{outline:2px solid var(--safe);outline-offset:1p
 .chips span{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1px 8px;font-size:12px;unicode-bidi:isolate}
 #fullMail{color:var(--safe);font-size:13px;text-decoration:none}
 #fullMail:hover{text-decoration:underline}
+.onl{font-size:13px;color:var(--mute);display:grid;gap:2px}
+.onl b{color:var(--ink);font-weight:600}.onl .bad{color:#ff9d8a}.onl .ok{color:var(--safe)}
+.tog{display:flex;gap:8px;align-items:flex-start;font-size:13px;margin:6px 0;cursor:pointer}
+.tog input{flex:none;width:16px;height:16px;min-height:0;padding:0;margin-top:2px;accent-color:var(--safe)}
 footer{padding:8px 16px 14px;color:var(--mute);font-size:12px}
 </style>
 </head>
 <body>
 <header><img src="icons/icon48.png" alt=""><h1 id="title">Shabeeh</h1><button id="lang"></button></header>
 <div class="sec"><p class="lbl" id="lSite"></p><div id="site"></div></div>
+<div class="sec"><div id="onl" class="onl"></div></div>
 <div class="sec"><p class="lbl" id="lCheck"></p>
   <div class="row"><input id="q" placeholder="example.com" dir="auto"><button id="go"></button></div>
   <div id="out"></div></div>
 <div class="sec"><a id="fullMail" href="https://ebra-133.github.io/shabeeh/#email" target="_blank" rel="noopener"></a></div>
 <div class="sec"><p class="lbl" id="lProt"></p><div class="chips" id="chips"></div>
   <div class="row"><input id="add" placeholder="yourbank.com.sa" dir="ltr"><button id="addBtn"></button></div></div>
+<div class="sec"><p class="lbl" id="lSet"></p>
+  <label class="tog"><input type="checkbox" id="sAge"> <span id="tAge"></span></label>
+  <label class="tog"><input type="checkbox" id="sLists"> <span id="tLists"></span></label>
+  <p class="lbl" id="lCount" style="margin-top:6px"></p></div>
 <footer id="foot"></footer>
 <script src="engine.js"></script>
 <script src="shared.js"></script>

@@ -37,6 +37,9 @@ def print_result(r, color: bool):
     print(paint(f"[{r.level:<6} {r.score:>3}] {shown}", r.level, color) + target)
     for f in r.findings:
         print(f"      - {f.kind} (+{f.points}): {f.detail}")
+    age = getattr(r, "age_days", None)
+    if age is not None:
+        print(f"      · domain age: {age} days")
 
 
 def read_domains(path: str):
@@ -46,6 +49,27 @@ def read_domains(path: str):
             line = line.split("#")[0].strip()
             if line:
                 yield line
+
+
+def make_online(args):
+    """Return a function that adds blocklist and domain-age evidence to a result."""
+    from .detector import enrich, is_listed, split_domain
+    from .online import domain_age_days, load_blocklist
+    print("[i] Online mode: downloading phishing blocklists ...", file=sys.stderr)
+    blocklist = load_blocklist()
+    print(f"[i] {len(blocklist):,} known phishing domains loaded", file=sys.stderr)
+    ages: dict = {}
+
+    def apply(r):
+        if r.official:
+            return r
+        reg = split_domain(r.unicode).registrable
+        if reg not in ages:
+            ages[reg] = domain_age_days(reg)
+        out = enrich(r, listed=is_listed(r.unicode, blocklist), age_days=ages[reg])
+        out.age_days = ages[reg]
+        return out
+    return apply
 
 
 def emit(r, args, color):
@@ -148,6 +172,8 @@ def main(argv=None):
                         help="legit domains that should never be flagged")
     common.add_argument("--json", action="store_true", help="output JSON lines")
     common.add_argument("--no-color", action="store_true")
+    common.add_argument("--online", action="store_true",
+                        help="also check phishing blocklists and domain age (RDAP)")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
     c = sub.add_parser("check", parents=[common],
@@ -199,6 +225,7 @@ def main(argv=None):
 
     protected = load_protected(args.protected)
     allow = load_protected(args.allowlist) if Path(args.allowlist).exists() else []
+    online = make_online(args) if getattr(args, "online", False) else None
 
     if args.cmd == "monitor":
         return cmd_monitor(args, protected, allow, color)
@@ -213,6 +240,8 @@ def main(argv=None):
     for d in domains:
         total += 1
         r = analyze(d, protected, allow)
+        if online:
+            r = online(r)
         if args.cmd == "scan" and r.score < min_score:
             continue
         flagged += r.score > 0
