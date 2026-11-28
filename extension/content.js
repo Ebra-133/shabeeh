@@ -4,7 +4,11 @@
   const P = SHB.protectedList(mine);
   const L = SHB.T[lang] || SHB.T.en;
   const host = location.hostname;
-  const r = Shabeeh.analyze(host, P, SHB.ALLOW);
+  let r = Shabeeh.analyze(host, P, SHB.ALLOW);
+  if (!r.official) {
+    const info = await SHB.ask({ type: "enrich", host });   // phishing lists + domain age
+    if (info) r = Shabeeh.enrich(r, info);
+  }
 
   chrome.runtime.sendMessage({ type: "result", level: SHB.levelOf(r), score: r.score });
 
@@ -68,8 +72,16 @@
   document.addEventListener("mouseover", e => {
     const a = e.target.closest && e.target.closest("a[href]");
     if (!a) return;
-    const res = linkResult(a.href);
-    if (!res || res.official || res.score < 60) return;
+    let res = linkResult(a.href);
+    if (!res || res.official) return;
+    if (res.score < 60 && !res.listChecked) {
+      res.listChecked = true;
+      SHB.ask({ type: "enrich", host: res.unicode, age: false }).then(info => {
+        if (info && info.listed) { const e = Shabeeh.enrich(res, info); e.listChecked = true; cache.set(a.href, e); if (a.matches(":hover")) a.dispatchEvent(new MouseEvent("mouseover", { bubbles: true })); }
+      });
+      return;
+    }
+    if (res.score < 60) return;
     hideTip();
     tip = document.createElement("div");
     const box = a.getBoundingClientRect();

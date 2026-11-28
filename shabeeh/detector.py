@@ -330,3 +330,32 @@ def analyze(domain: str, protected: list[str],
     result.score = min(100, sum(f.points for f in findings))
     result.level = level_for(result.score)
     return result
+
+
+# --------------------------------------------------------------------------- #
+# Online evidence (see shabeeh/online.py) - mirrors enrich() in web/engine.js
+# --------------------------------------------------------------------------- #
+def is_listed(host: str, blocklist: set[str]) -> bool:
+    """Is the host, or one of its parent domains, on a phishing blocklist?"""
+    if not blocklist:
+        return False
+    labels = re.sub(r"^www\.", "", to_unicode(host)).split(".")
+    return any(".".join(labels[i:]) in blocklist for i in range(len(labels) - 1))
+
+
+def enrich(r: Result, listed: bool = False, age_days: int | None = None) -> Result:
+    """Return a copy of r with blocklist / domain-age findings added."""
+    if r.official:
+        return r
+    out = Result(domain=r.domain, unicode=r.unicode, target=r.target,
+                 findings=[Finding(f.kind, f.points, f.detail) for f in r.findings])
+    if listed:
+        out.findings.append(Finding("blocklisted", 80, "Listed as a known phishing site"))
+    if age_days is not None and age_days >= 0:
+        if age_days < 30:
+            out.findings.append(Finding("new-domain", 30, f"Registered {age_days} days ago"))
+        elif age_days < 90:
+            out.findings.append(Finding("new-domain", 15, f"Registered {age_days} days ago"))
+    out.score = min(100, sum(f.points for f in out.findings))
+    out.level = level_for(out.score)
+    return out

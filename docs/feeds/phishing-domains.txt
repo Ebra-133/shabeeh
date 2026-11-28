@@ -1,0 +1,3 @@
+# Shabeeh phishing-domain mirror
+# Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
+# Filled in by .github/workflows/update-feeds.yml every 6 hours.

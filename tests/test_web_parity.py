@@ -41,3 +41,23 @@ class TestExtensionEngine(unittest.TestCase):
         web = (ROOT / "web" / "engine.js").read_text(encoding="utf-8")
         ext = (ROOT / "extension" / "engine.js").read_text(encoding="utf-8")
         self.assertEqual(web, ext, "run: python web/build.py")
+
+
+ENRICH_JS = """
+const S = require(process.argv[1]); const cases = JSON.parse(process.argv[2]);
+console.log(JSON.stringify(cases.map(([d, listed, age]) => { const r = S.enrich(S.analyze(d, ["paypal.com"]), {listed, ageDays: age});
+  return [r.score, r.level, r.findings.map(f => f.kind + ":" + f.pts)]; })));
+"""
+
+
+@unittest.skipUnless(shutil.which("node"), "Node.js not installed")
+class TestEnrichParity(unittest.TestCase):
+    def test_online_scoring_matches(self):
+        from shabeeh.detector import enrich
+        cases = [["evil.xyz", True, 2], ["evil.xyz", False, 45], ["evil.xyz", False, 400],
+                 ["paypa1.com", False, 10], ["www.paypal.com", True, 1], ["paypal-login.top", True, None]]
+        out = subprocess.run(["node", "-e", ENRICH_JS, str(ROOT / "web" / "engine.js"), json.dumps(cases)],
+                             capture_output=True, text=True, check=True).stdout
+        for (d, listed, age), js in zip(cases, json.loads(out)):
+            r = enrich(analyze(d, ["paypal.com"]), listed=listed, age_days=age)
+            self.assertEqual([r.score, r.level, [f"{NAMES.get(f.kind, f.kind)}:{f.points}" for f in r.findings]], js, d)

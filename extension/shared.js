@@ -13,7 +13,7 @@ const SHB = (() => {
       linkWarn: t => `⚠ هذا الرابط يقلد ${t}`, linkWarnNo: "⚠ رابط مشبوه",
       thisSite: "الموقع الحالي", check: "افحص رابط", checkBtn: "افحص", noSite: "افتح أي موقع عشان نفحصه.",
       protect: "المواقع المحمية", add: "أضف", why: "ليش؟", nomatch: "ما يشبه أي موقع محمي",
-      footer: "الفحص يصير على جهازك، وما نرسل أي شي.",
+      footer: "قوائم التصيّد تنفحص على جهازك. وعشان نعرف عمر النطاق، ينرسل اسم النطاق بس للسجل الرسمي، وتقدر تطفيه.",
       mailTitle: "تحذير من شبيه", mailImitates: t => `هذا الإيميل يتظاهر إنه من ${t}.`,
       mailNote: "لا تضغط الروابط ولا ترسل بياناتك. تأكد من التطبيق الرسمي.",
       fullMail: "افحص إيميل كامل (مع الـ headers) في موقع شبيه ←",
@@ -29,7 +29,14 @@ const SHB = (() => {
    "pressure": ["أسلوب ضغط واستعجال", i => i.words.join("، ")],
    "attachment": ["مرفق خطير", i => i.files.join("، ")]
   },
+      oAge: "عمر النطاق", oList: "قوائم التصيّد", oUnknown: "غير معروف", oWait: "جاري الفحص…",
+      oDays: (d, c) => d < 1 ? `انسجل اليوم (${c})` : d < 365 ? `${d} يوم (من ${c})` : `${Math.floor(d / 365)} سنة (من ${c})`,
+      oListed: "⚠ موقع تصيّد معروف", oClean: "غير موجود", oOff: "مطفي",
+      setAge: "اعرف عمر النطاق (يرسل اسم النطاق للسجل الرسمي)", setLists: "قوائم مواقع التصيّد (تنزل لجهازك)",
+      settings: "الفحص من الإنترنت", listCount: n => `${n.toLocaleString("ar")} موقع تصيّد في القائمة`,
       find: {
+        "blocklisted": ["موقع تصيّد معروف", () => "موجود في قائمة مواقع التصيّد النشطة"],
+        "new-domain": ["نطاق جديد", i => `انسجل قبل ${i.days} يوم بس`],
         "homoglyph": ["حروف شبيهة", i => `«${i.fake}» شكله مطابق لـ «${i.real}»`],
         "typosquat": ["خطأ كتابي مقصود", i => `«${i.fake}» يختلف عن «${i.real}» ${i.n === 1 ? "بحرف واحد" : "بحرفين"}`],
         "tld-swap": ["امتداد مختلف", i => `نفس اسم ${i.real} بس ينتهي بـ .${i.suffix}`],
@@ -53,7 +60,7 @@ const SHB = (() => {
       linkWarn: t => `⚠ This link imitates ${t}`, linkWarnNo: "⚠ Suspicious link",
       thisSite: "Current site", check: "Check a link", checkBtn: "Check", noSite: "Open a website to check it.",
       protect: "Protected sites", add: "Add", why: "Why?", nomatch: "Doesn't resemble any protected site",
-      footer: "Everything runs on your device. Nothing is sent anywhere.",
+      footer: "Phishing lists are checked on your device. Only the domain name is sent to the registry to look up its age, and you can turn that off.",
       mailTitle: "Shabeeh warning", mailImitates: t => `This email pretends to come from ${t}.`,
       mailNote: "Don't click its links or send your details. Check in the official app.",
       fullMail: "Check a full email (with headers) on the Shabeeh website →",
@@ -69,7 +76,14 @@ const SHB = (() => {
    "pressure": ["Pressure and urgency", i => i.words.join(", ")],
    "attachment": ["Dangerous attachment", i => i.files.join(", ")]
   },
+      oAge: "Domain age", oList: "Phishing lists", oUnknown: "unknown", oWait: "Checking…",
+      oDays: (d, c) => d < 1 ? `registered today (${c})` : d < 365 ? `${d} days (since ${c})` : `${Math.floor(d / 365)} years (since ${c})`,
+      oListed: "⚠ known phishing site", oClean: "not listed", oOff: "off",
+      setAge: "Look up domain age (sends the domain name to the registry)", setLists: "Phishing site lists (downloaded to this device)",
+      settings: "Online checks", listCount: n => `${n.toLocaleString("en")} phishing sites in the list`,
       find: {
+        "blocklisted": ["Known phishing site", () => "On a list of active phishing sites"],
+        "new-domain": ["Brand-new domain", i => `Registered only ${i.days} days ago`],
         "homoglyph": ["Look-alike letters", i => `“${i.fake}” looks identical to “${i.real}”`],
         "typosquat": ["Deliberate typo", i => `“${i.fake}” is ${i.n === 1 ? "one character" : "two characters"} away from “${i.real}”`],
         "tld-swap": ["Different ending", i => `Same name as ${i.real}, ends in .${i.suffix}`],
@@ -92,5 +106,6 @@ const SHB = (() => {
   const load = () => new Promise(res => chrome.storage.local.get({mine: [], ignored: [], lang: browserLang}, res));
   const protectedList = mine => [...BASE, ...mine].map(Shabeeh.toUnicode);
   const levelOf = r => r.official ? "OFFICIAL" : r.level;
-  return { BASE, ALLOW, T, esc, load, protectedList, levelOf };
+  const ask = msg => new Promise(res => { try { chrome.runtime.sendMessage(msg, v => { void chrome.runtime.lastError; res(v || null); }); } catch (e) { res(null); } });
+  return { BASE, ALLOW, T, esc, load, protectedList, levelOf, ask };
 })();

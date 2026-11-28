@@ -157,6 +157,26 @@ const Shabeeh = (() => {
     for (const m of text.matchAll(re)) { const d = m[0].replace(/[.\-]+$/, ""); if (!found.includes(d)) found.push(d); }
     return found;
   }
-  return { analyze, extract, toUnicode, skeleton, splitDomain, script, CHAR, ASCII, PERSIAN, INVISIBLE, TATWEEL };
+  // Is a host (or one of its parent domains) on a phishing blocklist?
+  function isListed(host, list) {
+    if (!list || !list.size) return false;
+    const labels = toUnicode(host).replace(/^www\./, "").split(".");
+    for (let i = 0; i < labels.length - 1; i++) if (list.has(labels.slice(i).join("."))) return true;
+    return false;
+  }
+  // Add online evidence (blocklist hit, domain age) to an offline result.
+  function enrich(r, info) {
+    if (r.official || !info) return r;
+    const out = { ...r, findings: r.findings.map(f => ({ ...f, info: { ...f.info } })), online: info };
+    if (info.listed) out.findings.push(F("blocklisted", 80, {}));
+    if (info.ageDays != null && info.ageDays >= 0) {
+      if (info.ageDays < 30) out.findings.push(F("new-domain", 30, { days: info.ageDays }));
+      else if (info.ageDays < 90) out.findings.push(F("new-domain", 15, { days: info.ageDays }));
+    }
+    out.score = Math.min(100, out.findings.reduce((a, f) => a + f.pts, 0));
+    out.level = level(out.score);
+    return out;
+  }
+  return { analyze, extract, enrich, isListed, toUnicode, skeleton, splitDomain, script, CHAR, ASCII, PERSIAN, INVISIBLE, TATWEEL };
 })();
 if (typeof module !== "undefined") module.exports = Shabeeh;

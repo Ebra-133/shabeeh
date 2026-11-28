@@ -10,13 +10,15 @@ email = (here / "email.js").read_text(encoding="utf-8")
 samples_dir = here.parent / "samples" / "emails"
 samples = {key: (samples_dir / name).read_text(encoding="utf-8") for key, name in
            [("ar", "arabic_bank_phish.eml"), ("pp", "paypal_limited_phish.eml"), ("ok", "paypal_genuine.eml")]}
-page = page.replace("/*ENGINE*/", engine).replace("/*EMAIL*/", email)
+online = (here / "online.js").read_text(encoding="utf-8")
+page = page.replace("/*ENGINE*/", engine).replace("/*EMAIL*/", email).replace("/*ONLINE*/", online)
 page = page.replace("/*SAMPLES*/{}", json.dumps(samples, ensure_ascii=False).replace("</", "<\\/"))
 out.write_text(page, encoding="utf-8")
 print(f"built {out}")
 # The browser extension uses the same engine.
 (here.parent / "extension" / "engine.js").write_text(engine, encoding="utf-8")
 (here.parent / "extension" / "email.js").write_text(email, encoding="utf-8")
+(here.parent / "extension" / "online.js").write_text(online, encoding="utf-8")
 print("copied engine.js to extension/")
 
 # Downloadable extension for the website: docs/shabeeh-extension.zip
