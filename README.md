@@ -11,13 +11,14 @@ or a link with an invisible character in the middle. Most detection tools only u
 Shabeeh also catches **Arabic and Persian lookalikes** in Arabic domains (IDN) such as `.السعودية`:
 `ى` / `ي` / `ی`, `ك` / `ک`, `ة` / `ه`, tatweel stretching (`ـ`) and mixed Arabic and Persian digits (`٤` / `۴`).
 
-It comes in three parts:
+It has six parts, and works **offline by default with optional online checks**:
 
 | Part | What it does |
 |---|---|
 | **Detection engine** (Python) | Scores any domain 0–100 and explains why |
 | **Live monitor** (Python) | Reads Certificate Transparency logs directly (RFC 6962) and flags new lookalike domains as soon as they get a TLS certificate |
-| **Website** (JavaScript) | Paste an SMS or link; see the domain letter by letter with fake characters highlighted. Runs fully in the browser, in Arabic and English |
+| **Website** (JavaScript) | Paste an SMS or link; see the domain letter by letter with fake characters highlighted, plus the domain's age and blocklist status. Arabic and English |
+| **Online checks** (all of the above) | Flags **known phishing sites** from public blocklists (matched on the device) and **brand-new domains** using their registration date (RDAP), so it also catches dangerous sites that imitate nobody |
 | **Phishing email check** (Python + JavaScript) | Paste an email or upload a `.eml` file: lookalike sender, deceptive display name, Reply-To, SPF/DKIM/DMARC, lying links, pressure words, risky attachments |
 | **Browser extension** (Chrome / Edge / Brave) | Red warning banner on lookalike sites, warnings when hovering suspicious links, phishing warnings inside Gmail, and a coloured toolbar badge |
 
