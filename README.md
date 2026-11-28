@@ -11,7 +11,7 @@ or a link with an invisible character in the middle. Most detection tools only u
 Shabeeh also catches **Arabic and Persian lookalikes** in Arabic domains (IDN) such as `.السعودية`:
 `ى` / `ي` / `ی`, `ك` / `ک`, `ة` / `ه`, tatweel stretching (`ـ`) and mixed Arabic and Persian digits (`٤` / `۴`).
 
-It has six parts, and works **offline by default with optional online checks**:
+It has six parts. The core check works offline; **online checks are on by default and can be switched off**:
 
 | Part | What it does |
 |---|---|
