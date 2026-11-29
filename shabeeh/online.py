@@ -9,6 +9,7 @@ Optional online checks (used with --online):
     - Shabeeh mirror of the phishunt.io blocklist (CC0), refreshed by a
       GitHub Action in this repository
     - OpenPhish community feed (non-commercial use, see openphish.com/terms)
+    - Phishing.Database active phishing domains (MIT License)
 
 Only the standard library is used.
 """
@@ -30,9 +31,10 @@ RDAP_FALLBACK = "https://rdap.org/domain/"
 FEEDS = {
     "shabeeh-mirror": "https://raw.githubusercontent.com/Ebra-133/shabeeh/main/docs/feeds/phishing-domains.txt",
     "openphish": "https://openphish.com/feed.txt",
+    "phishing-database": "https://raw.githubusercontent.com/Phishing-Database/Phishing.Database/master/phishing-domains-ACTIVE.txt",
 }
 CACHE = Path.home() / ".cache" / "shabeeh"
-FEED_MAX_AGE = 6 * 3600
+FEED_MAX_AGE = 3600
 
 
 def _get(url: str, timeout: int = 15) -> bytes:

@@ -1,11 +1,13 @@
 // Background: toolbar badge, phishing-list downloads and domain-age lookups.
 importScripts("engine.js", "online.js");
 
+// Each feed is refreshed on its own schedule and stored separately.
 const FEEDS = [
-  "https://raw.githubusercontent.com/Ebra-133/shabeeh/main/docs/feeds/phishing-domains.txt", // phishunt.io mirror (CC0)
-  "https://openphish.com/feed.txt"                                                           // OpenPhish community feed
+  { id: "mirror", every: 60,  url: "https://raw.githubusercontent.com/Ebra-133/shabeeh/main/docs/feeds/phishing-domains.txt" },        // phishunt.io, hourly (CC0)
+  { id: "openphish", every: 720, url: "https://openphish.com/feed.txt" },                                                               // OpenPhish community, 12 h
+  { id: "phishdb", every: 720, url: "https://raw.githubusercontent.com/Phishing-Database/Phishing.Database/master/phishing-domains-ACTIVE.txt" } // Phishing.Database (MIT)
 ];
-const FEED_EVERY_MIN = 360;          // refresh lists every 6 hours
+const CHECK_EVERY_MIN = 60;
 const AGE_CACHE_DAYS = 7;
 const BADGE = {
   HIGH: { text: "!", color: "#e8452c" },
@@ -16,29 +18,35 @@ const BADGE = {
 let listSet = null;
 const settings = () => new Promise(r => chrome.storage.local.get({ onlineAge: true, onlineLists: true }, r));
 
-async function refreshFeeds() {
+async function refreshFeeds(force = false) {
   const { onlineLists } = await settings();
   if (!onlineLists) return;
-  const merged = new Set();
-  let ok = 0;
-  for (const url of FEEDS) {
+  const { feedTimes = {} } = await chrome.storage.local.get("feedTimes");
+  let changed = false;
+  for (const f of FEEDS) {
+    if (!force && Date.now() - (feedTimes[f.id] || 0) < f.every * 60000) continue;
     try {
-      const r = await fetch(url, { cache: "no-store" });
+      const r = await fetch(f.url, { cache: "no-store" });
       if (!r.ok) continue;
-      for (const d of ShabeehOnline.parseFeed(await r.text())) merged.add(d);
-      ok++;
-    } catch (e) { /* keep going with the other feed */ }
+      const list = [...ShabeehOnline.parseFeed(await r.text())];
+      if (!list.length) continue;
+      feedTimes[f.id] = Date.now();
+      await chrome.storage.local.set({ ["feed_" + f.id]: list, feedTimes });
+      changed = true;
+    } catch (e) { /* keep the previous copy of this feed */ }
   }
-  if (ok) {
-    listSet = merged;
-    await chrome.storage.local.set({ blocklist: [...merged], blocklistAt: Date.now() });
-  }
+  if (changed || !listSet) await rebuild();
+}
+async function rebuild() {
+  const keys = FEEDS.map(f => "feed_" + f.id);
+  const got = await chrome.storage.local.get(keys);
+  const merged = new Set();
+  for (const k of keys) for (const d of got[k] || []) merged.add(d);
+  listSet = merged;
+  await chrome.storage.local.set({ blocklistSize: merged.size, blocklistAt: Date.now() });
 }
 async function getList() {
-  if (listSet) return listSet;
-  const { blocklist = [], blocklistAt = 0 } = await chrome.storage.local.get(["blocklist", "blocklistAt"]);
-  listSet = new Set(blocklist);
-  if (Date.now() - blocklistAt > FEED_EVERY_MIN * 60000) refreshFeeds();
+  if (!listSet) await rebuild();
   return listSet;
 }
 async function age(host) {
@@ -70,9 +78,13 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
     return;
   }
   if (msg.type === "enrich") { enrichInfo(msg.host, msg.age !== false).then(reply); return true; }
-  if (msg.type === "refreshFeeds") { refreshFeeds().then(() => getList()).then(l => reply({ size: l.size })); return true; }
+  if (msg.type === "refreshFeeds") { refreshFeeds(true).then(() => getList()).then(l => reply({ size: l.size })); return true; }
 });
 
-chrome.runtime.onInstalled.addListener(() => { refreshFeeds(); chrome.alarms.create("feeds", { periodInMinutes: FEED_EVERY_MIN }); });
-chrome.runtime.onStartup.addListener(() => getList());
+chrome.runtime.onInstalled.addListener(() => {
+  chrome.storage.local.remove("blocklist");   // old single-list format (v0.7)
+  refreshFeeds(true);
+  chrome.alarms.create("feeds", { periodInMinutes: CHECK_EVERY_MIN });
+});
+chrome.runtime.onStartup.addListener(() => refreshFeeds());
 chrome.alarms.onAlarm.addListener(a => { if (a.name === "feeds") refreshFeeds(); });

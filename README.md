@@ -136,12 +136,19 @@ The offline engine catches *impersonation*. Online checks add two signals that c
 | `blocklisted`: known phishing site | Lists of active phishing domains are **downloaded and matched on the device** | 80 | nothing about the user is sent |
 | `new-domain`: registered days ago | **RDAP** (the standard successor of WHOIS) asks the domain's registry for its registration date | 30 (< 30 days), 15 (< 90 days) | only the domain name is sent |
 
-Sources: a mirror of the [phishunt.io](https://phishunt.io) blocklist (CC0), refreshed every 6 hours by
-`.github/workflows/update-feeds.yml` into `docs/feeds/phishing-domains.txt`, and the
-[OpenPhish community feed](https://github.com/openphish/public_feed) (non-commercial use).
+Sources, merged on the device:
+
+| Source | Refreshed | License |
+|---|---|---|
+| [phishunt.io](https://phishunt.io), mirrored **every hour** by `.github/workflows/update-feeds.yml` into `docs/feeds/phishing-domains.txt` | hourly | CC0 |
+| [Phishing.Database](https://github.com/Phishing-Database/Phishing.Database) active phishing domains | every 12 h | MIT |
+| [OpenPhish community feed](https://github.com/openphish/public_feed) (extension and CLI) | every 12 h | non-commercial use |
+
+Blocklists always lag behind attackers: a site is only listed after someone reports it. That is why Shabeeh's
+lookalike detection, brand-new-domain check and live Certificate Transparency monitor matter: they work from the first minute.
 
 - **Website:** "Online check" toggle (on by default, remembered).
-- **Extension:** lists refresh every 6 hours in the background; domain age is cached for 7 days; both can be switched off in the popup.
+- **Extension:** checks for fresh lists every hour (each source on its own schedule); domain age is cached for 7 days; both can be switched off in the popup.
 - **Command line:** add `--online`, e.g. `python -m shabeeh check suspicious-site.top --online`.
 
 Some country-code domains (such as `.sa`) may not publish RDAP; their age then shows as unknown.

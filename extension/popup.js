@@ -39,10 +39,12 @@ async function refresh() {
   P = SHB.protectedList(s.mine);
   $("chips").innerHTML = [...SHB.BASE, ...s.mine].map(d => `<span dir="auto">${esc(d)}</span>`).join("");
   const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
-  const st = await new Promise(r => chrome.storage.local.get({ onlineAge: true, onlineLists: true, blocklist: [] }, r));
+  const st = await new Promise(r => chrome.storage.local.get({ onlineAge: true, onlineLists: true, blocklistSize: 0, feedTimes: {} }, r));
   $("sAge").checked = st.onlineAge;
   $("sLists").checked = st.onlineLists;
-  $("lCount").textContent = st.onlineLists && st.blocklist.length ? L.listCount(st.blocklist.length) : "";
+  const newest = Math.max(0, ...Object.values(st.feedTimes));
+  const mins = newest ? Math.max(0, Math.round((Date.now() - newest) / 60000)) : null;
+  $("lCount").textContent = st.onlineLists && st.blocklistSize ? L.listCount(st.blocklistSize) + (mins != null ? " · " + L.updated(mins) : "") : "";
   let html = `<div class="card">${esc(L.noSite)}</div>`;
   $("onl").innerHTML = "";
   let host = null;
