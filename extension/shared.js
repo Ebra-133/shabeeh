@@ -34,6 +34,7 @@ const SHB = (() => {
       oListed: "⚠ موقع تصيّد معروف", oClean: "غير موجود", oOff: "مطفي",
       setAge: "اعرف عمر النطاق (يرسل اسم النطاق للسجل الرسمي)", setLists: "قوائم مواقع التصيّد (تنزل لجهازك)",
       settings: "الفحص من الإنترنت", listCount: n => `${n.toLocaleString("ar")} موقع تصيّد في القائمة`,
+      updated: m => m < 1 ? "تحدّثت الحين" : m < 60 ? `تحدّثت قبل ${m} دقيقة` : `تحدّثت قبل ${Math.round(m / 60)} ساعة`,
       find: {
         "blocklisted": ["موقع تصيّد معروف", () => "موجود في قائمة مواقع التصيّد النشطة"],
         "new-domain": ["نطاق جديد", i => `انسجل قبل ${i.days} يوم بس`],
@@ -81,6 +82,7 @@ const SHB = (() => {
       oListed: "⚠ known phishing site", oClean: "not listed", oOff: "off",
       setAge: "Look up domain age (sends the domain name to the registry)", setLists: "Phishing site lists (downloaded to this device)",
       settings: "Online checks", listCount: n => `${n.toLocaleString("en")} phishing sites in the list`,
+      updated: m => m < 1 ? "updated just now" : m < 60 ? `updated ${m} min ago` : `updated ${Math.round(m / 60)} h ago`,
       find: {
         "blocklisted": ["Known phishing site", () => "On a list of active phishing sites"],
         "new-domain": ["Brand-new domain", i => `Registered only ${i.days} days ago`],

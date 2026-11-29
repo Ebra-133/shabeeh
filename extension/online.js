@@ -2,7 +2,10 @@
 // - Phishing list: downloaded once and matched locally (nothing is sent).
 // - Domain age: RDAP lookup; only the registrable domain name is sent.
 const ShabeehOnline = (() => {
-  const FEED = "https://raw.githubusercontent.com/Ebra-133/shabeeh/main/docs/feeds/phishing-domains.txt";
+  const FEEDS = [
+    "https://raw.githubusercontent.com/Ebra-133/shabeeh/main/docs/feeds/phishing-domains.txt",                    // phishunt.io mirror, hourly (CC0)
+    "https://raw.githubusercontent.com/Phishing-Database/Phishing.Database/master/phishing-domains-ACTIVE.txt"   // Phishing.Database (MIT)
+  ];
   const BOOTSTRAP = "https://data.iana.org/rdap/dns.json";
   let listPromise = null, bootPromise = null;
   const ages = new Map();
@@ -27,8 +30,16 @@ const ShabeehOnline = (() => {
       return r;
     } finally { clearTimeout(timer); }
   }
-  function blocklist(url = FEED) {
-    if (!listPromise) listPromise = get(url, 20000).then(r => r.text()).then(parseFeed).catch(() => { listPromise = null; return null; });
+  // Download every feed in parallel and merge; a feed that fails is skipped.
+  function blocklist(urls = FEEDS) {
+    if (!listPromise) listPromise = Promise.all(urls.map(u => get(u, 30000).then(r => r.text()).then(parseFeed).catch(() => null)))
+      .then(sets => {
+        const ok = sets.filter(Boolean);
+        if (!ok.length) { listPromise = null; return null; }
+        const all = new Set();
+        for (const s of ok) for (const d of s) all.add(d);
+        return all;
+      });
     return listPromise;
   }
   function registered(rdap) {
