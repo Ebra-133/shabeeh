@@ -1,6 +1,6 @@
-# Shabeeh phishing-domain mirror - 795 domains
+# Shabeeh phishing-domain mirror - 790 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-11-29T18:45+00:00
+# Updated: 2026-11-30T01:26+00:00
 098532-kraken.com
 1056804.com
 19349144-coinbase.com
@@ -9,16 +9,17 @@
 258660e1-client.id
 3177550-coinbase.com
 6710014.cc
+780411.xyz
 822312-coinbase.com
 a2zapk.co
 a2zapk.dev
 a3.coinbase-secured.com
 acct-goog1e.com
 achiit.github.io
+activisionvip.net
 adb-viewersv.com
 admin.coinbase-secured.com
-adobe-arfwttabzcrorcomluanvggh.pages.dev
-adobe-oecikkqwuvaffpyruaysmftz.pages.dev
+adobe-ydqcswvkjjjhkqywhjmkbeve.pages.dev
 adobefileviewer.dpdns.org
 adobeinstaller-virid.vercel.app
 agentforce.cc
@@ -49,7 +50,6 @@ ashy-moss-0bc074f03.5.azurestaticapps.net
 asso-entrautres.fr
 att-mail-com-110087.square.site
 attmail8566575.weebly.com
-aukcja-73819465.cfd
 autoconfig.glovonetwork.com
 avaturefed.net
 bankofamerica-tx.com
@@ -105,7 +105,6 @@ cashapp-account-security-check.165-154-255-254.cpanel.site
 cashapp-liart.vercel.app
 cashapp-secure-account-access.165-154-255-254.cpanel.site
 cashappps.com
-cceng.netflixuae.com
 centralempresas.pro
 centre-google.com
 chatgpt-vwas-us.com
@@ -156,7 +155,6 @@ docs-google.com
 dogsitters.ie
 dothome.co.kr
 dow-nload-ledger-live--doc.typedream.app
-download-outlook.com
 dpd-bexnaro.com
 dpd-calnori.com
 dpd-calviro.click
@@ -300,8 +298,6 @@ gestorweb.cl
 get-googlemeet.com
 getdigicore.com
 ggzh-google.com.cn
-githubinform.netflixuae.com
-githubsubs.netflixuae.com
 glallegro.com
 gls-groaup.bond
 goku8.workers.dev
@@ -487,6 +483,7 @@ meraksoul.com
 metamask-connect.vercel.app
 metamask-login.vercel.app
 metamask-six.vercel.app
+metamask-telegram.pages.dev
 metamask-wallet.vercel.app
 metamask-web.vercel.app
 metamask173.blogspot.com
@@ -541,6 +538,7 @@ netflixbymanoj.vercel.app
 netflixfeitoaqui.com.br
 netflixmedia.com
 netflixquebec.blogspot.com
+netflixuae.com
 netflixvoid.org
 netflixy-bixy.vercel.app
 netflixzap.com
@@ -554,8 +552,6 @@ oauthe-xfinity.weebly.com
 oauthes-xfinity.weebly.com
 odakeegan74330j2.workers.dev
 ofe.lol
-oferta2568902.top
-oferta6831.cfd
 office365licensingsupport.com
 onedrive-live-shared-folder-attachment-microsoft365.com
 onedrive.business
@@ -592,6 +588,9 @@ perfectgiftchoice.life
 ph-whatsapp.com
 photos-instagram.vercel.app
 phpmyadmin.coinbase-secured.com
+pl-23847a7.sbs
+pl-oferta-9312-39123-342132-2312.sbs
+pl-oferta802389426.sbs
 platform-kraken.cc
 play-amazon.site
 porrtal-stpmex.com
@@ -609,7 +608,6 @@ recreate-instagrampage.vercel.app
 redeemgift-amazon.com
 reserveringenavonturenboerderij.nl
 rev.it
-rezerwacja175798.click
 rheagerard691u9j2.workers.dev
 roblox.com.bo
 roblox.com.ee
@@ -628,7 +626,6 @@ santander-comprovante-fr8kq2lm7xv9pqa4nx.duckdns.org
 santander-comprovante-r7kqtg9ycnkpzgxvzk.duckdns.org
 santander-dev-week.vercel.app
 santander-inicio.vercel.app
-santander-revogar.com
 santanderarena.cl
 santandercitas.com
 saque-instagram.com
@@ -650,7 +647,6 @@ sklsklpss.top
 skylar.web.id
 smallflyingarts.net
 snmxtehc.coinbase-secured.com
-sports.netflixuae.com
 spotify-client-beta.vercel.app
 spotify-login-teal.vercel.app
 spotifymode.org
@@ -706,7 +702,6 @@ trustwallet-tokentwtowner.vercel.app
 trustwalletindia-beta.vercel.app
 tunishopia.tn
 twitterbikeusahq.shop
-twittergroup.netflixuae.com
 under-security.in
 uniswap-binance.cn
 updata.net.cn
