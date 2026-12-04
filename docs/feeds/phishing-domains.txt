@@ -1,6 +1,6 @@
-# Shabeeh phishing-domain mirror - 697 domains
+# Shabeeh phishing-domain mirror - 723 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-03T19:39+00:00
+# Updated: 2026-12-04T10:19+00:00
 098532-kraken.com
 1056804.com
 18kraken.cc
@@ -13,15 +13,17 @@
 822312-coinbase.com
 a2zapk.co
 a2zapk.dev
+a6c.binance-web.com
 aadcdn.microsoftspros.com
 account.microsoftspros.com
 acct-goog1e.com
-adobe-qfbeideqsgarlvrhngmuwxri.pages.dev
 adobefileviewer.dpdns.org
 adobegivesthanks.com
 adobeinstaller-virid.vercel.app
 agentforce.cc
 agiletechsolutionsinc.com
+ai.binance-web.com
+akc.binance-web.com
 alibaba99.com
 alibabamobaile.ir
 alibabasauce.com
@@ -35,6 +37,7 @@ amazon-slots.buzz
 amazon-slots.digital
 americanexpresstransportation.com
 amnesiacuracao.com
+antimoney-laundering.org
 apexrecoveryconsulting.com.glovonetwork.com
 app-trezor-starts.pages.dev
 app81-facebook.blogspot.com
@@ -44,8 +47,10 @@ appleinc-support.info
 argocts.com
 ashy-moss-0bc074f03.5.azurestaticapps.net
 asso-entrautres.fr
+at.binance-web.com
 att-mail-com-110087.square.site
 attmail8566575.weebly.com
+ausweis-kraken.com
 autoconfig.glovonetwork.com
 avaturefed.net
 bankofamerica-tx.com
@@ -84,14 +89,17 @@ bradescoprincipalinvestimentos.com
 brasil-facebook.blogspot.com
 bridge-trezr-io-sso.square.site
 buscarmi-icloud.app
+bv.binance-web.com
 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 cashapp-account-security-check.165-154-255-254.cpanel.site
 cashapp-secures.io
 cashappps.com
+cdm.binance-web.com
 centre-google.com
 chatgpt-vwas-us.com
 chatgpt0005.eu.org
 chatgptown.cn
+ci1.binance-web.com
 click-facebook.blogspot.com
 cnw-binance.com.cn
 coinbase-advanced-trial.pages.dev
@@ -109,8 +117,9 @@ coinbaseweb3wallet.com
 com-chz.vip
 com-microsoft-onedrive.ca
 com-microsoftonline-ondrive.ca
-comcast-myxfinity-payments.165-154-235-118.cpanel.site
+comcastbhdj.weebly.com
 comcastupdate1b.weebly.com
+comwellsfargo.com
 correosncr.cc
 cpanel.glovonetwork.com
 creyt.cl
@@ -118,9 +127,11 @@ ct.ws
 daservglobal.com
 dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
 de-paypal-sec.com
+de.binance-web.com
 dhl-express-dev.firebaseapp.com
 dhlexpressservice.com
 discoveryloft.com
+do4.binance-web.com
 docs--trezr-css.gitbook.io
 docs-google.com
 docs-ledgrr-eng.square.site
@@ -132,6 +143,7 @@ dow-nload-ledger-live--doc.typedream.app
 dpd-ie-kmr.club
 dpd-packages.club
 dpdaudyc.com
+dr.binance-web.com
 drive03.com
 dropboxpdf.com
 e-docssign.net
@@ -265,16 +277,17 @@ google-contacts.email
 google-drive-jp.com
 google-k12-alert.com
 google-meet-app.com
-google-playlove-meetnewpeople-download-site.pages.dev
 google-static-09.com
 google1208.com
 google1308.com
 googleapps.lk
+googleappsbr.com
 googlecontacts.email
 googleepkay.com
 googleeppay.com
 googleeptay.com
 googleepway.com
+googleinv.pages.dev
 googlel0gin.netlify.app
 googlelikenadav.com
 googlelogos.com
@@ -289,13 +302,12 @@ googlesupportt.netlify.app
 granometrics.io
 grupodns.com.br
 gruposuplidores.com
+guwno029402.sbs
 hashnode.dev
 hellzing.my.id
 hotmail-two.vercel.app
 hotmail666.com
-hropenai.cn
 hsbc-sec.com
-hsbcprivatebanksupport.com
 icloud-a-in.com
 icloud-finm.com
 icloud-fotos.app
@@ -307,6 +319,7 @@ icloud.you
 icloud0411.com
 icloudhelp.com
 id-paypalservice.dev
+in-onedrive.com
 info-facebook.blogspot.com
 ingdirect-accesoweb-login.com
 ingdirect-incidencias-app.com
@@ -371,7 +384,7 @@ jp-coinbase.com
 klarnaplayes.shop
 kora-office365.com
 kraken--17att.net
-kraken-24.net
+kraken-cc.com
 kraken-onion.cc
 kraken-tor.co.com
 kraken-v2tor.info
@@ -432,6 +445,7 @@ meraksoul.com
 metamask-connect.vercel.app
 metamask-login.vercel.app
 metamask-six.vercel.app
+metamask-walent.gitbook.io
 metamask-wallet.vercel.app
 metamask-web.vercel.app
 metamask173.blogspot.com
@@ -490,12 +504,14 @@ netflixvoid.org
 netflixy-bixy.vercel.app
 netflixzap.com
 network-facebook.blogspot.com
+new-netflix-eight.vercel.app
 noreply-icloud.app
 ns1.az
 o356.ee
 oauthe-xfinity-comm.weebly.com
 oauthe-xfinity.weebly.com
 oauthes-xfinity.weebly.com
+offer7939.shop
 office365licensingsupport.com
 olashilex.github.io
 onedrive-live-shared-folder-attachment-microsoft365.com
@@ -518,6 +534,7 @@ page-instagram.vercel.app
 page-kucoin-en-us.typedream.app
 pagina-inicial-instagram-anesoledar.vercel.app
 pagina-inicial-instagram.vercel.app
+parentlinkportal.com
 paykmc.com
 paypal-com-aspi-dll.us
 paypal-password.blogspot.com
@@ -528,10 +545,14 @@ paypall.shop
 perfectgiftchoice.life
 ph-whatsapp.com
 photos-instagram.vercel.app
+pl-oferta-7308-8038-8038-8397.sbs
+pl-oferta-8208-8028-9028-8039.sbs
+pl-oferta0953124.cfd
 platform-kraken.cc
 play-amazon.site
 playstore-google.click
 playstore-google.info
+post2offer.top
 premio-instagram.com
 prestamo-santander-cliente.vercel.app
 prodrivers.eu
@@ -578,6 +599,7 @@ smallflyingarts.net
 spotify-client-beta.vercel.app
 spotify-login-teal.vercel.app
 spotify-music-dev.netlify.app
+spotify-profile.herokuapp.com
 spotifymode.org
 spotifypremiumapk.pk
 spotifypremiummodapk.com.co
@@ -607,6 +629,7 @@ t4-kraken.com
 tamil.bid
 tara-facebook.blogspot.com
 tb-facebook.blogspot.com
+teams-google.com
 telar.cl
 temporary.site
 temuvsamazon.com
@@ -655,6 +678,7 @@ wellsfargochatservices.com
 whatsapp-dp-images.in
 whatsapp-fast.vercel.app
 whatsapp-iamsuyash.vercel.app
+whatsapp-sex-free.pages.dev
 whatsapp-verify.blogspot.com
 whatsapp.blogspot.com
 whatsapp11-cnj.pages.dev
@@ -662,6 +686,7 @@ whatsapp2233.com
 whatsapp724.blogspot.com
 whatsappcampaign.online
 whatsappfreewhatsapp.blogspot.com
+whatsappjeni.online
 whatsappo-ten.vercel.app
 whatsappzen.com
 windows-ledger-live.typedream.app
@@ -669,6 +694,7 @@ winnersvoyagetours.com
 wise-transfer.com
 wolfpackadventure.surf
 worldtk-whatsapp.com.cn
+wvvw--roblox.com
 ww-facebook.blogspot.com
 www-binance-us.com
 www.www.amazon-signin-update-payment-secure-verify-billing-mainsec.8-219-97-148.cpanel.site
