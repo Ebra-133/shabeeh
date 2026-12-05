@@ -1,6 +1,6 @@
-# Shabeeh phishing-domain mirror - 730 domains
+# Shabeeh phishing-domain mirror - 740 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-04T19:46+00:00
+# Updated: 2026-12-05T02:31+00:00
 1056804.com
 18kraken.cc
 19349144-coinbase.com
@@ -11,6 +11,7 @@
 6710014.cc
 6e960cfc01e049.de
 822312-coinbase.com
+8331202-coinbase.com
 a2zapk.co
 a2zapk.dev
 a6c.binance-web.com
@@ -37,9 +38,9 @@ amazon-section-opal.vercel.app
 amazon-slot.bar
 amazon-slots.buzz
 amazon-slots.digital
+amazon-slots.rest
 americanexpresstransportation.com
 amnesiacuracao.com
-antimoney-laundering.org
 apexrecoveryconsulting.com.glovonetwork.com
 app-trezor-starts.pages.dev
 app81-facebook.blogspot.com
@@ -110,13 +111,16 @@ coinbase-advanced-trial.pages.dev
 coinbase-backup.com
 coinbase-connetct.vercel.app
 coinbase-invest.com
+coinbase-login.framer.ai
 coinbase-secured.com
 coinbase-supportdesk.vercel.app
+coinbase-vault.firebaseapp.com
 coinbase.am.in
 coinbase2017.net
 coinbaseplogininin.gitbook.io
 coinbaseprotect.com
 coinbasevip2012.net
+coinbasewalletsupport.vercel.app
 coinbaseweb3wallet.com
 com-chz.vip
 com-microsoft-onedrive.ca
@@ -286,6 +290,7 @@ google-contacts.email
 google-drive-jp.com
 google-k12-alert.com
 google-meet-app.com
+google-play-love-meet-new-people-download-this.pages.dev
 google-static-09.com
 google1208.com
 google1308.com
@@ -320,7 +325,6 @@ hsbc-sec.com
 icloud-a-in.com
 icloud-finm.com
 icloud-fotos.app
-icloud-id.rip
 icloud-my.rip
 icloud-ny.rip
 icloud-p.com
@@ -438,6 +442,7 @@ m-microsoft.com
 m.www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site
 m365cloud-microsoft.com
 m4ntapaset.ink
+ma-amazon.com
 mail.cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 mail.cashapp-account-security-check.165-154-255-254.cpanel.site
 mail.cashapp-secure-account-access.165-154-255-254.cpanel.site
@@ -531,6 +536,7 @@ openseadeals.shop
 opensealogin1.blogspot.com
 openseavxr.vercel.app
 ossama-instagram.vercel.app
+ouegw.org.cn
 outlook-8.onrender.com
 outlook-mailer.com
 outlook-notifications.com
@@ -552,7 +558,6 @@ paypall.shop
 perfectgiftchoice.life
 ph-whatsapp.com
 photos-instagram.vercel.app
-pl-412542.cfd
 pl-oferta-7308-8038-8038-8397.sbs
 pl-oferta-8208-8028-9028-8039.sbs
 pl-oferta19027150.sbs
@@ -626,6 +631,7 @@ suite-trezor-auth-sso.typedream.app
 support-apple.help
 support-appleld.info
 support-barclays-inc.info
+support-google.help
 support.zoom.us.on1.d165.dpdns.org
 support.zoom.us.trojan.d165.dpdns.org
 support.zoom.us.vless.d165.dpdns.org
@@ -675,6 +681,7 @@ vinted.repair
 vodafone-business-berlin.de
 vodafone-business-berlin.store
 vodafone-dachau.de
+vodafoner.top
 vpnuse.eu.org
 w1-whatsapp.com.cn
 waplusapks.net
@@ -688,6 +695,7 @@ wellsfargochatservices.com
 whatsapp-dp-images.in
 whatsapp-fast.vercel.app
 whatsapp-iamsuyash.vercel.app
+whatsapp-main.vercel.app
 whatsapp-verify.blogspot.com
 whatsapp.blogspot.com
 whatsapp11-cnj.pages.dev
@@ -713,10 +721,12 @@ www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 www.znzfgdld.login.microsoftonline-billing-verification-secured-help.51-254-125-38.cpanel.site
 xfinity-106534.square.site
+xfinity-account-access.weebly.com
 xfinityecure.weebly.com
 xfinityinfoltdorgltd.weebly.com
 xfinityloggingin.weebly.com
 xfinitymailogs.weebly.com
+xfinitysigninpages.weebly.com
 xfinityteamhelper.weebly.com
 xfinityteamlogin.weebly.com
 xfinitywebslogin.weebly.com
