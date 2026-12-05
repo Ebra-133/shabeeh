@@ -1,6 +1,6 @@
-# Shabeeh phishing-domain mirror - 740 domains
+# Shabeeh phishing-domain mirror - 746 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-05T02:31+00:00
+# Updated: 2026-12-05T12:14+00:00
 1056804.com
 18kraken.cc
 19349144-coinbase.com
@@ -102,6 +102,7 @@ cdm.binance-web.com
 centre-google.com
 chatgpt-vwas-us.com
 chatgpt0005.eu.org
+chatgptaigt.com
 chatgptown.cn
 ci1.binance-web.com
 click-facebook.blogspot.com
@@ -155,15 +156,19 @@ dwp.binance-web.com
 dy.binance-web.com
 e-docssign.net
 ebay-app.com
+ebay-globalstore.com
 ebay-phone-number.blogspot.com
 ebay-seller-center-managedpayments.vercel.app
+ebay-wholesalestore.vip
 ebayreviewa.com
 ee.binance-web.com
+egirls.lat
 email-microsoft.com
 emekastudios.co.za
 employmentlawyerlongisland.com
 en-whatsapp.com
 ene.binance-web.com
+epicgenetics.com
 eu-facebook.blogspot.com
 eventshouse.app
 exodus-web3-saport.square.site
@@ -262,6 +267,7 @@ facebooksociallink.blogspot.com
 facebooktechnicalsupportnumber123.blogspot.com
 facebookverifyyouraccount.blogspot.com
 facebookwebsite9.blogspot.com
+fedexasset.co
 fedexsv.com
 fnamazon.com
 foroshgahma.com
@@ -290,7 +296,6 @@ google-contacts.email
 google-drive-jp.com
 google-k12-alert.com
 google-meet-app.com
-google-play-love-meet-new-people-download-this.pages.dev
 google-static-09.com
 google1208.com
 google1308.com
@@ -325,8 +330,6 @@ hsbc-sec.com
 icloud-a-in.com
 icloud-finm.com
 icloud-fotos.app
-icloud-my.rip
-icloud-ny.rip
 icloud-p.com
 icloud.you
 icloud0411.com
@@ -417,6 +420,7 @@ ld-icloud.com
 ld-icloud.info
 ledger-live-download-sso-conect.typedream.app
 ledger-live-login-web.square.site
+ledgerwallet.support
 ledgrr-start-info.gitbook.io
 ledgrr-strt-auth-io.square.site
 ledzer-live.square.site
@@ -555,6 +559,7 @@ paypal-verify.vercel.app
 paypalacc.shop
 paypalcorp.blogspot.com
 paypall.shop
+paypalmoneyfree.com
 perfectgiftchoice.life
 ph-whatsapp.com
 photos-instagram.vercel.app
@@ -651,6 +656,7 @@ theamazon.vercel.app
 therelayservice.com
 tk-binance.cn
 trackingnumbers.org
+trezo.shop
 trezoorr--thego.gitbook.io
 trezor-eo-startd.pages.dev
 trezorguide.vercel.app
