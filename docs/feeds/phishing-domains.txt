@@ -1,11 +1,12 @@
-# Shabeeh phishing-domain mirror - 746 domains
+# Shabeeh phishing-domain mirror - 740 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-05T12:14+00:00
+# Updated: 2026-12-05T20:42+00:00
 1056804.com
 18kraken.cc
 19349144-coinbase.com
 199281-coinbase.com
 2017-facebook.blogspot.com
+3-trustwallet.com
 3177550-coinbase.com
 612736.cc
 6710014.cc
@@ -19,6 +20,7 @@ aadcdn.microsoftspros.com
 account.microsoftspros.com
 acct-goog1e.com
 add-tx2-kraken.com
+adobe-wgebozsnvizgvlastwljtnvr.pages.dev
 adobefileviewer.dpdns.org
 adobegivesthanks.com
 adobeinstaller-virid.vercel.app
@@ -67,11 +69,12 @@ beta-instagram.vercel.app
 bill-account-netflix-dashboard.15-204-230-53.cpanel.site
 bill-account-netflix-dashboard.8-219-97-148.cpanel.site
 bill-netflix-dashboard-account.03-022-22-000.cpanel.site
+binance-channel.com
 binance-promo-code.vercel.app
 binance-red-packet.vercel.app
 binance-referral-code-btcbonus.vercel.app
 binance-register.blogspot.com
-binance-verif.com
+binance-shuttle.com
 binanceii.com
 binancelivetrade.blogspot.com
 binancenn.com
@@ -102,7 +105,6 @@ cdm.binance-web.com
 centre-google.com
 chatgpt-vwas-us.com
 chatgpt0005.eu.org
-chatgptaigt.com
 chatgptown.cn
 ci1.binance-web.com
 click-facebook.blogspot.com
@@ -112,15 +114,11 @@ coinbase-advanced-trial.pages.dev
 coinbase-backup.com
 coinbase-connetct.vercel.app
 coinbase-invest.com
-coinbase-login.framer.ai
 coinbase-secured.com
 coinbase-supportdesk.vercel.app
-coinbase-vault.firebaseapp.com
 coinbase.am.in
-coinbase2017.net
 coinbaseplogininin.gitbook.io
 coinbaseprotect.com
-coinbasevip2012.net
 coinbasewalletsupport.vercel.app
 coinbaseweb3wallet.com
 com-chz.vip
@@ -148,7 +146,6 @@ dothome.co.kr
 dow-nload-ledger-live--doc.typedream.app
 dpd-ie-kmr.club
 dpd-packages.club
-dpdaudyc.com
 dr.binance-web.com
 drive03.com
 dropboxpdf.com
@@ -156,19 +153,20 @@ dwp.binance-web.com
 dy.binance-web.com
 e-docssign.net
 ebay-app.com
+ebay-globalmall.vip
 ebay-globalstore.com
 ebay-phone-number.blogspot.com
 ebay-seller-center-managedpayments.vercel.app
 ebay-wholesalestore.vip
 ebayreviewa.com
 ee.binance-web.com
-egirls.lat
 email-microsoft.com
 emekastudios.co.za
 employmentlawyerlongisland.com
 en-whatsapp.com
 ene.binance-web.com
 epicgenetics.com
+epicgtx.com
 eu-facebook.blogspot.com
 eventshouse.app
 exodus-web3-saport.square.site
@@ -268,6 +266,7 @@ facebooktechnicalsupportnumber123.blogspot.com
 facebookverifyyouraccount.blogspot.com
 facebookwebsite9.blogspot.com
 fedexasset.co
+fedexmx.app
 fedexsv.com
 fnamazon.com
 foroshgahma.com
@@ -296,12 +295,12 @@ google-contacts.email
 google-drive-jp.com
 google-k12-alert.com
 google-meet-app.com
+google-santamaria.pages.dev
 google-static-09.com
 google1208.com
 google1308.com
 googleapps.lk
 googleappsbr.com
-googlebr.com
 googlecloudservices.com
 googlecontacts.email
 googleepkay.com
@@ -420,7 +419,6 @@ ld-icloud.com
 ld-icloud.info
 ledger-live-download-sso-conect.typedream.app
 ledger-live-login-web.square.site
-ledgerwallet.support
 ledgrr-start-info.gitbook.io
 ledgrr-strt-auth-io.square.site
 ledzer-live.square.site
@@ -430,6 +428,7 @@ live-ledgre.com
 livepackagetracking.com
 lobster-cloud.com
 log-in-facebook.blogspot.com
+login-appleid.info
 login-coinbase.net
 login-facebookaccount.blogspot.com
 login-my-facebook.blogspot.com
@@ -484,7 +483,6 @@ microsoft0117.vercel.app
 microsoft365businessbasic.com
 microsoft365updates.com
 microsoftjk.eu.org
-microsoftlab.net
 microsoftsignin.azurewebsites.net
 microsoftwordob.blogspot.com
 mirror-google.com
@@ -498,6 +496,7 @@ my-spotify.app
 mydhlapp.com
 mylogin-microsoftonline.com
 mytemp.website
+name-chatgpt.com
 neda-facebook.blogspot.com
 netflix-catalogue.com
 netflix-coral-zeta.vercel.app
@@ -530,7 +529,6 @@ oauthe-xfinity-comm.weebly.com
 oauthe-xfinity.weebly.com
 oauthes-xfinity.weebly.com
 office365licensingsupport.com
-olashilex.github.io
 onedrive-live-shared-folder-attachment-microsoft365.com
 onedrive.business
 open-instagram.vercel.app
@@ -547,6 +545,7 @@ outlook-notifications.com
 outlook.microsoftspros.com
 outlookmail.social
 outlookmails.de
+p1.lat
 page-instagram.vercel.app
 page-kucoin-en-us.typedream.app
 pagina-inicial-instagram-anesoledar.vercel.app
@@ -570,6 +569,7 @@ platform-kraken.cc
 play-amazon.site
 playstore-google.click
 playstore-google.info
+postofferz.top
 premio-instagram.com
 prestamo-santander-cliente.vercel.app
 prodrivers.eu
@@ -615,8 +615,6 @@ sk-facebook.blogspot.com
 smallflyingarts.net
 spotify-client-beta.vercel.app
 spotify-login-teal.vercel.app
-spotify-music-dev.netlify.app
-spotify-profile.herokuapp.com
 spotifymode.org
 spotifypremiumapk.pk
 spotifypremiummodapk.com.co
@@ -636,7 +634,6 @@ suite-trezor-auth-sso.typedream.app
 support-apple.help
 support-appleld.info
 support-barclays-inc.info
-support-google.help
 support.zoom.us.on1.d165.dpdns.org
 support.zoom.us.trojan.d165.dpdns.org
 support.zoom.us.vless.d165.dpdns.org
@@ -651,7 +648,6 @@ tb-facebook.blogspot.com
 teams-google.com
 telar.cl
 temporary.site
-temuvsamazon.com
 theamazon.vercel.app
 therelayservice.com
 tk-binance.cn
@@ -686,7 +682,6 @@ viewpackagetracking.com
 vinted.repair
 vodafone-business-berlin.de
 vodafone-business-berlin.store
-vodafone-dachau.de
 vodafoner.top
 vpnuse.eu.org
 w1-whatsapp.com.cn
@@ -701,7 +696,6 @@ wellsfargochatservices.com
 whatsapp-dp-images.in
 whatsapp-fast.vercel.app
 whatsapp-iamsuyash.vercel.app
-whatsapp-main.vercel.app
 whatsapp-verify.blogspot.com
 whatsapp.blogspot.com
 whatsapp11-cnj.pages.dev
