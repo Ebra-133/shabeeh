@@ -1,6 +1,6 @@
-# Shabeeh phishing-domain mirror - 756 domains
+# Shabeeh phishing-domain mirror - 751 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-06T02:27+00:00
+# Updated: 2026-12-06T12:12+00:00
 1056804.com
 18kraken.cc
 19349144-coinbase.com
@@ -21,7 +21,6 @@ aadcdn.microsoftspros.com
 account.microsoftspros.com
 acct-goog1e.com
 add-tx2-kraken.com
-adobe.bt-update.com
 adobefileviewer.dpdns.org
 adobegivesthanks.com
 adobeinstaller-virid.vercel.app
@@ -45,6 +44,7 @@ amazon-slots.digital
 amazon-slots.rest
 americanexpresstransportation.com
 amnesiacuracao.com
+antimoney-laundering.org
 apexrecoveryconsulting.com.glovonetwork.com
 app-trezor-starts.pages.dev
 app81-facebook.blogspot.com
@@ -143,7 +143,6 @@ dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
 de-paypal-sec.com
 de.binance-web.com
 dhl-express-dev.firebaseapp.com
-dhlexpressservice.com
 discoveryloft.com
 do4.binance-web.com
 docs--trezr-css.gitbook.io
@@ -154,8 +153,7 @@ dothome.co.kr
 dow-nload-ledger-live--doc.typedream.app
 dpd-ie-kmr.club
 dpd-packages.club
-dpdgoa.click
-dpdgom.click
+dpdicz.top
 dr.binance-web.com
 drive03.com
 dropboxpdf.com
@@ -237,7 +235,6 @@ facebook-verification-system5.blogspot.com
 facebook-visitantes.blogspot.com
 facebook-vn-com.blogspot.com
 facebook-xi-coral.vercel.app
-facebook.bt-update.com
 facebook1019key.blogspot.com
 facebook24-facebook.blogspot.com
 facebookaccountsmanager.blogspot.com
@@ -291,6 +288,7 @@ ft.binance-web.com
 fw.binance-web.com
 fwh.is
 fy.binance-web.com
+gamesec.live
 gar.binance-web.com
 geosolum.com.br
 gestorweb.cl
@@ -304,9 +302,7 @@ google-advertising.co.za
 google-alerter.com
 google-amazon-tesla.com
 google-amazon-ultraman.cc
-google-analytics.bt-update.com
 google-apk.com
-google-com.bt-update.com
 google-contacts.email
 google-drive-jp.com
 google-k12-alert.com
@@ -377,7 +373,6 @@ instagram-register.blogspot.com
 instagram-services.com
 instagram-tip.blogspot.com
 instagram-zeta.vercel.app
-instagram.bt-update.com
 instagram90sedition.vercel.app
 instagramaccount.info
 instagramchatsview999.blogspot.com
@@ -578,9 +573,9 @@ paypalmoneyfree.com
 perfectgiftchoice.life
 ph-whatsapp.com
 photos-instagram.vercel.app
+pl-7563897653.cfd
 pl-oferta-7308-8038-8038-8397.sbs
 pl-oferta-8208-8028-9028-8039.sbs
-pl-oferta19027150.sbs
 platform-kraken.cc
 play-amazon.site
 playstore-google.click
@@ -679,7 +674,6 @@ trustwallet-ownership.net
 trustwallet-tokentwtowner.vercel.app
 trustwalletindia-beta.vercel.app
 tunishopia.tn
-twitter.bt-update.com
 updata.net.cn
 us27zoom.us
 us30zoom.us
@@ -717,6 +711,7 @@ whatsapp.blogspot.com
 whatsapp11-cnj.pages.dev
 whatsapp2233.com
 whatsapp724.blogspot.com
+whatsappapk.org
 whatsappcampaign.online
 whatsappfreewhatsapp.blogspot.com
 whatsappjeni.online
