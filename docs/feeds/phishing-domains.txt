@@ -1,6 +1,6 @@
-# Shabeeh phishing-domain mirror - 761 domains
+# Shabeeh phishing-domain mirror - 768 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-07T02:40+00:00
+# Updated: 2026-12-07T13:49+00:00
 1056804.com
 18kraken.cc
 19349144-coinbase.com
@@ -10,7 +10,7 @@
 612736.cc
 6710014.cc
 6e960cfc01e049.de
-822312-coinbase.com
+8331202-coinbase.com
 956473coinbase.com
 a2zapk.co
 a2zapk.dev
@@ -37,7 +37,6 @@ amazon-harshdeep.vercel.app
 amazon-order-service.us
 amazon-revss.com
 amazon-section-opal.vercel.app
-amazon-slot.bar
 amazon-slots.buzz
 amazon-slots.digital
 amazon-slots.rest
@@ -48,11 +47,13 @@ app81-facebook.blogspot.com
 apple-cl0ud.com
 appleid-icloudmac.com
 appleinc-support.info
+apps-trezor-io.pages.dev
 appweb-wetransfer-assurances.world
 argocts.com
 ashy-moss-0bc074f03.5.azurestaticapps.net
 asso-entrautres.fr
 at.binance-web.com
+att-mail-108282.square.site
 att-mail-com-110087.square.site
 attmail8566575.weebly.com
 attmailerupdate-108544.square.site
@@ -62,11 +63,13 @@ b35159-facebookebertlangcom-3133.site.rb-hosting.io
 bankofamerica-tx.com
 bankofamericatreasury.info
 barclaysea.com
+bau-sv.org
 bbvaexperiences.com
 bbvalues.uk
 berbagi-facebook.blogspot.com
 beritanasional.eu.org
 beta-instagram.vercel.app
+beti2018.github.io
 bill-account-netflix-dashboard.15-204-230-53.cpanel.site
 bill-account-netflix-dashboard.8-219-97-148.cpanel.site
 bill-netflix-dashboard-account.03-022-22-000.cpanel.site
@@ -113,14 +116,15 @@ chatgpt0005.eu.org
 chatgptown.cn
 ci1.binance-web.com
 click-facebook.blogspot.com
-cnba-binance.com.cn
 cnw-binance.com.cn
+coinbase-109015.square.site
 coinbase-advanced-trial.pages.dev
 coinbase-backup.com
 coinbase-connetct.vercel.app
 coinbase-help.onrender.com
 coinbase-invest.com
 coinbase-rewards.weebly.com
+coinbase-signin.firebaseapp.com
 coinbase-supportdesk.vercel.app
 coinbase-vault.onrender.com
 coinbase.am.in
@@ -129,7 +133,6 @@ coinbaseplogininin.gitbook.io
 coinbaseprotect.com
 coinbaseupdate.weebly.com
 coinbasevault.onrender.com
-coinbasewalletassist.com
 coinbasewalletsupport.vercel.app
 coinbaseweb3wallet.com
 colemancarlo418htj2.workers.dev
@@ -167,11 +170,11 @@ dy.binance-web.com
 e-docssign.net
 ebay-app.com
 ebay-globalmall.vip
-ebay-globalstore.com
 ebay-phone-number.blogspot.com
 ebay-seller-center-managedpayments.vercel.app
 ebay-wholesalestore.vip
 ee.binance-web.com
+elcorteingles-eucom.sbs
 email-microsoft.com
 emekastudios.co.za
 employmentlawyerlongisland.com
@@ -231,6 +234,7 @@ facebook-pt.blogspot.com
 facebook-rus.blogspot.com
 facebook-services-login.blogspot.com
 facebook-space.blogspot.com
+facebook-support-secure.vercel.app
 facebook-system.blogspot.com
 facebook-theta.vercel.app
 facebook-trk.blogspot.com
@@ -278,6 +282,7 @@ facebooksociallink.blogspot.com
 facebooktechnicalsupportnumber123.blogspot.com
 facebookverifyyouraccount.blogspot.com
 facebookwebsite9.blogspot.com
+fedex-jp.com
 fedexsv.com
 fnamazon.com
 forsakens-crew-teman-facebook.blogspot.com
@@ -332,6 +337,7 @@ grupodns.com.br
 gruposuplidores.com
 hashnode.dev
 hellzing.my.id
+help-en----trezor.gitbook.io
 hotmail-two.vercel.app
 hotmail666.com
 hsbc-sec.com
@@ -349,7 +355,9 @@ ingdirect-incidencias-app.com
 ingdirect-portal-ingreso.com
 iniciamazon.com.br
 innapreston544306gwtjh64s.workers.dev
+instagram-2-0-chibokaxavier.vercel.app
 instagram-2-blond.vercel.app
+instagram-account-verify.vercel.app
 instagram-baittouts-login.blogspot.com
 instagram-cam.vercel.app
 instagram-change-password.blogspot.com
@@ -409,7 +417,6 @@ itau-cassino.com
 itau-snowy.vercel.app
 itcserv.net
 jayaram0550.github.io
-jp-coinbase.com
 klarnaplayes.shop
 kora-office365.com
 kraken--17att.net
@@ -419,7 +426,6 @@ kraken-tor.co.com
 kraken-v2tor.info
 kuc0inlgin2.gitbook.io
 kuc0inlgin5.gitbook.io
-kucoin-funds-frozen.pages.dev
 kucoin-referral-code-pt.vercel.app
 kucoin006.com
 kucoinapp.pages.dev
@@ -477,6 +483,7 @@ meet-googlee7823629056.pages.dev
 meraksoul.com
 mercadonagpt-pt.fyi
 metamask-connect.vercel.app
+metamask-guides.com
 metamask-login.vercel.app
 metamask-six.vercel.app
 metamask-walent.gitbook.io
@@ -509,7 +516,6 @@ movistar-recaudo-epayc.com
 my-coinbase.vercel.app
 my-kraken.com
 my-kraken.ru
-my-spotify.app
 mydhlapp.com
 mylogin-microsoftonline.com
 mytemp.website
@@ -547,6 +553,7 @@ oauthe-xfinity-comm.weebly.com
 oauthe-xfinity.weebly.com
 oauthes-xfinity.weebly.com
 office365licensingsupport.com
+olx-paypal-6435264.icu
 onedrive-live-shared-folder-attachment-microsoft365.com
 onedrive.business
 open-instagram.vercel.app
@@ -574,7 +581,6 @@ paypal-password.blogspot.com
 paypal-verify.vercel.app
 paypalcorp.blogspot.com
 paypall.shop
-paypalmoneyfree.com
 perfectgiftchoice.life
 ph-whatsapp.com
 photos-instagram.vercel.app
@@ -630,14 +636,12 @@ sk-facebook.blogspot.com
 smallflyingarts.net
 spotify-client-beta.vercel.app
 spotify-login-teal.vercel.app
-spotifymode.org
 spotifypremiumapk.pk
 spotifypremiummodapk.com.co
 spotifypremiumz.net
 spotifyprimiumapk.com
 sso-site-ledgrr.square.site
 steam000.com
-steamcommunity.blog
 steamcommunity.ing
 steuerquimica.cl
 strutsupportsystems.com
@@ -672,10 +676,12 @@ trezo.shop
 trezoorr--thego.gitbook.io
 trezor-eo-startd.pages.dev
 trezorguide.vercel.app
+trezorstart.net
 trezorsuite-app.gitbook.io
 trezrhiwanlt.gitbook.io
 truegamefishing.com
 trust-wallet-omega.vercel.app
+trustwallet-lime.vercel.app
 trustwallet-ownership.net
 trustwallet-tokentwtowner.vercel.app
 trustwalletindia-beta.vercel.app
@@ -733,6 +739,7 @@ worldtk-whatsapp.com.cn
 wvvw--roblox.com
 ww-facebook.blogspot.com
 www-binance-us.com
+www-uspstracking.com
 www.www.amazon-signin-update-payment-secure-verify-billing-mainsec.8-219-97-148.cpanel.site
 www.www.dwiylwkp.amazon-signin-update-payment-secure-verify-billing-mainsec.8-219-97-148.cpanel.site
 www.www.login.microsoftonline-billing-verification-secured-help.8-219-97-148.cpanel.site
