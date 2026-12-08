@@ -1,13 +1,11 @@
 # Shabeeh phishing-domain mirror - 768 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-07T13:49+00:00
+# Updated: 2026-12-08T03:38+00:00
 1056804.com
-18kraken.cc
 19349144-coinbase.com
 2017-facebook.blogspot.com
 3-trustwallet.com
 3177550-coinbase.com
-612736.cc
 6710014.cc
 6e960cfc01e049.de
 8331202-coinbase.com
@@ -19,7 +17,6 @@ aadcdn.microsoftspros.com
 account.microsoftspros.com
 acct-goog1e.com
 add-tx2-kraken.com
-adobefileviewer.dpdns.org
 adobegivesthanks.com
 adobeinstaller-virid.vercel.app
 agentforce.cc
@@ -57,7 +54,6 @@ att-mail-108282.square.site
 att-mail-com-110087.square.site
 attmail8566575.weebly.com
 attmailerupdate-108544.square.site
-ausweis-kraken.com
 avaturefed.net
 b35159-facebookebertlangcom-3133.site.rb-hosting.io
 bankofamerica-tx.com
@@ -85,6 +81,7 @@ binanceii.com
 binancelivetrade.blogspot.com
 binancenn.com
 binanceokc.com
+binancepromotion.com
 binancereferralid.github.io
 binanceuz.co
 binancewallett.blogspot.com
@@ -119,7 +116,6 @@ click-facebook.blogspot.com
 cnw-binance.com.cn
 coinbase-109015.square.site
 coinbase-advanced-trial.pages.dev
-coinbase-backup.com
 coinbase-connetct.vercel.app
 coinbase-help.onrender.com
 coinbase-invest.com
@@ -145,10 +141,12 @@ correosncr.cc
 creyt.cl
 ct.ws
 cz-facebook.blogspot.com
+daily-reward.com
 daservglobal.com
 dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
 de-paypal-sec.com
 de.binance-web.com
+delacion.com
 dhl-express-dev.firebaseapp.com
 discoveryloft.com
 do4.binance-web.com
@@ -173,6 +171,7 @@ ebay-globalmall.vip
 ebay-phone-number.blogspot.com
 ebay-seller-center-managedpayments.vercel.app
 ebay-wholesalestore.vip
+ebaybroadway.com
 ee.binance-web.com
 elcorteingles-eucom.sbs
 email-microsoft.com
@@ -246,7 +245,6 @@ facebook-xi-coral.vercel.app
 facebook1019key.blogspot.com
 facebook24-facebook.blogspot.com
 facebookaccountsmanager.blogspot.com
-facebookahla.blogspot.com
 facebookbfacebook.blogspot.com
 facebookbusiines.github.io
 facebookctf.vercel.app
@@ -282,7 +280,6 @@ facebooksociallink.blogspot.com
 facebooktechnicalsupportnumber123.blogspot.com
 facebookverifyyouraccount.blogspot.com
 facebookwebsite9.blogspot.com
-fedex-jp.com
 fedexsv.com
 fnamazon.com
 forsakens-crew-teman-facebook.blogspot.com
@@ -321,10 +318,12 @@ googleepkay.com
 googleeppay.com
 googleeptay.com
 googleepway.com
+googleggle.shop
 googlel0gin.netlify.app
 googlelikenadav.com
 googlelogos.com
 googlemapp.com
+googleme-cc.duckdns.org
 googleoa.com
 googleplaiby.com
 googleplaydown.com
@@ -403,6 +402,7 @@ instagramloginpassword.blogspot.com
 instagramloginsignup.vercel.app
 instagrammalo.blogspot.com
 instagramrecovery.blogspot.com
+instagramsignin0.vercel.app
 instagramsnp.blogspot.com
 instagramsupporte.vercel.app
 instagramsupportverify.blogspot.com
@@ -414,6 +414,7 @@ io-docs--trezor.gitbook.io
 io-trezostarts.pages.dev
 isha-dev.com
 itau-cassino.com
+itau-portabilidade.pro
 itau-snowy.vercel.app
 itcserv.net
 jayaram0550.github.io
@@ -483,7 +484,6 @@ meet-googlee7823629056.pages.dev
 meraksoul.com
 mercadonagpt-pt.fyi
 metamask-connect.vercel.app
-metamask-guides.com
 metamask-login.vercel.app
 metamask-six.vercel.app
 metamask-walent.gitbook.io
@@ -507,6 +507,8 @@ microsoft0117.vercel.app
 microsoft365businessbasic.com
 microsoft365updates.com
 microsoftjk.eu.org
+microsoftonline-auth.com
+microsoftonline-sharepoint.online
 microsoftsignin.azurewebsites.net
 microsoftwordob.blogspot.com
 mirror-google.com
@@ -521,7 +523,9 @@ mylogin-microsoftonline.com
 mytemp.website
 name-chatgpt.com
 neda-facebook.blogspot.com
+netflix-app-u4o2.vercel.app
 netflix-catalogue.com
+netflix-clown-blush.vercel.app
 netflix-coral-zeta.vercel.app
 netflix-dashboard-login.03-022-22-000.cpanel.site
 netflix-dashboard-login.8-219-97-148.cpanel.site
@@ -530,13 +534,14 @@ netflix-signin-update-payment-secured-billing-mainapp.35-179-33-128.cpanel.site
 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
 netflix-updateinfo.com
 netflix-updatepayment.com
-netflix-verification.fr
 netflix-web-site-three.vercel.app
 netflix.surf
 netflix6.com
 netflixa.shop
 netflixbymanoj.vercel.app
+netflixcasa.vercel.app
 netflixfeitoaqui.com.br
+netflixgpt-sigma.vercel.app
 netflixmedia.com
 netflixquebec.blogspot.com
 netflixsupport.help
@@ -553,7 +558,6 @@ oauthe-xfinity-comm.weebly.com
 oauthe-xfinity.weebly.com
 oauthes-xfinity.weebly.com
 office365licensingsupport.com
-olx-paypal-6435264.icu
 onedrive-live-shared-folder-attachment-microsoft365.com
 onedrive.business
 open-instagram.vercel.app
@@ -584,12 +588,11 @@ paypall.shop
 perfectgiftchoice.life
 ph-whatsapp.com
 photos-instagram.vercel.app
-pl-oferta-7308-8038-8038-8397.sbs
-pl-oferta-8208-8028-9028-8039.sbs
 platform-kraken.cc
 play-amazon.site
 playstore-google.click
 playstore-google.info
+postlots.top
 premio-instagram.com
 prestamo-santander-cliente.vercel.app
 prodrivers.eu
@@ -631,7 +634,6 @@ security-server-stat-kng4.bolt.host
 send-secure-trustwallet-usdt-bip20.vercel.app
 seurexpress.wpenginepowered.com
 sexy-whatsapp.blogspot.com
-signin.broker
 sk-facebook.blogspot.com
 smallflyingarts.net
 spotify-client-beta.vercel.app
@@ -689,8 +691,6 @@ tunishopia.tn
 undian-whatsapp58.blogspot.com
 updata.net.cn
 us-trezr-start.pages.dev
-us27zoom.us
-us30zoom.us
 usps-vmts.azurewebsites.net
 uspsaunitedworkforce.com
 uspssmartparcellocker.tech
@@ -727,6 +727,7 @@ whatsapp724.blogspot.com
 whatsappapk.org
 whatsappbusinesscloud.com
 whatsappcampaign.online
+whatsappfacebook.com
 whatsappfreewhatsapp.blogspot.com
 whatsappjeni.online
 whatsappo-ten.vercel.app
@@ -760,7 +761,6 @@ xfinityteamlogin.weebly.com
 xfinitywebslogin.weebly.com
 xr-amazon.com
 yahoo888.xyz
-yzz.me
 z-facebook.blogspot.com
 z-instagram.blogspot.com
 zco.mx
