@@ -1,13 +1,12 @@
-# Shabeeh phishing-domain mirror - 753 domains
+# Shabeeh phishing-domain mirror - 758 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-09T01:56+00:00
+# Updated: 2026-12-09T15:03+00:00
 1056804.com
 19349144-coinbase.com
 1n8-cw0.com
 2017-facebook.blogspot.com
 267-65.top
 3-trustwallet.com
-3177550-coinbase.com
 6710014.cc
 8331202-coinbase.com
 838328-coinbase.com
@@ -17,6 +16,7 @@ a2zapk.dev
 a6c.binance-web.com
 aadcdn.microsoftspros.com
 account.microsoftspros.com
+accounts.google.arroz.site
 acct-goog1e.com
 add-tx2-kraken.com
 adobegivesthanks.com
@@ -42,8 +42,11 @@ amazon-slots.digital
 amazon-slots.rest
 americanexpresstransportation.com
 amnesiacuracao.com
+anthropic-console.com
+anthropic-hub.com
 app-trezor-starts.pages.dev
 app81-facebook.blogspot.com
+apple-account-check.com
 apple-cl0ud.com
 appleid-icloudmac.com
 appleinc-support.info
@@ -61,7 +64,6 @@ b35159-facebookebertlangcom-3133.site.rb-hosting.io
 bankofamerica-tx.com
 bankofamericatreasury.info
 barclaysea.com
-bau-sv.org
 bbvaexperiences.com
 bbvalues.uk
 berbagi-facebook.blogspot.com
@@ -105,11 +107,11 @@ bv.binance-web.com
 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 cashapp-account-security-check.165-154-255-254.cpanel.site
 cashapp-secures.io
-cashapp-svip.win
 cashappps.com
 cdm.binance-web.com
 cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
 centre-google.com
+chat-whatsapp-phi.vercel.app
 chatgpt-vwas-us.com
 chatgpt0005.eu.org
 chatgptown.cn
@@ -137,6 +139,7 @@ colemancarlo418htj2.workers.dev
 com-microsoft-onedrive.ca
 com-microsoftonline-ondrive.ca
 comcastupdate1b.weebly.com
+console.firebase.google.arroz.site
 correosncr.cc
 creyt.cl
 ct.ws
@@ -147,15 +150,14 @@ de-paypal-sec.com
 de.binance-web.com
 delacion.com
 dhl-express-dev.firebaseapp.com
-dhlexpresstrack.com
 discoveryloft.com
 do4.binance-web.com
 docs-google.com
 docs-ledgrr-eng.square.site
+docs.google.arroz.site
 dogsitters.ie
 dothome.co.kr
 dow-nload-ledger-live--doc.typedream.app
-dpd-ie-kmr.club
 dpd-packages.club
 dpdicz.top
 dpdvipr.click
@@ -199,7 +201,6 @@ facebook-benjamin.blogspot.com
 facebook-carol.blogspot.com
 facebook-cdn.blogspot.com
 facebook-channel.blogspot.com
-facebook-coin.xyz
 facebook-community.blogspot.com
 facebook-developers.blogspot.com
 facebook-do.blogspot.com
@@ -328,6 +329,7 @@ googleplsky.com
 googlerecovery.email
 googlerelayinbox.blogspot.com
 googlesupportt.netlify.app
+googleyahooaol.com
 granometrics.io
 grupodns.com.br
 gruposuplidores.com
@@ -387,6 +389,7 @@ instagramfollowers7894.blogspot.com
 instagramfollowersfake.blogspot.com
 instagramlikescheap.blogspot.com
 instagramlogin-k.blogspot.com
+instagramlogin08.blogspot.com
 instagramlogin124.blogspot.com
 instagramlogin24.blogspot.com
 instagramlogin68.blogspot.com
@@ -559,6 +562,7 @@ outlook-8.onrender.com
 outlook-mailer.com
 outlook-notifications.com
 outlook.microsoftspros.com
+outlook1.cc
 outlookmail.social
 outlookmails.de
 outlooksmnail.top
@@ -567,16 +571,18 @@ page-kucoin-en-us.typedream.app
 pagina-inicial-instagram-anesoledar.vercel.app
 pagina-inicial-instagram.vercel.app
 parentlinkportal.com
+passwords.google.arroz.site
 paykmc.com
 paypal-com-aspi-dll.us
 paypal-password.blogspot.com
 paypal-verify.vercel.app
 paypalcorp.blogspot.com
 paypall.shop
+perfamoria1847.world
 perfectgiftchoice.life
 ph-whatsapp.com
 photos-instagram.vercel.app
-pl-team.top
+pl-6435523432.shop
 platform-kraken.cc
 play-amazon.site
 playstore-google.click
@@ -620,7 +626,6 @@ scotiabank-uas6-cams.com
 search.er.in
 securedsupport-coinbase.com
 securelinkvault.com
-security-server-stat-kng4.bolt.host
 send-secure-trustwallet-usdt-bip20.vercel.app
 seurexpress.wpenginepowered.com
 sexy-whatsapp.blogspot.com
@@ -632,6 +637,7 @@ spotifypremiumapk.pk
 spotifypremiummodapk.com.co
 spotifypremiumz.net
 spotifyprimiumapk.com
+ssh.cloud.google.arroz.site
 steamcommunity.ing
 steuerquimica.cl
 strutsupportsystems.com
@@ -693,7 +699,6 @@ verify-google-app.netlify.app
 verifytoken.com
 viewclass.com
 viewpackagetracking.com
-vodafone-business-berlin.de
 vodafone-business-berlin.store
 vpnuse.eu.org
 w1-whatsapp.com.cn
