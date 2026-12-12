@@ -1,6 +1,6 @@
-# Shabeeh phishing-domain mirror - 744 domains
+# Shabeeh phishing-domain mirror - 777 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-11T12:07+00:00
+# Updated: 2026-12-12T05:57+00:00
 1056804.com
 19349144-coinbase.com
 2017-facebook.blogspot.com
@@ -8,14 +8,13 @@
 284795-google.com
 3-trustwallet.com
 6710014.cc
-8331202-coinbase.com
 838328-coinbase.com
 a2zapk.co
 a2zapk.dev
 a6c.binance-web.com
-account-metamask.io
 acct-goog1e.com
 add-tx2-kraken.com
+adobe-secure-37344.vercel.app
 adobegivesthanks.com
 agentforce.cc
 ai.binance-web.com
@@ -60,6 +59,7 @@ barclaysea.com
 bbvalues.uk
 berbagi-facebook.blogspot.com
 beritanasional.eu.org
+bet-facebook.blogspot.com
 beta-instagram.vercel.app
 beti2018.github.io
 bill-account-netflix-dashboard.15-204-230-53.cpanel.site
@@ -74,6 +74,7 @@ binance-referral-code-btcbonus.vercel.app
 binance-register.blogspot.com
 binance-shuttle.com
 binance-square-portal.vercel.app
+binance-trends.com
 binanceii.com
 binancelivetrade.blogspot.com
 binancereferralid.github.io
@@ -84,14 +85,12 @@ bnext.es
 boost-coinbase-verify.web.app
 bradesco-conviteprincipal.com
 bradesco-principalconvite.world
-bradescoblackconvite.world
 bradescochat.com
 bradescoconviteblackclub.world
 bradescodigital-american.express
 bradesconvitecenturion.com
 bradescoprincipalinvestimentos.com
 brasil-facebook.blogspot.com
-bridge-trezo-cdnn.onrender.com
 buscarmi-icloud.app
 bv.binance-web.com
 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
@@ -114,6 +113,7 @@ coinbase-advanced-trial.pages.dev
 coinbase-connetct.vercel.app
 coinbase-help.onrender.com
 coinbase-invest.com
+coinbase-redirector.web.app
 coinbase-rewards.weebly.com
 coinbase-signin.firebaseapp.com
 coinbase-supportdesk.vercel.app
@@ -142,6 +142,7 @@ de-paypal-sec.com
 de.binance-web.com
 delacion.com
 dhl-express-dev.firebaseapp.com
+dhlexpress.hu
 discoveryloft.com
 do4.binance-web.com
 docs-google.com
@@ -164,7 +165,6 @@ ebay-seller-center-managedpayments.vercel.app
 ebaybroadway.com
 ee.binance-web.com
 email-microsoft.com
-en-bridge-trezo-cdn.onrender.com
 en-whatsapp.com
 ene.binance-web.com
 epicgenetics.com
@@ -179,6 +179,7 @@ facebok-facebook.blogspot.com
 facebook--br.blogspot.com
 facebook-2-0-dun.vercel.app
 facebook-2025.blogspot.com
+facebook-259.pages.dev
 facebook-5645464.blogspot.com
 facebook-9.blogspot.com
 facebook-account-login-page.blogspot.com
@@ -201,6 +202,7 @@ facebook-germany.blogspot.com
 facebook-groups-new.blogspot.com
 facebook-hack-accounts.blogspot.com
 facebook-ic.blogspot.com
+facebook-ilham.blogspot.com
 facebook-in.blogspot.com
 facebook-links.blogspot.com
 facebook-login-be.blogspot.com
@@ -209,7 +211,9 @@ facebook-login-page-kappa.vercel.app
 facebook-login-page.blogspot.com
 facebook-login-pages.blogspot.com
 facebook-login.vercel.app
+facebook-login0.blogspot.com
 facebook-logo.blogspot.com
+facebook-mx.blogspot.com
 facebook-ng.blogspot.com
 facebook-notification.blogspot.com
 facebook-official-page.blogspot.com
@@ -218,15 +222,18 @@ facebook-profile-login.blogspot.com
 facebook-pt.blogspot.com
 facebook-rus.blogspot.com
 facebook-services-login.blogspot.com
+facebook-seven-xi.vercel.app
 facebook-space.blogspot.com
 facebook-support-secure.vercel.app
 facebook-system.blogspot.com
 facebook-theta.vercel.app
+facebook-three-xi.vercel.app
 facebook-trk.blogspot.com
 facebook-verification-system3.blogspot.com
 facebook-verification-system5.blogspot.com
 facebook-visitantes.blogspot.com
 facebook-vn-com.blogspot.com
+facebook-www.blogspot.com
 facebook-xi-coral.vercel.app
 facebook1019key.blogspot.com
 facebook24-facebook.blogspot.com
@@ -250,6 +257,7 @@ facebooklogin333.blogspot.com
 facebooklogin99999.blogspot.com
 facebookloginapp.blogspot.com
 facebooklogincc.blogspot.com
+facebookloginconfirm.blogspot.com
 facebookloginf.blogspot.com
 facebookloginid.blogspot.com
 facebookloginpage2.blogspot.com
@@ -263,12 +271,15 @@ facebookpageslinkk.blogspot.com
 facebooksecurityhelp.blogspot.com
 facebookshops.best
 facebooksociallink.blogspot.com
+facebookuseraccount.blogspot.com
 facebookverifyyouraccount.blogspot.com
 facebookwebsite9.blogspot.com
 fedex1.rest
 fedexairline.shop
 fedexsv.com
 fedexvia.click
+fifa-careerhub.com
+fifa-careerpath.com
 fnamazon.com
 forsakens-crew-teman-facebook.blogspot.com
 fotos-icloud.info
@@ -321,13 +332,18 @@ granometrics.io
 grupodns.com.br
 gruposuplidores.com
 hashnode.dev
+hbizz.com
 hellzing.my.id
+hk-whatsapp-live.com
+hk-whatsapp-now.com
 home-suite-trezor-io.pages.dev
 hotmail-two.vercel.app
 hotmail666.com
 hsbc-sec.com
 hsbcgivemeoffer.win
+hsbcnetlivechathelp.com
 hsbcukswift.net
+ic1oud-id.click
 icloud-a-in.com
 icloud-finm.com
 icloud-fotos.app
@@ -366,6 +382,8 @@ instagram-one-alpha.vercel.app
 instagram-open.blogspot.com
 instagram-register.blogspot.com
 instagram-services.com
+instagram-seven-xi.vercel.app
+instagram-three-xi.vercel.app
 instagram-tip.blogspot.com
 instagram-zeta.vercel.app
 instagram3.vercel.app
@@ -405,6 +423,8 @@ itau-cassino.com
 itau-snowy.vercel.app
 itcserv.net
 jayaram0550.github.io
+jqxzeo.sbs
+kca-binance.com.cn
 klarnaplayes.shop
 kora-office365.com
 kraken--17att.net
@@ -431,6 +451,7 @@ ledger-live-login-web.square.site
 ledzer-live.square.site
 leia-santander.vercel.app
 linkedin-verificatio-oknf.bolt.host
+live-shared-m365024.workers.dev
 livepackagetracking.com
 lobster-cloud.com
 log-in-facebook.blogspot.com
@@ -530,7 +551,6 @@ new-netflix-eight.vercel.app
 nolig.com
 noreply-icloud.app
 ns1.az
-o356.ee
 oauthe-xfinity-comm.weebly.com
 oauthe-xfinity-coms.weebly.com
 oauthe-xfinity.weebly.com
@@ -547,7 +567,6 @@ opensealogin1.blogspot.com
 openseavxr.vercel.app
 ossama-instagram.vercel.app
 ouegw.org.cn
-outlook-8.onrender.com
 outlook-mailer.com
 outlook-notifications.com
 outlook1.cc
@@ -564,19 +583,25 @@ paypal-password.blogspot.com
 paypal-verify.vercel.app
 paypalcorp.blogspot.com
 paypall.shop
+pe-facebook.blogspot.com
 perfamoria1847.world
 perfectgiftchoice.life
 ph-whatsapp.com
 photos-instagram.vercel.app
 pl-6435523432.shop
+pl-oferta748294820.shop
+pl-ogloszenie697382133.shop
+pl111226.shop
 platform-kraken.cc
 play-amazon.site
 playstore-google.click
 playstore-google.info
+postdot.top
 premio-instagram.com
 prestamo-santander-cliente.vercel.app
 prodrivers.eu
 profil-facebook-saya.blogspot.com
+pstmrk.it
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev
 qubetracker.com
 r-facebook.blogspot.com
@@ -586,7 +611,9 @@ recreate-instagrampage.vercel.app
 remboursement-confirmation-vinted.bolt.host
 reserveringenavonturenboerderij.nl
 rev.it
+rid-binance.com.cn
 rivaldi-21.github.io
+roblox-account.com
 roblox.com.bo
 roblox.com.ee
 roblox.com.et
@@ -611,6 +638,7 @@ search.er.in
 securedsupport-coinbase.com
 securelinkvault.com
 send-secure-trustwallet-usdt-bip20.vercel.app
+setrak.com.tr
 seur-paquete.zapto.org
 seurexpress.wpenginepowered.com
 sexy-whatsapp.blogspot.com
@@ -630,11 +658,11 @@ strutsupportsystems.com
 sue-wellsfargo.com
 sugar-outlook.com
 suite-app-docs-trezr.typedream.app
-suite-trezr-hub.onrender.com
 support-apple.help
 support-appleld.info
 support-barclays-inc.info
 support-coinbase.blogspot.com
+support-wallet-ledger-live-login-cd-lyart.vercel.app
 support.zoom.us.on1.d165.dpdns.org
 support.zoom.us.trojan.d165.dpdns.org
 support.zoom.us.vless.d165.dpdns.org
@@ -655,6 +683,7 @@ trackingnumbers.org
 trezo.shop
 trezoorr--thego.gitbook.io
 trezor-eo-startd.pages.dev
+trezor-io--guide-us.pages.dev
 trezor-wallets-json-loading.vercel.app
 trezor-wallets-json-patch.vercel.app
 trezorguide.vercel.app
@@ -679,6 +708,7 @@ uspstamps.top
 v0-rebrand-to-coinbase.vercel.app
 v0-trezor-suite-website.vercel.app
 v1-coinbase.com
+venmola.cfd
 verify-google-app.netlify.app
 verifytoken.com
 viewclass.com
@@ -686,13 +716,14 @@ viewpackagetracking.com
 vodafone-ar.netlify.app
 vodafone-business-berlin.store
 vpnuse.eu.org
-w1-whatsapp.com.cn
 wap--whatsapp.com
 waplusapks.net
 wasmer.app
 web-trezor-io-start-us.vercel.app
 webaccess-alert.com
 webpage-edge-start-trezo.pages.dev
+wed3-coinbase.com
+weeblysite.com
 wellsfargobanking.app
 whatsapp-dp-images.in
 whatsapp-fast.vercel.app
@@ -737,6 +768,8 @@ xfinityteamlogin.weebly.com
 xfinitywebslogin.weebly.com
 xr-amazon.com
 yahoo888.xyz
+yahool.com.cn
+ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev
 z-facebook.blogspot.com
 z-instagram.blogspot.com
 zco.mx
