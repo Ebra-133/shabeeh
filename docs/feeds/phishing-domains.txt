@@ -1,20 +1,17 @@
-# Shabeeh phishing-domain mirror - 768 domains
+# Shabeeh phishing-domain mirror - 770 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-12T22:28+00:00
+# Updated: 2026-12-13T10:04+00:00
 0691323-coinbase.com
 1056804.com
-1536-coinbase-listing-evm.pages.dev
 19349144-coinbase.com
 2017-facebook.blogspot.com
 267-65.top
 284795-google.com
 3-trustwallet.com
-4ca1-b873-coinbase-listing-evm.pages.dev
-5df1-9e35-coinbase-listing-evm.pages.dev
+3578-9cc6-coinbase-listing-evm.pages.dev
+4e05-9cc6-coinbase-listing-evm.pages.dev
 6710014.cc
-7f13-6e59-coinbase-listing-evm.pages.dev
 838328-coinbase.com
-9772-8017-coinbase-listing-evm.pages.dev
 a2zapk.co
 a2zapk.dev
 a6c.binance-web.com
@@ -24,7 +21,6 @@ add-tx2-kraken.com
 adobe-secure-37344.vercel.app
 adobegivesthanks.com
 agentforce.cc
-ai-girlfriend.lat
 ai.binance-web.com
 akc.binance-web.com
 alibabamobaile.ir
@@ -45,6 +41,7 @@ amnesiacuracao.com
 anthropic-console.com
 anthropic-globals.com
 anthropic-hub.com
+apkpure.co.in
 app-facebook.vercel.app
 app81-facebook.blogspot.com
 apple-account-check.com
@@ -62,6 +59,7 @@ attmail8566575.weebly.com
 attmailerupdate-108544.square.site
 avaturefed.net
 b35159-facebookebertlangcom-3133.site.rb-hosting.io
+b96c-9cc6-coinbase-listing-evm.pages.dev
 bankofamerica-tx.com
 bankofamericatreasury.info
 barclaysea.com
@@ -109,7 +107,6 @@ celalnuriakgun.com
 centre-google.com
 chat-whatsapp-phi.vercel.app
 chatgpt-vwas-us.com
-chatgpt0005.eu.org
 chatgptown.cn
 chatgptuser.cloud
 ci1.binance-web.com
@@ -139,6 +136,7 @@ com-microsoft-onedrive.ca
 com-microsoftonline-ondrive.ca
 com-onedrive-folder.com
 comcastupdate1b.weebly.com
+connect-trezorr-io-start-us.pages.dev
 correosncr.cc
 creyt.cl
 ct.ws
@@ -148,7 +146,6 @@ dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
 de-paypal-sec.com
 de.binance-web.com
 delacion.com
-dfcc-a66f-coinbase-listing-evm.pages.dev
 dhl-express-dev.firebaseapp.com
 discoveryloft.com
 do4.binance-web.com
@@ -157,7 +154,6 @@ docs-ledgrr-eng.square.site
 dothome.co.kr
 dow-nload-ledger-live--doc.typedream.app
 dpd-packages.club
-dpdicz.top
 dr.binance-web.com
 drive-google.org
 drive03.com
@@ -165,12 +161,12 @@ dropboxpdf.com
 dwp.binance-web.com
 dy.binance-web.com
 e-docssign.net
+eb91-9cc6-coinbase-listing-evm.pages.dev
 ebay-app.com
 ebay-globalmall.vip
 ebay-phone-number.blogspot.com
 ebay-seller-center-managedpayments.vercel.app
 ebaybroadway.com
-ebd7-6e59-coinbase-listing-evm.pages.dev
 ee.binance-web.com
 email-microsoft.com
 en-whatsapp.com
@@ -187,6 +183,7 @@ facebok-facebook.blogspot.com
 facebook--br.blogspot.com
 facebook-2-0-dun.vercel.app
 facebook-2025.blogspot.com
+facebook-2rm.pages.dev
 facebook-5645464.blogspot.com
 facebook-9.blogspot.com
 facebook-account-login-page.blogspot.com
@@ -230,6 +227,7 @@ facebook-pt.blogspot.com
 facebook-rus.blogspot.com
 facebook-services-login.blogspot.com
 facebook-seven-xi.vercel.app
+facebook-six-delta.vercel.app
 facebook-space.blogspot.com
 facebook-support-secure.vercel.app
 facebook-system.blogspot.com
@@ -283,8 +281,6 @@ facebookwebsite9.blogspot.com
 fedexairline.shop
 fedexsv.com
 fedexvia.click
-ff42-8017-coinbase-listing-evm.pages.dev
-fifa-careerhub.com
 fifa-careerpath.com
 fnamazon.com
 forsakens-crew-teman-facebook.blogspot.com
@@ -477,6 +473,7 @@ mb-facebook.blogspot.com
 meet-googlee46347975696.pages.dev
 meet-googlee7563454656.pages.dev
 meet-googlee7823629056.pages.dev
+meets-google.app
 meraksoul.com
 mercadonagpt-pt.fyi
 metamask-connect.vercel.app
@@ -497,7 +494,9 @@ metamasksdiohrome.gitbook.io
 metamaskuxlogen.gitbook.io
 mi-santander.com
 microsoft-alerts.org
+microsoft-cloudplatform.com
 microsoft-online.gr
+microsoft-serverinfra.com
 microsoft-ssl.com
 microsoft-telemetry.at
 microsoft0117.vercel.app
@@ -558,6 +557,7 @@ opensea-six.vercel.app
 openseadeals.shop
 opensealogin1.blogspot.com
 openseavxr.vercel.app
+orientethanol.com
 ossama-instagram.vercel.app
 ouegw.org.cn
 outlook-mailer.com
@@ -581,6 +581,7 @@ perfamoria1847.world
 perfectgiftchoice.life
 ph-whatsapp.com
 photos-instagram.vercel.app
+pivotino.com
 pl-6435523432.shop
 pl-oferta748294820.shop
 pl-ogloszenie697382133.shop
@@ -589,6 +590,7 @@ platform-kraken.cc
 play-amazon.site
 playstore-google.click
 playstore-google.info
+posthost.cyou
 premio-instagram.com
 prestamo-santander-cliente.vercel.app
 prodrivers.eu
@@ -652,7 +654,6 @@ suite-app-docs-trezr.typedream.app
 support-apple.help
 support-appleld.info
 support-barclays-inc.info
-support-coinbase.blogspot.com
 support-wallet-ledger-live-login-cd-lyart.vercel.app
 support.zoom.us.on1.d165.dpdns.org
 support.zoom.us.trojan.d165.dpdns.org
@@ -718,10 +719,11 @@ wellsfargobanking.app
 whatsapp-dp-images.in
 whatsapp-fast.vercel.app
 whatsapp-iamsuyash.vercel.app
+whatsapp-merlegarrison.pages.dev
+whatsapp-platform-96y.pages.dev
 whatsapp-verify.blogspot.com
 whatsapp.blogspot.com
 whatsapp11-cnj.pages.dev
-whatsapp2233.com
 whatsapp724.blogspot.com
 whatsappapk.org
 whatsappbusinesscloud.com
