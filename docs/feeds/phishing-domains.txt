@@ -1,21 +1,22 @@
-# Shabeeh phishing-domain mirror - 769 domains
+# Shabeeh phishing-domain mirror - 775 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-16T07:01+00:00
+# Updated: 2026-12-16T18:05+00:00
 0691323-coinbase.com
 1056804.com
 19349144-coinbase.com
 2017-facebook.blogspot.com
 267-65.top
 3-trustwallet.com
+3d1e-4522-coinbase-listing-evm.pages.dev
 6710014.cc
 838328-coinbase.com
 a.trezorbackend.com
 a2zapk.co
 a2zapk.dev
 a6c.binance-web.com
+a893-4522-coinbase-listing-evm.pages.dev
 acct-goog1e.com
 add-tx2-kraken.com
-adobe-gpgmbhknreimlzydykhrugad.pages.dev
 adobegivesthanks.com
 agentforce.cc
 ai.binance-web.com
@@ -47,6 +48,7 @@ apple-cl0ud.com
 appleid-icloudmac.com
 appleinc-support.info
 appweb-wetransfer-assurances.world
+arbisoft.pk
 argocts.com
 ashy-moss-0bc074f03.5.azurestaticapps.net
 asso-entrautres.fr
@@ -55,6 +57,7 @@ att-mail-108282.square.site
 att-mail-com-110087.square.site
 attmail8566575.weebly.com
 attmailerupdate-108544.square.site
+auth-scotiabank.com
 avaturefed.net
 b35159-facebookebertlangcom-3133.site.rb-hosting.io
 bankofamerica-tx.com
@@ -65,6 +68,7 @@ bbvalues.uk
 berbagi-facebook.blogspot.com
 beritanasional.eu.org
 beta-instagram.vercel.app
+bidimensionalstudios.com
 bill-account-netflix-dashboard.15-204-230-53.cpanel.site
 bill-account-netflix-dashboard.8-219-97-148.cpanel.site
 bill-netflix-dashboard-account.03-022-22-000.cpanel.site
@@ -78,7 +82,6 @@ binanceii.com
 binancelivetrade.blogspot.com
 binancereferralid.github.io
 binanceuz.co
-binanceviplevel.com
 binancewallett.blogspot.com
 binancezhongwenguanwangdd.org.cn
 bnext.es
@@ -94,6 +97,7 @@ bradescoprincipalinvestimentos.com
 brasil-facebook.blogspot.com
 buscarmi-icloud.app
 bv.binance-web.com
+canadadaddadadadaa.github.io
 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 cashapp-account-security-check.165-154-255-254.cpanel.site
 cashappps.com
@@ -155,6 +159,7 @@ dow-nload-ledger-live--doc.typedream.app
 downloads-outlook.com
 dpd-lalnira.click
 dpd-packages.club
+dpd-polnexa.com
 dr.binance-web.com
 drive-google.org
 drive03.com
@@ -163,7 +168,6 @@ dwp.binance-web.com
 dy.binance-web.com
 e-docssign.net
 ebay-app.com
-ebay-globalmall.vip
 ebay-phone-number.blogspot.com
 ebay-seller-center-managedpayments.vercel.app
 ebaybroadway.com
@@ -407,11 +411,11 @@ ionoscloud.com
 isha-dev.com
 itau-cassino.com
 itau-snowy.vercel.app
+itauuruguay.netlify.app
 jayaram0550.github.io
 klarna-suprt.zapto.org
 klarnaplayes.shop
 kodexglobal.com
-kora-office365.com
 kraken--17att.net
 kraken-cc.com
 kraken-tor.co.com
@@ -508,6 +512,7 @@ my-kraken.com
 mydhlapp.com
 mylogin-microsoftonline.com
 name-chatgpt.com
+nasfilms.com
 neda-facebook.blogspot.com
 netflix-app-u4o2.vercel.app
 netflix-catalogue.com
@@ -579,7 +584,6 @@ pivotino.com
 pl-6435523432.shop
 pl-oferta-zakupteraz56125.shop
 pl-oferta748294820.shop
-pl-ogloszenie318702982.sbs
 pl-ogloszenie697382133.shop
 platform-kraken.cc
 play-amazon.site
@@ -620,10 +624,10 @@ santanderarena.cl
 santandercitas.com
 saque-instagram.com
 schubert-kamphausen.de
-scotiabankverify.com
 search.er.in
 securedsupport-coinbase.com
 securelinkvault.com
+seo-stepen-google-jang-nam.pages.dev
 setrak.com.tr
 seur-paquete.zapto.org
 seurexpress.wpenginepowered.com
@@ -689,7 +693,7 @@ undian-whatsapp58.blogspot.com
 updata.net.cn
 us-trezr-start.pages.dev
 us35zoom.us
-us48zoom.us
+us50zoom.us
 usps-vmts.azurewebsites.net
 uspsaunitedworkforce.com
 uspssmartparcellocker.tech
@@ -707,12 +711,14 @@ vodafone-business-berlin.store
 vpnuse.eu.org
 wap--whatsapp.com
 waplusapks.net
+wapstatic--whatsapp.com
 wasmer.app
 web-trezor-io-start-us.vercel.app
 webaccess-alert.com
 webpage-edge-start-trezo.pages.dev
 weeblysite.com
 wellsfargobanking.app
+whats-web-whatsapp.com
 whatsapp-ccd.top
 whatsapp-dp-images.in
 whatsapp-fast.vercel.app
