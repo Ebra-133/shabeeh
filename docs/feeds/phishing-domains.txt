@@ -1,8 +1,9 @@
-# Shabeeh phishing-domain mirror - 782 domains
+# Shabeeh phishing-domain mirror - 781 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-17T07:23+00:00
+# Updated: 2026-12-17T15:11+00:00
 0691323-coinbase.com
 1056804.com
+162574-ledger.com
 19349144-coinbase.com
 2017-facebook.blogspot.com
 267-65.top
@@ -38,7 +39,6 @@ americanexpresstransportation.com
 amnesiacuracao.com
 anthropic-globals.com
 anthropic-hub.com
-antimoney-laundering.org
 app-facebook.vercel.app
 app-whatsapp-hl.com
 app.trezorbackend.com
@@ -48,6 +48,7 @@ apple-cl0ud.com
 appleid-icloudmac.com
 appleinc-support.info
 appweb-wetransfer-assurances.world
+aramazon.yachts
 arbisoft.pk
 argocts.com
 ashy-moss-0bc074f03.5.azurestaticapps.net
@@ -172,7 +173,6 @@ e-docssign.net
 ebay-app.com
 ebay-phone-number.blogspot.com
 ebay-seller-center-managedpayments.vercel.app
-ebaybroadway.com
 ee.binance-web.com
 email-microsoft.com
 ene.binance-web.com
@@ -181,6 +181,7 @@ ep4ynxjw6j.trezorbackend.com
 epicgenetics.com
 epicgtx.com
 eu-facebook.blogspot.com
+eu.cc
 eventshouse.app
 exodus-web3-saport.square.site
 ext-openai.com
@@ -439,6 +440,7 @@ kucoinrewards.blogspot.com
 kucoinspro.com
 ld-icloud.com
 ld-icloud.info
+ledger-live-desktop.square.site
 ledger-live-download-sso-conect.typedream.app
 ledger-live-login-web.square.site
 ledgerlivehelpdesk.com
@@ -516,7 +518,6 @@ my-kraken.com
 mydhlapp.com
 mylogin-microsoftonline.com
 name-chatgpt.com
-nasfilms.com
 neda-facebook.blogspot.com
 netflix-app-u4o2.vercel.app
 netflix-catalogue.com
@@ -589,6 +590,7 @@ photos-instagram.vercel.app
 pivotino.com
 pl-6435523432.shop
 pl-oferta-zakupteraz56125.shop
+pl-oferta91063360.icu
 pl-ogloszenie697382133.shop
 platform-kraken.cc
 play-amazon.site
@@ -614,10 +616,8 @@ roblox-account.com
 roblox.com.bo
 roblox.com.ee
 roblox.com.et
-roblox.com.gr
 roblox.com.kg
 roblox.com.kz
-roblox.com.pt
 roblox.com.ss
 roblox.com.sy
 rodjagalli.com
@@ -700,7 +700,6 @@ undian-whatsapp58.blogspot.com
 updata.net.cn
 us-trezr-start.pages.dev
 us35zoom.us
-us50zoom.us
 usps-vmts.azurewebsites.net
 uspsaunitedworkforce.com
 uspssmartparcellocker.tech
@@ -708,7 +707,6 @@ uspsstampcollectors.com
 uspstamps.top
 v0-rebrand-to-coinbase.vercel.app
 v0-trezor-suite-website.vercel.app
-verify-coinbase.us.com
 verify-google-app.netlify.app
 verify-instagram-account.vercel.app
 verifytoken.com
@@ -732,6 +730,7 @@ whatsapp-fast.vercel.app
 whatsapp-iamsuyash.vercel.app
 whatsapp-verify.blogspot.com
 whatsapp.blogspot.com
+whatsapp.my.canvasite.cn
 whatsapp11-cnj.pages.dev
 whatsapp724.blogspot.com
 whatsappapk.org
