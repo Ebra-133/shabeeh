@@ -1,12 +1,13 @@
-# Shabeeh phishing-domain mirror - 779 domains
+# Shabeeh phishing-domain mirror - 782 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-17T00:18+00:00
+# Updated: 2026-12-17T07:23+00:00
 0691323-coinbase.com
 1056804.com
 19349144-coinbase.com
 2017-facebook.blogspot.com
 267-65.top
 3-trustwallet.com
+58w0vv12fp.trezorbackend.com
 6710014.cc
 7aujo55uvg.trezorbackend.com
 838328-coinbase.com
@@ -19,11 +20,11 @@ add-tx2-kraken.com
 adobegivesthanks.com
 agentforce.cc
 ai.binance-web.com
+akalabar.com.br
 akc.binance-web.com
 alibabamobaile.ir
 alibabatradeonline.com
 all-music-spotify-vnzx.netlify.app
-allegro-lokalni383247288.sbs
 allegro-lokalni3843734831.sbs
 allegro.works
 amazon-game-online.life
@@ -37,7 +38,7 @@ americanexpresstransportation.com
 amnesiacuracao.com
 anthropic-globals.com
 anthropic-hub.com
-apkpure.co.in
+antimoney-laundering.org
 app-facebook.vercel.app
 app-whatsapp-hl.com
 app.trezorbackend.com
@@ -87,6 +88,7 @@ bnext.es
 boost-coinbase-verify.firebaseapp.com
 boost-coinbase-verify.web.app
 bradesco-conviteprincipal.com
+bradesco-netempresa.digital
 bradesco-principalconvite.world
 bradescochat.com
 bradescoconviteblackclub.world
@@ -110,7 +112,6 @@ chatgpt-breaf.com
 chatgpt-vwas-us.com
 chatgptown.cn
 chatgptuser.cloud
-claim-metamask-airdrop.com
 click-facebook.blogspot.com
 cnw-binance.com.cn
 coinbase-109015.square.site
@@ -550,6 +551,7 @@ oauthe-xfinity-comm.weebly.com
 oauthe-xfinity-coms.weebly.com
 oauthe-xfinity.weebly.com
 oauthes-xfinity.weebly.com
+oferta37291.click
 office365licensingsupport.com
 onedrive-live-shared-folder-attachment-microsoft365.com
 onedrive.business
@@ -613,6 +615,7 @@ roblox.com.bo
 roblox.com.ee
 roblox.com.et
 roblox.com.gr
+roblox.com.kg
 roblox.com.kz
 roblox.com.pt
 roblox.com.ss
@@ -629,6 +632,7 @@ santandercitas.com
 saque-instagram.com
 schubert-kamphausen.de
 search.er.in
+secure-inbox.com
 securedsupport-coinbase.com
 securelinkvault.com
 setrak.com.tr
@@ -704,6 +708,7 @@ uspsstampcollectors.com
 uspstamps.top
 v0-rebrand-to-coinbase.vercel.app
 v0-trezor-suite-website.vercel.app
+verify-coinbase.us.com
 verify-google-app.netlify.app
 verify-instagram-account.vercel.app
 verifytoken.com
@@ -722,11 +727,9 @@ webpage-edge-start-trezo.pages.dev
 weeblysite.com
 wellsfargobanking.app
 whats-web-whatsapp.com
-whatsapp-ccd.top
 whatsapp-dp-images.in
 whatsapp-fast.vercel.app
 whatsapp-iamsuyash.vercel.app
-whatsapp-mdd.top
 whatsapp-verify.blogspot.com
 whatsapp.blogspot.com
 whatsapp11-cnj.pages.dev
