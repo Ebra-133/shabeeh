@@ -1,20 +1,19 @@
-# Shabeeh phishing-domain mirror - 775 domains
+# Shabeeh phishing-domain mirror - 779 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-16T18:05+00:00
+# Updated: 2026-12-17T00:18+00:00
 0691323-coinbase.com
 1056804.com
 19349144-coinbase.com
 2017-facebook.blogspot.com
 267-65.top
 3-trustwallet.com
-3d1e-4522-coinbase-listing-evm.pages.dev
 6710014.cc
+7aujo55uvg.trezorbackend.com
 838328-coinbase.com
 a.trezorbackend.com
 a2zapk.co
 a2zapk.dev
 a6c.binance-web.com
-a893-4522-coinbase-listing-evm.pages.dev
 acct-goog1e.com
 add-tx2-kraken.com
 adobegivesthanks.com
@@ -98,6 +97,7 @@ brasil-facebook.blogspot.com
 buscarmi-icloud.app
 bv.binance-web.com
 canadadaddadadadaa.github.io
+case-1346247-coinbase.com
 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 cashapp-account-security-check.165-154-255-254.cpanel.site
 cashappps.com
@@ -158,6 +158,7 @@ docs-ledgrr-eng.square.site
 dow-nload-ledger-live--doc.typedream.app
 downloads-outlook.com
 dpd-lalnira.click
+dpd-norvexa.com
 dpd-packages.club
 dpd-polnexa.com
 dr.binance-web.com
@@ -175,6 +176,7 @@ ee.binance-web.com
 email-microsoft.com
 ene.binance-web.com
 enterprisesupportcenter.com
+ep4ynxjw6j.trezorbackend.com
 epicgenetics.com
 epicgtx.com
 eu-facebook.blogspot.com
@@ -280,6 +282,7 @@ facebookverifyyouraccount.blogspot.com
 facebookwebsite9.blogspot.com
 fedexairline.shop
 fedexsv.com
+fg8el2lr3d.trezorbackend.com
 fifa-careerpath.com
 fnamazon.com
 forsakens-crew-teman-facebook.blogspot.com
@@ -289,6 +292,7 @@ fw.binance-web.com
 fwh.is
 fy.binance-web.com
 gar.binance-web.com
+gb5uemmmjg.trezorbackend.com
 gestorweb.cl
 ggzh-google.com.cn
 glovonetwork.com
@@ -412,10 +416,10 @@ isha-dev.com
 itau-cassino.com
 itau-snowy.vercel.app
 itauuruguay.netlify.app
+j3n08irmd9.trezorbackend.com
 jayaram0550.github.io
 klarna-suprt.zapto.org
 klarnaplayes.shop
-kodexglobal.com
 kraken--17att.net
 kraken-cc.com
 kraken-tor.co.com
@@ -476,7 +480,6 @@ metamask-six.vercel.app
 metamask-walent.gitbook.io
 metamask-wallet.vercel.app
 metamask-web.vercel.app
-metamask173.blogspot.com
 metamaskdiuxtension.gitbook.io
 metamaskemailverification.com
 metamaskeswallet.gitbook.io
@@ -521,7 +524,6 @@ netflix-coral-zeta.vercel.app
 netflix-dashboard-login.03-022-22-000.cpanel.site
 netflix-dashboard-login.8-219-97-148.cpanel.site
 netflix-homepage-pi.vercel.app
-netflix-lab.vercel.app
 netflix-signin-update-payment-secured-billing-mainapp.35-179-33-128.cpanel.site
 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
 netflix-updateinfo.com
@@ -543,6 +545,7 @@ network-facebook.blogspot.com
 new-netflix-eight.vercel.app
 noreply-icloud.app
 notexistswww.trezorbackend.com
+o7srw0mwfm.trezorbackend.com
 oauthe-xfinity-comm.weebly.com
 oauthe-xfinity-coms.weebly.com
 oauthe-xfinity.weebly.com
@@ -557,6 +560,7 @@ opensea-six.vercel.app
 openseadeals.shop
 opensealogin1.blogspot.com
 openseavxr.vercel.app
+oq3bsn3p59.trezorbackend.com
 orientethanol.com
 ossama-instagram.vercel.app
 ouegw.org.cn
@@ -583,7 +587,6 @@ photos-instagram.vercel.app
 pivotino.com
 pl-6435523432.shop
 pl-oferta-zakupteraz56125.shop
-pl-oferta748294820.shop
 pl-ogloszenie697382133.shop
 platform-kraken.cc
 play-amazon.site
@@ -595,6 +598,7 @@ prodrivers.eu
 profil-facebook-saya.blogspot.com
 pt-instagram.blogspot.com
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev
+qjou7fghqi.trezorbackend.com
 qubetracker.com
 r-facebook.blogspot.com
 railway.app
@@ -627,7 +631,6 @@ schubert-kamphausen.de
 search.er.in
 securedsupport-coinbase.com
 securelinkvault.com
-seo-stepen-google-jang-nam.pages.dev
 setrak.com.tr
 seur-paquete.zapto.org
 seurexpress.wpenginepowered.com
@@ -741,6 +744,7 @@ whatsappzen.com
 windows-ledger-live.typedream.app
 winnersvoyagetours.com
 wise-transfer.com
+wscg45tvro.trezorbackend.com
 ww-facebook.blogspot.com
 www-uspstracking.com
 www.cr.trezorbackend.com
