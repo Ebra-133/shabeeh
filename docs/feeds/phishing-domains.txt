@@ -1,6 +1,6 @@
-# Shabeeh phishing-domain mirror - 804 domains
+# Shabeeh phishing-domain mirror - 805 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-18T18:11+00:00
+# Updated: 2026-12-18T22:10+00:00
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 1056804.com
@@ -109,6 +109,7 @@ cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
 celalnuriakgun.com
 centre-google.com
 chat-whatsapp-phi.vercel.app
+chatgpt-app.pages.dev
 chatgpt-breaf.com
 chatgpt-vwas-us.com
 chatgptown.cn
