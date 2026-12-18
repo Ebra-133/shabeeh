@@ -1,6 +1,6 @@
-# Shabeeh phishing-domain mirror - 803 domains
+# Shabeeh phishing-domain mirror - 792 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-18T05:37+00:00
+# Updated: 2026-12-18T12:59+00:00
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 1056804.com
@@ -8,7 +8,6 @@
 19349144-coinbase.com
 2017-facebook.blogspot.com
 267-65.top
-3-trustwallet.com
 3t3n2qscv2.trezorbackend.com
 58w0vv12fp.trezorbackend.com
 6710014.cc
@@ -23,10 +22,8 @@ a6c.binance-web.com
 acct-goog1e.com
 add-tx2-kraken.com
 adobegivesthanks.com
-adobepdfronline.lat
 agentforce.cc
 ai.binance-web.com
-airbnbb.de
 akalabar.com.br
 akc.binance-web.com
 alibabamobaile.ir
@@ -63,7 +60,6 @@ att-mail-108282.square.site
 att-mail-com-110087.square.site
 attmail8566575.weebly.com
 attmailerupdate-108544.square.site
-aukcja-74526142.cfd
 auth-scotiabank.com
 avaturefed.net
 b35159-facebookebertlangcom-3133.site.rb-hosting.io
@@ -376,7 +372,6 @@ instagram-account-verify.vercel.app
 instagram-baittouts-login.blogspot.com
 instagram-change-password.blogspot.com
 instagram-chi.vercel.app
-instagram-cloud.blogspot.com
 instagram-copy.vercel.app
 instagram-fe.vercel.app
 instagram-five-gamma.vercel.app
@@ -546,7 +541,6 @@ netflix-web-site-three.vercel.app
 netflix.surf
 netflix6.com
 netflixa.shop
-netflixapp.com.cn
 netflixbymanoj.vercel.app
 netflixcasa.vercel.app
 netflixfeitoaqui.com.br
@@ -569,7 +563,6 @@ office365licensingsupport.com
 onedrive-live-shared-folder-attachment-microsoft365.com
 onedrive.business
 open-instagram.vercel.app
-openai.qpon
 openanthropic.com
 opensea-six.vercel.app
 openseadeals.shop
@@ -597,7 +590,6 @@ paypal-verify.vercel.app
 paypalcorp.blogspot.com
 paypall.shop
 paypallpaymentlinks-oss.github.io
-paypalmail.us
 perfamoria1847.world
 perfectgiftchoice.life
 ph-whatsapp.com
@@ -623,10 +615,10 @@ railway.app
 rbxprime.vip
 recover-paypal-p73809.com
 recreate-instagrampage.vercel.app
+referencement-google-gratuit.com
 remboursement-confirmation-vinted.bolt.host
 reserveringenavonturenboerderij.nl
 rev.it
-rev0lut-pt.com
 roblox-account.com
 roblox.com.bo
 roblox.com.ee
@@ -695,7 +687,6 @@ tamil.bid
 tara-facebook.blogspot.com
 tb-facebook.blogspot.com
 teams-google.com
-telar.cl
 temporary.site
 theamazon.vercel.app
 therelayservice.com
@@ -748,7 +739,6 @@ whats-web-whatsapp.com
 whatsapp-dp-images.in
 whatsapp-fast.vercel.app
 whatsapp-iamsuyash.vercel.app
-whatsapp-india.com
 whatsapp-verify.blogspot.com
 whatsapp.blogspot.com
 whatsapp.my.canvasite.cn
@@ -767,7 +757,6 @@ whatsappzen.com
 windows-ledger-live.typedream.app
 winnersvoyagetours.com
 wise-transfer.com
-work.gd
 wscg45tvro.trezorbackend.com
 ww-facebook.blogspot.com
 www-uspstracking.com
