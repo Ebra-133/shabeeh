@@ -1,7 +1,8 @@
-# Shabeeh phishing-domain mirror - 793 domains
+# Shabeeh phishing-domain mirror - 803 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-17T23:40+00:00
+# Updated: 2026-12-18T05:37+00:00
 0691323-coinbase.com
+07srw0mwfm.trezorbackend.com
 1056804.com
 162574-ledger.com
 19349144-coinbase.com
@@ -15,6 +16,7 @@
 838328-coinbase.com
 8zk31smwmh.trezorbackend.com
 a.trezorbackend.com
+a0auth.com
 a2zapk.co
 a2zapk.dev
 a6c.binance-web.com
@@ -72,6 +74,7 @@ bbvalues.uk
 berbagi-facebook.blogspot.com
 beritanasional.eu.org
 beta-instagram.vercel.app
+betterhomeorganization.com
 bidimensionalstudios.com
 bill-account-netflix-dashboard.15-204-230-53.cpanel.site
 bill-account-netflix-dashboard.8-219-97-148.cpanel.site
@@ -88,6 +91,7 @@ binancereferralid.github.io
 binanceuz.co
 binancewallett.blogspot.com
 binancezhongwenguanwangdd.org.cn
+bncs.co.mz
 bnext.es
 boost-coinbase-verify.firebaseapp.com
 boost-coinbase-verify.web.app
@@ -163,6 +167,7 @@ docs-google.com
 docs-ledgrr-eng.square.site
 dow-nload-ledger-live--doc.typedream.app
 downloads-outlook.com
+dpbhe6zypq.trezorbackend.com
 dpd-lalnira.click
 dpd-norvexa.com
 dpd-packages.club
@@ -256,6 +261,7 @@ facebook24-facebook.blogspot.com
 facebookaccountsmanager.blogspot.com
 facebookbfacebook.blogspot.com
 facebookctf.vercel.app
+facebookcustomersupportnumber25.blogspot.com
 facebookfakelogin.blogspot.com
 facebookhints.blogspot.com
 facebookk.blogspot.com
@@ -425,8 +431,8 @@ itau-snowy.vercel.app
 itauuruguay.netlify.app
 j3n08irmd9.trezorbackend.com
 jayaram0550.github.io
+kcucoin-login.gitbook.io
 klarna-suprt.zapto.org
-klarnaplayes.shop
 kraken--17att.net
 kraken-cc.com
 kraken-tor.co.com
@@ -590,6 +596,8 @@ paypal-support-portal.com
 paypal-verify.vercel.app
 paypalcorp.blogspot.com
 paypall.shop
+paypallpaymentlinks-oss.github.io
+paypalmail.us
 perfamoria1847.world
 perfectgiftchoice.life
 ph-whatsapp.com
@@ -597,7 +605,6 @@ photos-instagram.vercel.app
 pivotino.com
 pl-6435523432.shop
 pl-oferta-zakupteraz56125.shop
-pl-oferta91063360.icu
 pl-ogloszenie697382133.shop
 platform-kraken.cc
 play-amazon.site
@@ -619,6 +626,7 @@ recreate-instagrampage.vercel.app
 remboursement-confirmation-vinted.bolt.host
 reserveringenavonturenboerderij.nl
 rev.it
+rev0lut-pt.com
 roblox-account.com
 roblox.com.bo
 roblox.com.ee
@@ -642,10 +650,10 @@ search.er.in
 secure-inbox.com
 securedsupport-coinbase.com
 securelinkvault.com
-setrak.com.tr
 seur-paquete.zapto.org
 seurexpress.wpenginepowered.com
 sexy-whatsapp.blogspot.com
+sign-in-to-xfinity-7653.weebly.com
 signin-myspace.com
 sk-facebook.blogspot.com
 smallflyingarts.net
@@ -671,6 +679,7 @@ support-coinbase-help.vercel.app
 support-konto-netflix.com
 support-netflix-konto.com
 support-wallet-ledger-live-login-cd-lyart.vercel.app
+support-wallet-ledger-live-logincdn.vercel.app
 support.trezorbackend.com
 support.zoom.us.on1.d165.dpdns.org
 support.zoom.us.trojan.d165.dpdns.org
@@ -758,6 +767,7 @@ whatsappzen.com
 windows-ledger-live.typedream.app
 winnersvoyagetours.com
 wise-transfer.com
+work.gd
 wscg45tvro.trezorbackend.com
 ww-facebook.blogspot.com
 www-uspstracking.com
