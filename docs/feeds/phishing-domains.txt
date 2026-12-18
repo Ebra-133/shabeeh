@@ -1,6 +1,6 @@
-# Shabeeh phishing-domain mirror - 792 domains
+# Shabeeh phishing-domain mirror - 804 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-18T12:59+00:00
+# Updated: 2026-12-18T18:11+00:00
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 1056804.com
@@ -39,8 +39,6 @@ amazon-slots.buzz
 amazon-slots.digital
 americanexpresstransportation.com
 amnesiacuracao.com
-anthropic-globals.com
-anthropic-hub.com
 app-facebook.vercel.app
 app-whatsapp-hl.com
 app.trezorbackend.com
@@ -60,7 +58,7 @@ att-mail-108282.square.site
 att-mail-com-110087.square.site
 attmail8566575.weebly.com
 attmailerupdate-108544.square.site
-auth-scotiabank.com
+authaccess-control.com
 avaturefed.net
 b35159-facebookebertlangcom-3133.site.rb-hosting.io
 bankofamerica-tx.com
@@ -70,7 +68,6 @@ bbvalues.uk
 berbagi-facebook.blogspot.com
 beritanasional.eu.org
 beta-instagram.vercel.app
-betterhomeorganization.com
 bidimensionalstudios.com
 bill-account-netflix-dashboard.15-204-230-53.cpanel.site
 bill-account-netflix-dashboard.8-219-97-148.cpanel.site
@@ -149,6 +146,7 @@ correosncr.cc
 cr.trezorbackend.com
 creyt.cl
 ct.ws
+customercareassist.com
 cybersecure.vip
 daily-reward.com
 daservglobal.com
@@ -211,6 +209,7 @@ facebook-developers.blogspot.com
 facebook-do.blogspot.com
 facebook-esp.blogspot.com
 facebook-eu.blogspot.com
+facebook-facebook45sr.blogspot.com
 facebook-fansdanssapage.blogspot.com
 facebook-fati.blogspot.com
 facebook-fb-com.blogspot.com
@@ -312,7 +311,6 @@ google-amazon-tesla.com
 google-amazon-ultraman.cc
 google-apk.com
 google-contacts.email
-google-drive-jp.com
 google-k12-alert.com
 google1208.com
 google1308.com
@@ -417,6 +415,8 @@ instagramsupporte.vercel.app
 instagramsupportverify.blogspot.com
 instagramusicabrasilinstagram.blogspot.com
 internal-alerts.com
+intesa365erix.net
+intesa365erixai.com
 io--trezorr.pages.dev
 io-trezostarts.pages.dev
 ionoscloud.com
@@ -435,6 +435,7 @@ kraken-v2tor.info
 kuc0inlgin2.gitbook.io
 kuc0inlgin5.gitbook.io
 kucoin-referral-code-pt.vercel.app
+kucoin.org.in
 kucoinapp.pages.dev
 kucoindeep.com
 kucoinlogin.blogspot.com
@@ -515,6 +516,7 @@ microsoft365businessbasic.com
 microsoft365updates.com
 microsoftjk.eu.org
 microsoftonline-sharepoint.online
+microsoftsafety.com
 microsoftsignin.azurewebsites.net
 microsoftwordob.blogspot.com
 mirror-google.com
@@ -557,8 +559,8 @@ o7srw0mwfm.trezorbackend.com
 oauthe-xfinity-comm.weebly.com
 oauthe-xfinity-coms.weebly.com
 oauthe-xfinity.weebly.com
+oauthe-xfinitymailers.weebly.com
 oauthes-xfinity.weebly.com
-oferta37291.click
 office365licensingsupport.com
 onedrive-live-shared-folder-attachment-microsoft365.com
 onedrive.business
@@ -578,10 +580,12 @@ outlook-notifications.com
 outlook1.cc
 outlookmail.social
 outlookmails.de
+owa.trezorbackend.com
 page-instagram.vercel.app
 page-kucoin-en-us.typedream.app
 pagina-inicial-instagram-anesoledar.vercel.app
 pagina-inicial-instagram.vercel.app
+pagina-instagram.vercel.app
 paykmc.com
 paypal-com-aspi-dll.us
 paypal-password.blogspot.com
@@ -590,7 +594,6 @@ paypal-verify.vercel.app
 paypalcorp.blogspot.com
 paypall.shop
 paypallpaymentlinks-oss.github.io
-perfamoria1847.world
 perfectgiftchoice.life
 ph-whatsapp.com
 photos-instagram.vercel.app
@@ -598,6 +601,7 @@ pivotino.com
 pl-6435523432.shop
 pl-oferta-zakupteraz56125.shop
 pl-ogloszenie697382133.shop
+plat-forme.com
 platform-kraken.cc
 play-amazon.site
 playstore-google.click
@@ -625,11 +629,13 @@ roblox.com.ee
 roblox.com.et
 roblox.com.kg
 roblox.com.kz
+roblox.com.pt
 roblox.com.ss
 roblox.com.sy
 rodjagalli.com
 rricrosoft-offices.org
 ruddycruzc.github.io
+russia-icloud.com
 sa-onedrive.com
 sagers.com
 samplel-ks6yxvur5-instagramm.vercel.app
@@ -650,6 +656,7 @@ signin-myspace.com
 sk-facebook.blogspot.com
 smallflyingarts.net
 spotify-client-beta.vercel.app
+spotify-ggx2.onrender.com
 spotify-login-teal.vercel.app
 spotifycareerswebsite.com
 spotifypremiumapk.pk
@@ -659,6 +666,7 @@ spotifyprimiumapk.com
 sslip.io
 sso-auth-login.net
 steamcommunity.ing
+steampoweredq.com
 steuerquimica.cl
 strutsupportsystems.com
 sue-wellsfargo.com
@@ -698,6 +706,7 @@ trezor-io--guide-us.pages.dev
 trezorguide.vercel.app
 trezorsuite-app.gitbook.io
 truegamefishing.com
+trust-wallet-eligibility.vercel.app
 trust-wallet-omega.vercel.app
 trustwallet-lime.vercel.app
 trustwallet-tokentwtowner.vercel.app
@@ -722,6 +731,8 @@ verify-instagram-account.vercel.app
 verifytoken.com
 viewclass.com
 viewpackagetracking.com
+vinted-0ffer.com
+vinted-order453.com
 vodafone-ar.netlify.app
 vodafone-business-berlin.store
 vpnuse.eu.org
@@ -751,6 +762,7 @@ whatsappfreewhatsapp.blogspot.com
 whatsappjeni.online
 whatsappo-ten.vercel.app
 whatsappsd.com
+whatsappseprint.shop
 whatsappwebred.blogspot.com
 whatsappwebtop.blogspot.com
 whatsappzen.com
