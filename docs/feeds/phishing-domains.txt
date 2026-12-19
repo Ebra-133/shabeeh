@@ -1,6 +1,6 @@
-# Shabeeh phishing-domain mirror - 820 domains
+# Shabeeh phishing-domain mirror - 821 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-19T19:10+00:00
+# Updated: 2026-12-19T22:18+00:00
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 1056804.com
@@ -610,6 +610,7 @@ ph-whatsapp.com
 photos-instagram.vercel.app
 pivotino.com
 pl-6435523432.shop
+pl-oferta01967044.icu
 platform-kraken.cc
 play-amazon.site
 playstore-google.click
