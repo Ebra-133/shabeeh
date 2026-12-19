@@ -1,6 +1,6 @@
-# Shabeeh phishing-domain mirror - 819 domains
+# Shabeeh phishing-domain mirror - 824 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-19T01:25+00:00
+# Updated: 2026-12-19T08:04+00:00
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 1056804.com
@@ -16,9 +16,9 @@
 838328-coinbase.com
 8zk31smwmh.trezorbackend.com
 a.trezorbackend.com
-a0auth.com
 a2zapk.co
 a2zapk.dev
+a4-dpd.pages.dev
 a6c.binance-web.com
 accounts-recovery.workers.dev
 acct-goog1e.com
@@ -39,6 +39,7 @@ amazon-order-827b23.netlify.app
 amazon-order-service.us
 amazon-publishers.co
 amazon-section-opal.vercel.app
+amazon-slot.live
 amazon-slots.buzz
 amazon-slots.digital
 americanexpresstransportation.com
@@ -62,6 +63,7 @@ att-mail-108282.square.site
 att-mail-com-110087.square.site
 attmail8566575.weebly.com
 attmailerupdate-108544.square.site
+australterrenos.cl
 authaccess-control.com
 avaturefed.net
 b35159-facebookebertlangcom-3133.site.rb-hosting.io
@@ -81,6 +83,7 @@ binance-promo-code.vercel.app
 binance-red-packet.vercel.app
 binance-referral-code-btcbonus.vercel.app
 binance-register.blogspot.com
+binance-spot-52b.pages.dev
 binance-trends.com
 binanceii.com
 binancelivetrade.blogspot.com
@@ -154,7 +157,6 @@ creyt.cl
 ct.ws
 customercareassist.com
 cybersecure.vip
-daily-reward.com
 daservglobal.com
 dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
 de-paypal-sec.com
@@ -204,7 +206,6 @@ facebok-facebook.blogspot.com
 facebook--br.blogspot.com
 facebook-2-0-dun.vercel.app
 facebook-2025.blogspot.com
-facebook-3-em3.pages.dev
 facebook-5645464.blogspot.com
 facebook-9.blogspot.com
 facebook-account-login-page.blogspot.com
@@ -322,6 +323,7 @@ google-amazon-ultraman.cc
 google-apk.com
 google-contacts.email
 google-k12-alert.com
+google-paly-store-pakistani-dating-love.pages.dev
 google1208.com
 google1308.com
 googleapps.lk
@@ -469,6 +471,7 @@ leia-santander.vercel.app
 livepackagetracking.com
 lobster-cloud.com
 log-in-facebook.blogspot.com
+logicpuzzlesystems.top
 login-appleid.info
 login-coinbase.net
 login-facebookaccount.blogspot.com
@@ -529,6 +532,7 @@ microsoft365businessbasic.com
 microsoft365updates.com
 microsoftjk.eu.org
 microsoftonline-sharepoint.online
+microsoftonlinesecurity.com
 microsoftsafety.com
 microsoftsignin.azurewebsites.net
 microsoftwordob.blogspot.com
@@ -538,7 +542,6 @@ moonstream-instagram-com.vercel.app
 my-coinbase.vercel.app
 my-kraken.com
 mydhlapp.com
-mylogin-microsoftonline.com
 name-chatgpt.com
 neda-facebook.blogspot.com
 netflix-app-u4o2.vercel.app
@@ -594,6 +597,7 @@ outlook1.cc
 outlookmail.social
 outlookmails.de
 owa.trezorbackend.com
+padmaelectricals.com
 page-instagram.vercel.app
 page-kucoin-en-us.typedream.app
 pagina-inicial-instagram-anesoledar.vercel.app
@@ -635,7 +639,6 @@ referencement-google-gratuit.com
 remboursement-confirmation-vinted.bolt.host
 reserveringenavonturenboerderij.nl
 rev.it
-roblox-account.com
 roblox.com.bo
 roblox.com.ee
 roblox.com.et
@@ -729,6 +732,7 @@ tunishopia.tn
 twitterkk.com
 undian-whatsapp58.blogspot.com
 updata.net.cn
+uq0ynn2nta.trezorbackend.com
 us-trezr-start.pages.dev
 us35zoom.us
 us54zoom.us
@@ -816,6 +820,7 @@ z-instagram.blogspot.com
 zco.mx
 zda.com
 zeta-facebook.blogspot.com
+zf.trezorbackend.com
 zh-google-chrome.com
 zoorm-lives.info
 zsoon.eu
