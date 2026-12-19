@@ -1,11 +1,12 @@
-# Shabeeh phishing-domain mirror - 824 domains
+# Shabeeh phishing-domain mirror - 831 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-19T08:04+00:00
+# Updated: 2026-12-19T14:19+00:00
 0691323-coinbase.com
 07srw0mwfm.trezorbackend.com
 1056804.com
 162574-ledger.com
 19349144-coinbase.com
+1lets3.com
 2017-facebook.blogspot.com
 267-65.top
 346234-google.com
@@ -18,10 +19,10 @@
 a.trezorbackend.com
 a2zapk.co
 a2zapk.dev
-a4-dpd.pages.dev
 a6c.binance-web.com
 accounts-recovery.workers.dev
 acct-goog1e.com
+adarsh-kushwaha000.github.io
 add-tx2-kraken.com
 adobegivesthanks.com
 adobeinthepalms.com
@@ -83,7 +84,6 @@ binance-promo-code.vercel.app
 binance-red-packet.vercel.app
 binance-referral-code-btcbonus.vercel.app
 binance-register.blogspot.com
-binance-spot-52b.pages.dev
 binance-trends.com
 binanceii.com
 binancelivetrade.blogspot.com
@@ -168,14 +168,11 @@ do4.binance-web.com
 docs-google.com
 docs-ledgrr-eng.square.site
 dow-nload-ledger-live--doc.typedream.app
-downloads-outlook.com
 dpbhe6zypq.trezorbackend.com
 dpd-lalnira.click
 dpd-norvexa.com
 dpd-packages.club
 dpd-polnexa.com
-dpdteamac.click
-dpdteamat.click
 dr.binance-web.com
 drive-google.org
 drive03.com
@@ -183,7 +180,6 @@ dropboxpdf.com
 dwp.binance-web.com
 dy.binance-web.com
 e-docssign.net
-ebay-app.com
 ebay-phone-number.blogspot.com
 ebay-seller-center-managedpayments.vercel.app
 ebayoverseaonline.shop
@@ -218,6 +214,7 @@ facebook-channel.blogspot.com
 facebook-community.blogspot.com
 facebook-developers.blogspot.com
 facebook-do.blogspot.com
+facebook-eight-orcin.vercel.app
 facebook-esp.blogspot.com
 facebook-eu.blogspot.com
 facebook-facebook45sr.blogspot.com
@@ -233,6 +230,7 @@ facebook-ilham.blogspot.com
 facebook-in.blogspot.com
 facebook-links.blogspot.com
 facebook-login-be.blogspot.com
+facebook-login-center.vercel.app
 facebook-login-it.blogspot.com
 facebook-login-page-kappa.vercel.app
 facebook-login-page.blogspot.com
@@ -285,6 +283,7 @@ facebookloginapp.blogspot.com
 facebooklogincc.blogspot.com
 facebookloginf.blogspot.com
 facebookloginid.blogspot.com
+facebooklogininn.blogspot.com
 facebookloginpage2.blogspot.com
 facebookloginpage2025.blogspot.com
 facebookloginreview.blogspot.com
@@ -302,6 +301,7 @@ fedexairline.shop
 fedexsv.com
 fg8el2lr3d.trezorbackend.com
 fifa-careerpath.com
+fmclassicos.com
 fnamazon.com
 forsakens-crew-teman-facebook.blogspot.com
 fotos-icloud.info
@@ -323,7 +323,6 @@ google-amazon-ultraman.cc
 google-apk.com
 google-contacts.email
 google-k12-alert.com
-google-paly-store-pakistani-dating-love.pages.dev
 google1208.com
 google1308.com
 googleapps.lk
@@ -370,7 +369,6 @@ ic1oud-id.click
 icloud-a-in.com
 icloud-finm.com
 icloud-fotos.app
-icloud-io.com
 icloud.you
 icloud0411.com
 icloudhelp.com
@@ -397,6 +395,7 @@ instagram-open.blogspot.com
 instagram-register.blogspot.com
 instagram-services.com
 instagram-seven-xi.vercel.app
+instagram-teal.vercel.app
 instagram-three-xi.vercel.app
 instagram-tip.blogspot.com
 instagram-zeta.vercel.app
@@ -408,7 +407,7 @@ instagramcoverrbrasilinstagram.blogspot.com
 instagramfollowers146.blogspot.com
 instagramfollowers7894.blogspot.com
 instagramfollowersfake.blogspot.com
-instagramfollowersfree786.blogspot.com
+instagramhelps.vercel.app
 instagramlikescheap.blogspot.com
 instagramlogin-k.blogspot.com
 instagramlogin08.blogspot.com
@@ -471,7 +470,6 @@ leia-santander.vercel.app
 livepackagetracking.com
 lobster-cloud.com
 log-in-facebook.blogspot.com
-logicpuzzlesystems.top
 login-appleid.info
 login-coinbase.net
 login-facebookaccount.blogspot.com
@@ -597,6 +595,7 @@ outlook1.cc
 outlookmail.social
 outlookmails.de
 owa.trezorbackend.com
+oz-karadeniz.com.tr
 padmaelectricals.com
 page-instagram.vercel.app
 page-kucoin-en-us.typedream.app
@@ -639,6 +638,7 @@ referencement-google-gratuit.com
 remboursement-confirmation-vinted.bolt.host
 reserveringenavonturenboerderij.nl
 rev.it
+riverty.com
 roblox.com.bo
 roblox.com.ee
 roblox.com.et
@@ -662,6 +662,7 @@ saque-instagram.com
 schubert-kamphausen.de
 search.er.in
 secure-inbox.com
+secure-paypal.netlify.app
 securedsupport-coinbase.com
 securelinkvault.com
 seur-paquete.zapto.org
@@ -674,6 +675,7 @@ smallflyingarts.net
 spotify-client-beta.vercel.app
 spotify-ggx2.onrender.com
 spotify-login-teal.vercel.app
+spotifybd.netlify.app
 spotifycareerswebsite.com
 spotifypremiumapk.pk
 spotifypremiummodapk.com.co
@@ -681,6 +683,7 @@ spotifypremiumz.net
 spotifyprimiumapk.com
 sslip.io
 sso-auth-login.net
+start-faq-trezr.pages.dev
 steamcommunity.ing
 steampoweredq.com
 steuerquimica.cl
@@ -694,6 +697,7 @@ support-barclays-inc.info
 support-coinbase-help.vercel.app
 support-konto-netflix.com
 support-netflix-konto.com
+support-wallet-ledger-live-login-cd-five.vercel.app
 support-wallet-ledger-live-login-cd-lyart.vercel.app
 support-wallet-ledger-live-logincdn.vercel.app
 support.trezorbackend.com
@@ -717,6 +721,7 @@ therelayservice.com
 trackingnumbers.org
 trezo.shop
 trezoorr--thego.gitbook.io
+trezor---hardwar-wallet.pages.dev
 trezor-bridge--sso.pages.dev
 trezor-eo-startd.pages.dev
 trezor-io--guide-us.pages.dev
@@ -758,6 +763,7 @@ vpnuse.eu.org
 wap--whatsapp.com
 waplusapks.net
 wapstatic--whatsapp.com
+web-ledger-live-desktop-cdn.typedream.app
 web-trezor-io-start-us.vercel.app
 webaccess-alert.com
 webpage-edge-start-trezo.pages.dev
@@ -819,6 +825,7 @@ z-facebook.blogspot.com
 z-instagram.blogspot.com
 zco.mx
 zda.com
+zellepaycare.github.io
 zeta-facebook.blogspot.com
 zf.trezorbackend.com
 zh-google-chrome.com
