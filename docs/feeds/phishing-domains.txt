@@ -1,6 +1,7 @@
-# Shabeeh phishing-domain mirror - 802 domains
+# Shabeeh phishing-domain mirror - 782 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-20T08:23+00:00
+# Updated: 2026-12-20T15:19+00:00
+02-facebook-login-page.vercel.app
 0691323-coinbase.com
 1056804.com
 162574-ledger.com
@@ -12,7 +13,6 @@
 838328-coinbase.com
 a2zapk.co
 a2zapk.dev
-a6c.binance-web.com
 account-g00gle-docsign-views.com
 acct-goog1e.com
 adawd.top
@@ -21,9 +21,7 @@ adobegivesthanks.com
 adobeinthepalms.com
 afkmacro.com
 agentforce.cc
-ai.binance-web.com
 akalabar.com.br
-akc.binance-web.com
 alibabamobaile.ir
 alibabatradeonline.com
 all-music-spotify-vnzx.netlify.app
@@ -51,7 +49,6 @@ aramazon.yachts
 arbisoft.pk
 argocts.com
 asso-entrautres.fr
-at.binance-web.com
 att-mail-108282.square.site
 att-mail-com-110087.square.site
 attmail8566575.weebly.com
@@ -96,13 +93,11 @@ bradesconvitecenturion.com
 bradescoprincipalinvestimentos.com
 brasil-facebook.blogspot.com
 buscarmi-icloud.app
-bv.binance-web.com
 canadadaddadadadaa.github.io
 case-1346247-coinbase.com
 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 cashapp-account-security-check.165-154-255-254.cpanel.site
 cashappps.com
-cdm.binance-web.com
 cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
 celalnuriakgun.com
 centre-google.com
@@ -150,11 +145,9 @@ cybersecure.vip
 daservglobal.com
 dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
 de-paypal-sec.com
-de.binance-web.com
 delacion.com
 dhl-express-dev.firebaseapp.com
 discoveryloft.com
-do4.binance-web.com
 docs-google.com
 docs-ledgrr-eng.square.site
 dow-nload-ledger-live--doc.typedream.app
@@ -162,29 +155,22 @@ dpd-lalnira.click
 dpd-norvexa.com
 dpd-packages.club
 dpd-polnexa.com
-dr.binance-web.com
 drive-google.org
 drive03.com
 dropboxpdf.com
-dwp.binance-web.com
-dy.binance-web.com
 e-docssign.net
 ebay-phone-number.blogspot.com
 ebay-seller-center-managedpayments.vercel.app
 ebayoverseaonline.shop
 ec-apple.com
-ee.binance-web.com
 email-microsoft.com
 en-trezor-hardware-wallets.pages.dev
-ene.binance-web.com
 epicgenetics.com
 epicgtx.com
 eu-facebook.blogspot.com
 eventshouse.app
 exodus-web3-saport.square.site
 ext-openai.com
-f1r.binance-web.com
-f8.binance-web.com
 faceb0okk.blogspot.com
 facebok-facebook.blogspot.com
 facebook--br.blogspot.com
@@ -293,11 +279,7 @@ fmclassicos.com
 fnamazon.com
 forsakens-crew-teman-facebook.blogspot.com
 fotos-icloud.info
-ft.binance-web.com
-fw.binance-web.com
 fwh.is
-fy.binance-web.com
-gar.binance-web.com
 gestorweb.cl
 ggzh-google.com.cn
 glovonetwork.com
@@ -358,7 +340,6 @@ icloud-finm.com
 icloud-fotos.app
 icloud.ag
 icloud.you
-icloud0411.com
 icloudhelp.com
 info-facebook.blogspot.com
 iniciamazon.com.br
@@ -449,7 +430,6 @@ ld-icloud.info
 ledger-live-desktop.square.site
 ledger-live-download-sso-conect.typedream.app
 ledger-live-login-web.square.site
-ledgerlivehelpdesk.com
 ledzer-live.square.site
 leia-santander.vercel.app
 livepackagetracking.com
@@ -475,6 +455,7 @@ mail.cashapp-account-security-check.165-154-255-254.cpanel.site
 mail.cashapp-secure-account-access.165-154-255-254.cpanel.site
 mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site
 mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site
+mail.verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 map-findmy-signin.live
 mb-facebook.blogspot.com
@@ -597,8 +578,6 @@ ph-whatsapp.com
 photos-instagram.vercel.app
 pivotino.com
 pl-6435523432.shop
-pl-oferta01967044.icu
-plat-forme.com
 platform-kraken.cc
 play-amazon.site
 playstore-google.click
@@ -611,7 +590,6 @@ pt-instagram.blogspot.com
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev
 qubetracker.com
 r-facebook.blogspot.com
-railway.app
 rbxprime.vip
 recover-paypal-p73809.com
 recreate-instagrampage.vercel.app
@@ -697,13 +675,13 @@ temporary.site
 theamazon.vercel.app
 therelayservice.com
 trackingnumbers.org
+trezo-webs.zapier.app
 trezo.shop
 trezoorr--thego.gitbook.io
 trezor---hardwar-wallet.pages.dev
 trezor-bridge--sso.pages.dev
 trezor-eo-startd.pages.dev
 trezor-io--guide-us.pages.dev
-trezorbackend.com
 trezorguide.vercel.app
 trezorsuite-app.gitbook.io
 truegamefishing.com
@@ -756,6 +734,7 @@ whatsapp.blogspot.com
 whatsapp.my.canvasite.cn
 whatsapp11-cnj.pages.dev
 whatsapp724.blogspot.com
+whatsappai.co.il
 whatsappapk.org
 whatsappbusinesscloud.com
 whatsappcampaign.online
@@ -777,6 +756,7 @@ www.www.login.microsoftonline-billing-verification-secured-help.8-219-97-148.cpa
 www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
+wwwroblox.com.pl
 xfinity-106064.square.site
 xfinity-106534.square.site
 xfinityecure.weebly.com
