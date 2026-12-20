@@ -1,6 +1,6 @@
-# Shabeeh phishing-domain mirror - 782 domains
+# Shabeeh phishing-domain mirror - 786 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-20T15:19+00:00
+# Updated: 2026-12-20T20:10+00:00
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 1056804.com
@@ -14,8 +14,8 @@
 a2zapk.co
 a2zapk.dev
 account-g00gle-docsign-views.com
+account.microsoft.com.go.fivestarpf.com
 acct-goog1e.com
-adawd.top
 add-tx2-kraken.com
 adobegivesthanks.com
 adobeinthepalms.com
@@ -163,6 +163,7 @@ ebay-phone-number.blogspot.com
 ebay-seller-center-managedpayments.vercel.app
 ebayoverseaonline.shop
 ec-apple.com
+eeelivee.site
 email-microsoft.com
 en-trezor-hardware-wallets.pages.dev
 epicgenetics.com
@@ -274,7 +275,6 @@ fedexairline.shop
 fedexsv.com
 fifa-careerpath.com
 find-icloud-app.click
-fivestarpf.com
 fmclassicos.com
 fnamazon.com
 forsakens-crew-teman-facebook.blogspot.com
@@ -295,6 +295,7 @@ google-k12-alert.com
 google1208.com
 google1308.com
 googleapps.lk
+googlecloudportal.com
 googlecloudservices.com
 googlecontacts.email
 googleepkay.com
@@ -407,8 +408,8 @@ itau-cassino.com
 itau-snowy.vercel.app
 itauuruguay.netlify.app
 jayaram0550.github.io
+kategoria-43556.cfd
 kcucoin-login.gitbook.io
-klarna-suprt.zapto.org
 kraken--17att.net
 kraken-cc.com
 kraken-tor.co.com
@@ -441,12 +442,15 @@ login-facebookaccount.blogspot.com
 login-my-facebook.blogspot.com
 login-page-instagram.blogspot.com
 login-page-instagram.vercel.app
+login.microsoft.com.go.fivestarpf.com
+login.microsoftonline.com.go.fivestarpf.com
 lovefive-facebook.blogspot.com
 lulitagood544305gw10tr7g.workers.dev
 ly-facebook.blogspot.com
 m--whatsapp.com
 m-facebookk.com.vn
 m-microsoft.com
+m365.cloud.microsoft.go.fivestarpf.com
 m365cloud-microsoft.com
 m4ntapaset.ink
 ma-amazon.com
@@ -475,7 +479,6 @@ metamaskemailverification.com
 metamaskeswallet.gitbook.io
 metamaskextensionnn.gitbook.io
 metamaskiologii.gitbook.io
-metamaskrlmxten.gitbook.io
 metamasksdiohrome.gitbook.io
 metamaskuxlogen.gitbook.io
 mi-santander.com
@@ -658,6 +661,7 @@ support-netflix-konto.com
 support-wallet-ledger-live-login-cd-five.vercel.app
 support-wallet-ledger-live-login-cd-lyart.vercel.app
 support-wallet-ledger-live-logincdn.vercel.app
+support.microsoft.com.go.fivestarpf.com
 support.zoom.us.on1.d165.dpdns.org
 support.zoom.us.trojan.d165.dpdns.org
 support.zoom.us.vless.d165.dpdns.org
