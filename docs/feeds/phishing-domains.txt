@@ -1,10 +1,11 @@
-# Shabeeh phishing-domain mirror - 786 domains
+# Shabeeh phishing-domain mirror - 788 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-20T20:10+00:00
+# Updated: 2026-12-20T23:41+00:00
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 1056804.com
 162574-ledger.com
+18471-icloud.com
 19349144-coinbase.com
 1lets3.com
 2017-facebook.blogspot.com
@@ -627,6 +628,7 @@ securedsupport-coinbase.com
 securelinkvault.com
 service-microsoft.info
 seur-paquete.zapto.org
+seurespana2.wpenginepowered.com
 seurexpress.wpenginepowered.com
 sexy-whatsapp.blogspot.com
 sign-in-to-xfinity-7653.weebly.com
