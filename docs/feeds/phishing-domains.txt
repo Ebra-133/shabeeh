@@ -1,6 +1,6 @@
-# Shabeeh phishing-domain mirror - 752 domains
+# Shabeeh phishing-domain mirror - 742 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-21T15:46+00:00
+# Updated: 2026-12-21T23:06+00:00
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 1056804.com
@@ -20,12 +20,10 @@ adobeinthepalms.com
 afkmacro.com
 agentforce.cc
 alibabamobaile.ir
-alibabatradeonline.com
 all-music-spotify-vnzx.netlify.app
 allegro.works
 amaz0n.com-verification-need-update.162-222-205-219.cpanel.site
 amaz0n.com-verification-need-updateam4r.162-222-205-219.cpanel.site
-amaz0n.com-verification-need-updateouay.162-222-205-219.cpanel.site
 amazon-game-online.life
 amazon-harshdeep.vercel.app
 amazon-order-827b23.netlify.app
@@ -45,7 +43,6 @@ apple-account-check.com
 apple-cl0ud.com
 appleid-icloudmac.com
 appleinc-support.info
-application-coinbase.com
 appweb-wetransfer-assurances.world
 aramazon.yachts
 arbisoft.pk
@@ -57,7 +54,6 @@ attmailerupdate-108544.square.site
 authaccess-control.com
 avaturefed.net
 b35159-facebookebertlangcom-3133.site.rb-hosting.io
-bankofamerica-tx.com
 bankofamericatreasury.info
 barclaysea.com
 bbvalues.uk
@@ -81,7 +77,6 @@ binanceuz.co
 binancewallett.blogspot.com
 binancezhongwenguanwangdd.org.cn
 bluewinggallery.com
-bncs.co.mz
 bnext.es
 boost-coinbase-verify.firebaseapp.com
 boost-coinbase-verify.web.app
@@ -94,7 +89,6 @@ bradesconvitecenturion.com
 bradescoprincipalinvestimentos.com
 brasil-facebook.blogspot.com
 buscarmi-icloud.app
-canadadaddadadadaa.github.io
 case-1346247-coinbase.com
 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 cashapp-account-security-check.165-154-255-254.cpanel.site
@@ -275,7 +269,6 @@ facebookwebsite9.blogspot.com
 fedexairline.shop
 fedexsv.com
 fifa-careerpath.com
-find-icloud-app.click
 fmclassicos.com
 fnamazon.com
 forsakens-crew-teman-facebook.blogspot.com
@@ -285,7 +278,6 @@ gestorweb.cl
 ggzh-google.com.cn
 gls-protect.pro
 goku8.workers.dev
-google-accounts-support.com
 google-advertising.co.za
 google-alerter.com
 google-amazon-tesla.com
@@ -296,7 +288,6 @@ google-k12-alert.com
 google1208.com
 google1308.com
 googleapps.lk
-googlecloudportal.com
 googlecloudservices.com
 googlecontacts.email
 googleepkay.com
@@ -337,6 +328,7 @@ hsbc-sec.com
 hsbcukswift.net
 ic1oud-id.click
 icloud-a-in.com
+icloud-find.us
 icloud-finm.com
 icloud-fotos.app
 icloud.ag
@@ -454,6 +446,7 @@ mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site
 mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 mail.verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
+manish-whatsapp-gateway-v6.pages.dev
 map-findmy-signin.live
 mb-facebook.blogspot.com
 meet-googlee46347975696.pages.dev
@@ -533,7 +526,6 @@ opensea-six.vercel.app
 openseadeals.shop
 opensealogin1.blogspot.com
 openseavxr.vercel.app
-oreon.sbs
 orientethanol.com
 ossama-instagram.vercel.app
 outlook-mailer.com
@@ -549,13 +541,13 @@ pagina-inicial-instagram-anesoledar.vercel.app
 pagina-inicial-instagram.vercel.app
 pagina-instagram.vercel.app
 paykmc.com
+payment-verify-amazon.com
 paypal-com-aspi-dll.us
 paypal-password.blogspot.com
 paypal-sicherheits-check.com
 paypal-verify.vercel.app
 paypalcorp.blogspot.com
 paypall.shop
-paypallpaymentlinks-oss.github.io
 perfectgiftchoice.life
 ph-whatsapp.com
 photos-instagram.vercel.app
@@ -579,7 +571,6 @@ recreate-instagrampage.vercel.app
 remboursement-confirmation-vinted.bolt.host
 reserveringenavonturenboerderij.nl
 rev.it
-roblox-log-inn.github.io
 roblox.com.bo
 roblox.com.ee
 roblox.com.et
@@ -603,6 +594,7 @@ search.er.in
 secure-inbox.com
 securedsupport-coinbase.com
 securelinkvault.com
+security-google.my.id
 service-microsoft.info
 seurespana2.wpenginepowered.com
 seurexpress.wpenginepowered.com
@@ -629,7 +621,6 @@ steuerquimica.cl
 strutsupportsystems.com
 sue-wellsfargo.com
 sugar-outlook.com
-suite-app-docs-trezr.typedream.app
 support-apple.help
 support-appleld.info
 support-coinbase-help.vercel.app
@@ -676,6 +667,7 @@ twitterkk.com
 undian-whatsapp58.blogspot.com
 updata.net.cn
 us-trezr-start.pages.dev
+us-us05web-id2721.workers.dev
 us35zoom.us
 usps-vmts.azurewebsites.net
 uspsaunitedworkforce.com
@@ -698,8 +690,6 @@ vpnuse.eu.org
 wap--whatsapp.com
 waplusapks.net
 wapstatic--whatsapp.com
-wasmer.app
-web-ledger-live-desktop-cdn.typedream.app
 web-trezor-io-start-us.vercel.app
 webaccess-alert.com
 webpage-edge-start-trezo.pages.dev
