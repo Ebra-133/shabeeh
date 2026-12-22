@@ -1,6 +1,6 @@
-# Shabeeh phishing-domain mirror - 742 domains
+# Shabeeh phishing-domain mirror - 743 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-21T23:06+00:00
+# Updated: 2026-12-22T03:58+00:00
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 1056804.com
@@ -9,10 +9,12 @@
 1lets3.com
 2017-facebook.blogspot.com
 267-65.top
+8331202-coinbase.com
 838328-coinbase.com
 a2zapk.co
 a2zapk.dev
 account-g00gle-docsign-views.com
+accounts-recovery.workers.dev
 acct-goog1e.com
 add-tx2-kraken.com
 adobegivesthanks.com
@@ -132,6 +134,7 @@ com-microsoftonline-ondrive.ca
 com-onedrive-folder.com
 com.tl
 connect-trezorr-io-start-us.pages.dev
+contaboserver.net
 correosncr.cc
 creyt.cl
 ct.ws
@@ -145,7 +148,7 @@ dhl-express-dev.firebaseapp.com
 discoveryloft.com
 docs-google.com
 docs-ledgrr-eng.square.site
-dow-nload-ledger-live--doc.typedream.app
+documentviewonline.com
 dpd-lalnira.click
 dpd-norvexa.com
 dpd-packages.club
@@ -164,6 +167,7 @@ epicgenetics.com
 epicgtx.com
 eu-facebook.blogspot.com
 eventshouse.app
+excelsoftcorp.com
 exodus-web3-saport.square.site
 ext-openai.com
 faceb0okk.blogspot.com
@@ -216,7 +220,6 @@ facebook-profile-login.blogspot.com
 facebook-pt.blogspot.com
 facebook-rus.blogspot.com
 facebook-services-login.blogspot.com
-facebook-seven-lovat.vercel.app
 facebook-seven-xi.vercel.app
 facebook-six-delta.vercel.app
 facebook-space.blogspot.com
@@ -417,11 +420,9 @@ kucoinrewards.blogspot.com
 kucoinspro.com
 ld-icloud.com
 ld-icloud.info
-ledger-live-download-sso-conect.typedream.app
 ledger-live-login-web.square.site
 ledzer-live.square.site
 leia-santander.vercel.app
-libreriavidalatam.tech
 livepackagetracking.com
 lobster-cloud.com
 log-in-facebook.blogspot.com
@@ -446,7 +447,6 @@ mail.cashapp-verify-payment-info.165-154-255-254.cpanel.site
 mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 mail.verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
-manish-whatsapp-gateway-v6.pages.dev
 map-findmy-signin.live
 mb-facebook.blogspot.com
 meet-googlee46347975696.pages.dev
@@ -454,6 +454,7 @@ meet-googlee7563454656.pages.dev
 meet-googlee7823629056.pages.dev
 meraksoul.com
 mercadonagpt-pt.fyi
+metalix.pk
 metamask-connect.vercel.app
 metamask-login.vercel.app
 metamask-six.vercel.app
@@ -645,6 +646,7 @@ teams-google.com
 temporary.site
 theamazon.vercel.app
 therelayservice.com
+tlmco.org
 trackingnumbers.org
 trezo-webs.zapier.app
 trezo.shop
@@ -654,7 +656,6 @@ trezor-bridge--sso.pages.dev
 trezor-eo-startd.pages.dev
 trezor-io--guide-us.pages.dev
 trezorguide.vercel.app
-trezorsecurityreport.live
 trezorsuite-app.gitbook.io
 truegamefishing.com
 trust-wallet-eligibility.vercel.app
@@ -673,6 +674,7 @@ usps-vmts.azurewebsites.net
 uspsaunitedworkforce.com
 uspssmartparcellocker.tech
 uspsstampcollectors.com
+uspsstampsendicia.com
 uspstamps.top
 v0-rebrand-to-coinbase.vercel.app
 v0-trezor-suite-website.vercel.app
@@ -690,7 +692,6 @@ vpnuse.eu.org
 wap--whatsapp.com
 waplusapks.net
 wapstatic--whatsapp.com
-web-trezor-io-start-us.vercel.app
 webaccess-alert.com
 webpage-edge-start-trezo.pages.dev
 weeblysite.com
@@ -717,7 +718,6 @@ whatsappseprint.shop
 whatsappwebred.blogspot.com
 whatsappwebtop.blogspot.com
 whatsappzen.com
-windows-ledger-live.typedream.app
 wise-transfer.com
 ww-facebook.blogspot.com
 www-uspstracking.com
@@ -728,6 +728,7 @@ www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 wwwroblox.com.pl
+xcellservices.com
 xfinityinfoltdorgltd.weebly.com
 xr-amazon.com
 yahoo888.xyz
