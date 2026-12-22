@@ -1,20 +1,20 @@
-# Shabeeh phishing-domain mirror - 743 domains
+# Shabeeh phishing-domain mirror - 744 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-22T03:58+00:00
+# Updated: 2026-12-22T11:46+00:00
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 1056804.com
-162574-ledger.com
+12-21-dar777-1-facebook-t127.pages.dev
 19349144-coinbase.com
 1lets3.com
 2017-facebook.blogspot.com
 267-65.top
+758347-coinbase.com
 8331202-coinbase.com
 838328-coinbase.com
 a2zapk.co
 a2zapk.dev
 account-g00gle-docsign-views.com
-accounts-recovery.workers.dev
 acct-goog1e.com
 add-tx2-kraken.com
 adobegivesthanks.com
@@ -132,9 +132,9 @@ com-login.cc
 com-microsoft-onedrive.ca
 com-microsoftonline-ondrive.ca
 com-onedrive-folder.com
+com-user.cc
 com.tl
 connect-trezorr-io-start-us.pages.dev
-contaboserver.net
 correosncr.cc
 creyt.cl
 ct.ws
@@ -270,8 +270,10 @@ facebooksociallink.blogspot.com
 facebookverifyyouraccount.blogspot.com
 facebookwebsite9.blogspot.com
 fedexairline.shop
+fedexgo.us
 fedexsv.com
 fifa-careerpath.com
+flyingnepal.com
 fmclassicos.com
 fnamazon.com
 forsakens-crew-teman-facebook.blogspot.com
@@ -335,6 +337,7 @@ icloud-find.us
 icloud-finm.com
 icloud-fotos.app
 icloud.ag
+icloud.edu.kg
 icloud.you
 icloudhelp.com
 info-facebook.blogspot.com
@@ -644,6 +647,7 @@ tara-facebook.blogspot.com
 tb-facebook.blogspot.com
 teams-google.com
 temporary.site
+test198.icu
 theamazon.vercel.app
 therelayservice.com
 tlmco.org
@@ -674,7 +678,6 @@ usps-vmts.azurewebsites.net
 uspsaunitedworkforce.com
 uspssmartparcellocker.tech
 uspsstampcollectors.com
-uspsstampsendicia.com
 uspstamps.top
 v0-rebrand-to-coinbase.vercel.app
 v0-trezor-suite-website.vercel.app
@@ -684,7 +687,6 @@ verify-instagram-account.vercel.app
 verifytoken.com
 viewclass.com
 viewpackagetracking.com
-vinted-0ffer.com
 vinted-order453.com
 vodafone-ar.netlify.app
 vodafone-business-berlin.store
@@ -729,7 +731,6 @@ www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 wwwroblox.com.pl
 xcellservices.com
-xfinityinfoltdorgltd.weebly.com
 xr-amazon.com
 yahoo888.xyz
 yahool.com.cn
