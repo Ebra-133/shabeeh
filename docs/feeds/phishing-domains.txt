@@ -1,6 +1,6 @@
-# Shabeeh phishing-domain mirror - 726 domains
+# Shabeeh phishing-domain mirror - 725 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-23T15:51+00:00
+# Updated: 2026-12-23T21:23+00:00
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 1056804.com
@@ -108,7 +108,6 @@ coinbase-connetct.vercel.app
 coinbase-help.onrender.com
 coinbase-invest.com
 coinbase-redirector.web.app
-coinbase-rewards.weebly.com
 coinbase-signin.firebaseapp.com
 coinbase-signin.web.app
 coinbase-supportdesk.vercel.app
@@ -130,11 +129,13 @@ com-onedrive-folder.com
 com-user.cc
 com.tl
 connect-trezorr-io-start-us.pages.dev
+coretechstructure.com
 correosncr.cc
 creyt.cl
 cryptoagent.top
 ct.ws
 customercareassist.com
+customersupport-bankofamerica.com
 daservglobal.com
 dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
 de-paypal-sec.com
@@ -143,7 +144,6 @@ dhl-express-dev.firebaseapp.com
 discoveryloft.com
 docs-google.com
 docs-ledgrr-eng.square.site
-documentviewonline.com
 dpd-lalnira.click
 dpd-norvexa.com
 dpd-packages.club
@@ -296,12 +296,10 @@ googlelogos.com
 googlemapp.com
 googleme-cc.duckdns.org
 googlemeets.live
-googleoa.com
 googleplaiby.com
 googleplaydown.com
 googleplsky.com
 googlerelayinbox.blogspot.com
-googlesupportt.netlify.app
 googleyahooaol.com
 granometrics.io
 grupodns.com.br
@@ -323,6 +321,7 @@ hsbcukswift.net
 ic1oud-id.click
 icloud-a-in.com
 icloud-find.us
+icloud-findmy.dev
 icloud-finm.com
 icloud-fotos.app
 icloud.ag
@@ -613,7 +612,6 @@ sslip.io
 sso-auth-login.net
 start-faq-trezr.pages.dev
 steamcommunity.ing
-steampoweredq.com
 steuerquimica.cl
 strutsupportsystems.com
 sue-wellsfargo.com
@@ -628,7 +626,6 @@ support.zoom.us.on1.d165.dpdns.org
 support.zoom.us.trojan.d165.dpdns.org
 support.zoom.us.vless.d165.dpdns.org
 support24h.app
-swatantradisha.com
 swift-hsbc.com
 systeme.io
 t4-kraken.com
@@ -637,6 +634,7 @@ tara-facebook.blogspot.com
 tb-facebook.blogspot.com
 teams-google.com
 temporary.site
+test198.icu
 theamazon.vercel.app
 therelayservice.com
 trackingnumbers.org
@@ -661,6 +659,7 @@ undian-whatsapp58.blogspot.com
 updata.net.cn
 us-trezr-start.pages.dev
 us-us05web-id2721.workers.dev
+us73zoom.us
 usps-vmts.azurewebsites.net
 uspsaunitedworkforce.com
 uspssmartparcellocker.tech
@@ -670,7 +669,6 @@ v0-rebrand-to-coinbase.vercel.app
 v0-trezor-suite-website.vercel.app
 verificaordine-vinted.com
 verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
-verify-google-app.netlify.app
 verify-instagram-account.vercel.app
 verifytoken.com
 viewclass.com
@@ -715,6 +713,7 @@ www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 xcellservices.com
+xfinitylog.mywire.org
 xr-amazon.com
 yahoo888.xyz
 yahool.com.cn
