@@ -1,6 +1,6 @@
-# Shabeeh phishing-domain mirror - 738 domains
+# Shabeeh phishing-domain mirror - 735 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-22T19:27+00:00
+# Updated: 2026-12-23T00:34+00:00
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 1056804.com
@@ -64,13 +64,11 @@ bidimensionalstudios.com
 bill-account-netflix-dashboard.15-204-230-53.cpanel.site
 bill-account-netflix-dashboard.8-219-97-148.cpanel.site
 bill-netflix-dashboard-account.03-022-22-000.cpanel.site
-binance-medias.com
 binance-pnl.vercel.app
 binance-promo-code.vercel.app
 binance-red-packet.vercel.app
 binance-referral-code-btcbonus.vercel.app
 binance-register.blogspot.com
-binance-trends.com
 binanceii.com
 binancelivetrade.blogspot.com
 binancereferralid.github.io
@@ -132,6 +130,7 @@ com-microsoftonline-ondrive.ca
 com-onedrive-folder.com
 com-user.cc
 com.tl
+confirm-icloud.com
 connect-trezorr-io-start-us.pages.dev
 correosncr.cc
 creyt.cl
@@ -192,7 +191,6 @@ facebook-facebook45sr.blogspot.com
 facebook-fansdanssapage.blogspot.com
 facebook-fati.blogspot.com
 facebook-fb-com.blogspot.com
-facebook-five-gamma.vercel.app
 facebook-germany.blogspot.com
 facebook-groups-new.blogspot.com
 facebook-hack-accounts.blogspot.com
@@ -397,6 +395,7 @@ isha-dev.com
 itau-cassino.com
 itau-snowy.vercel.app
 jayaram0550.github.io
+jc-bianance.cn
 kcucoin-login.gitbook.io
 kraken--17att.net
 kraken-cc.com
@@ -518,14 +517,12 @@ noreply-icloud.app
 office365licensingsupport.com
 onedrive-live-shared-folder-attachment-microsoft365.com
 onedrive.business
-open-instagram.vercel.app
 openanthropic.com
 opensea-six.vercel.app
 openseadeals.shop
 opensealogin1.blogspot.com
 openseavxr.vercel.app
 orientethanol.com
-ossama-instagram.vercel.app
 outlook-mailer.com
 outlook-notifications.com
 outlook1.cc
@@ -560,7 +557,6 @@ prestamo-santander-cliente.vercel.app
 prodrivers.eu
 profil-facebook-saya.blogspot.com
 pt-instagram.blogspot.com
-ptcl-gov-pk.workers.dev
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev
 qubetracker.com
 r-facebook.blogspot.com
@@ -589,7 +585,6 @@ santander-dev-week.vercel.app
 santanderarena.cl
 santandercitas.com
 santanderentingcitaprevia.es
-santanderuk.replit.app
 saque-instagram.com
 schubert-kamphausen.de
 search.er.in
@@ -708,6 +703,7 @@ whatsapp11-cnj.pages.dev
 whatsapp724.blogspot.com
 whatsappai.co.il
 whatsappapk.org
+whatsappbrz.pages.dev
 whatsappcampaign.online
 whatsappfreewhatsapp.blogspot.com
 whatsappo-ten.vercel.app
@@ -728,6 +724,7 @@ www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 wwwroblox.com.pl
 xcellservices.com
 xr-amazon.com
+yahoo-messenger-vn.pages.dev
 yahoo888.xyz
 yahool.com.cn
 ylpt5-6u4-dpdb-dl6vz-10122026-aa.pages.dev
