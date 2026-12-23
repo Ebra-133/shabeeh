@@ -1,13 +1,12 @@
-# Shabeeh phishing-domain mirror - 735 domains
+# Shabeeh phishing-domain mirror - 726 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-23T07:23+00:00
+# Updated: 2026-12-23T15:51+00:00
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 1056804.com
 19349144-coinbase.com
 1lets3.com
 2017-facebook.blogspot.com
-267-65.top
 8331202-coinbase.com
 838328-coinbase.com
 a2zapk.co
@@ -43,7 +42,6 @@ app81-facebook.blogspot.com
 apple-account-check.com
 apple-cl0ud.com
 appleid-icloudmac.com
-appleinc-support.info
 appweb-wetransfer-assurances.world
 aramazon.yachts
 arbisoft.pk
@@ -112,6 +110,7 @@ coinbase-invest.com
 coinbase-redirector.web.app
 coinbase-rewards.weebly.com
 coinbase-signin.firebaseapp.com
+coinbase-signin.web.app
 coinbase-supportdesk.vercel.app
 coinbase-vault.onrender.com
 coinbase.am.in
@@ -124,7 +123,6 @@ coinbaseupdate.weebly.com
 coinbasevault.onrender.com
 coinbasewalletsupport.vercel.app
 coinbaseweb3wallet.com
-colemancarlo418htj2.workers.dev
 com-login.cc
 com-microsoft-onedrive.ca
 com-microsoftonline-ondrive.ca
@@ -134,6 +132,7 @@ com.tl
 connect-trezorr-io-start-us.pages.dev
 correosncr.cc
 creyt.cl
+cryptoagent.top
 ct.ws
 customercareassist.com
 daservglobal.com
@@ -261,6 +260,7 @@ facebookpageslinkk.blogspot.com
 facebooksecurityhelp.blogspot.com
 facebookshops.best
 facebooksociallink.blogspot.com
+facebookteamhelp.blogspot.com
 facebookverifyyouraccount.blogspot.com
 facebookwebsite9.blogspot.com
 fedexairline.shop
@@ -271,7 +271,6 @@ flyingnepal.com
 fmclassicos.com
 fnamazon.com
 forsakens-crew-teman-facebook.blogspot.com
-fotos-icloud.info
 fwh.is
 gestorweb.cl
 ggzh-google.com.cn
@@ -346,6 +345,7 @@ instagram-groupe-invite.vercel.app
 instagram-inky.vercel.app
 instagram-jennifer.blogspot.com
 instagram-login-account.vercel.app
+instagram-login-page-navy.vercel.app
 instagram-login-pi-seven.vercel.app
 instagram-new-version.vercel.app
 instagram-one-alpha.vercel.app
@@ -394,7 +394,6 @@ isha-dev.com
 itau-cassino.com
 itau-snowy.vercel.app
 jayaram0550.github.io
-jc-bianance.cn
 kcucoin-login.gitbook.io
 kraken--17att.net
 kraken-cc.com
@@ -412,22 +411,18 @@ kucoinnxlogis.gitbook.io
 kucoinprologin.gitbook.io
 kucoinrewards.blogspot.com
 kucoinspro.com
-ld-icloud.com
-ld-icloud.info
 ledger-live-login-web.square.site
 ledzer-live.square.site
 leia-santander.vercel.app
 livepackagetracking.com
 lobster-cloud.com
 log-in-facebook.blogspot.com
-login-appleid.info
 login-coinbase.net
 login-facebookaccount.blogspot.com
 login-my-facebook.blogspot.com
 login-page-instagram.blogspot.com
 login-page-instagram.vercel.app
 lovefive-facebook.blogspot.com
-lulitagood544305gw10tr7g.workers.dev
 ly-facebook.blogspot.com
 m--whatsapp.com
 m-facebookk.com.vn
@@ -443,7 +438,6 @@ mail.manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 mail.verification-amaz0n-u6tl5.162-222-205-219.cpanel.site
 mail.verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
 mail.verification-amaz0n-u8tk6.162-222-205-219.cpanel.site
-mail.verification-amaz0n-usysg.162-222-205-219.cpanel.site
 manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 map-findmy-signin.live
 mb-facebook.blogspot.com
@@ -565,6 +559,7 @@ pt-instagram.blogspot.com
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev
 qubetracker.com
 r-facebook.blogspot.com
+ratereset.net
 rbxprime.vip
 recover-paypal-p73809.com
 recreate-instagrampage.vercel.app
@@ -589,7 +584,6 @@ samplel-ks6yxvur5-instagramm.vercel.app
 santander-dev-week.vercel.app
 santanderarena.cl
 santandercitas.com
-santanderentingcitaprevia.es
 saque-instagram.com
 schubert-kamphausen.de
 search.er.in
@@ -604,6 +598,7 @@ sexy-whatsapp.blogspot.com
 signin-myspace.com
 sk-facebook.blogspot.com
 smallflyingarts.net
+spcx14f.com
 spotify-client-beta.vercel.app
 spotify-ggx2.onrender.com
 spotify-login-teal.vercel.app
@@ -623,8 +618,6 @@ steuerquimica.cl
 strutsupportsystems.com
 sue-wellsfargo.com
 sugar-outlook.com
-support-apple.help
-support-appleld.info
 support-coinbase-help.vercel.app
 support-konto-netflix.com
 support-netflix-konto.com
@@ -635,7 +628,6 @@ support.zoom.us.on1.d165.dpdns.org
 support.zoom.us.trojan.d165.dpdns.org
 support.zoom.us.vless.d165.dpdns.org
 support24h.app
-supporte-icloud.com
 swatantradisha.com
 swift-hsbc.com
 systeme.io
@@ -687,7 +679,6 @@ vinted-order453.com
 vodafone-business-berlin.store
 vpnuse.eu.org
 wap--whatsapp.com
-waplusapks.net
 wapstatic--whatsapp.com
 webaccess-alert.com
 webpage-edge-start-trezo.pages.dev
