@@ -1,6 +1,6 @@
-# Shabeeh phishing-domain mirror - 725 domains
+# Shabeeh phishing-domain mirror - 723 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-23T21:23+00:00
+# Updated: 2026-12-24T02:44+00:00
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 1056804.com
@@ -91,6 +91,7 @@ case-1346247-coinbase.com
 cashapp-account-recovery-verify.165-154-255-254.cpanel.site
 cashapp-account-security-check.165-154-255-254.cpanel.site
 cashappps.com
+cc-binance.hl.cn
 cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
 celalnuriakgun.com
 centre-google.com
@@ -278,7 +279,6 @@ gls-protect.pro
 goku8.workers.dev
 google-advertising.co.za
 google-alerter.com
-google-amazon-ultraman.cc
 google-apk.com
 google-k12-alert.com
 google1208.com
@@ -335,7 +335,6 @@ instagram-2-blond.vercel.app
 instagram-account-verify.vercel.app
 instagram-baittouts-login.blogspot.com
 instagram-change-password.blogspot.com
-instagram-chi.vercel.app
 instagram-copy.vercel.app
 instagram-fe.vercel.app
 instagram-five-gamma.vercel.app
@@ -444,7 +443,6 @@ meet-google.xyz
 meet-googlee46347975696.pages.dev
 meet-googlee7563454656.pages.dev
 meet-googlee7823629056.pages.dev
-mentallevel.es
 meraksoul.com
 mercadonagpt-pt.fyi
 metalix.pk
@@ -503,10 +501,14 @@ netflixa.shop
 netflixbymanoj.vercel.app
 netflixcasa.vercel.app
 netflixfeitoaqui.com.br
+netflixgcnaifeigon.pages.dev
+netflixgcpinpaisho.pages.dev
+netflixgcyonghuzhi.pages.dev
 netflixgpt-sigma.vercel.app
 netflixmedia.com
 netflixquebec.blogspot.com
 netflixsupport.help
+netflixyuanchuangn.pages.dev
 netflixzap.com
 network-facebook.blogspot.com
 new-netflix-eight.vercel.app
@@ -580,6 +582,7 @@ ruddycruzc.github.io
 sa-onedrive.com
 sagers.com
 samplel-ks6yxvur5-instagramm.vercel.app
+samuell334.github.io
 santander-dev-week.vercel.app
 santanderarena.cl
 santandercitas.com
@@ -597,7 +600,6 @@ sexy-whatsapp.blogspot.com
 signin-myspace.com
 sk-facebook.blogspot.com
 smallflyingarts.net
-spcx14f.com
 spotify-client-beta.vercel.app
 spotify-ggx2.onrender.com
 spotify-login-teal.vercel.app
@@ -663,13 +665,11 @@ us73zoom.us
 usps-vmts.azurewebsites.net
 uspsaunitedworkforce.com
 uspssmartparcellocker.tech
-uspsstampcollectors.com
 uspstamps.top
 v0-rebrand-to-coinbase.vercel.app
 v0-trezor-suite-website.vercel.app
 verificaordine-vinted.com
 verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
-verify-instagram-account.vercel.app
 verifytoken.com
 viewclass.com
 viewpackagetracking.com
@@ -678,6 +678,7 @@ vodafone-business-berlin.store
 vpnuse.eu.org
 wap--whatsapp.com
 wapstatic--whatsapp.com
+wasmer.app
 webaccess-alert.com
 webpage-edge-start-trezo.pages.dev
 weeblysite.com
@@ -686,8 +687,6 @@ wellsfargopayments.com
 whats-web-whatsapp.com
 whatsapp-adeline-amara-angelica.vercel.app
 whatsapp-dp-images.in
-whatsapp-fast.vercel.app
-whatsapp-iamsuyash.vercel.app
 whatsapp-verify.blogspot.com
 whatsapp.blogspot.com
 whatsapp.my.canvasite.cn
@@ -713,7 +712,6 @@ www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 xcellservices.com
-xfinitylog.mywire.org
 xr-amazon.com
 yahoo888.xyz
 yahool.com.cn
