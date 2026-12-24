@@ -1,6 +1,6 @@
-# Shabeeh phishing-domain mirror - 723 domains
+# Shabeeh phishing-domain mirror - 722 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-24T02:44+00:00
+# Updated: 2026-12-24T10:40+00:00
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 1056804.com
@@ -35,7 +35,6 @@ amazon-slots.buzz
 amazon-slots.digital
 americanexpresstransportation.com
 amnesiacuracao.com
-anthropic-ipo.live
 app-facebook.vercel.app
 app-whatsapp-hl.com
 app81-facebook.blogspot.com
@@ -115,9 +114,11 @@ coinbase-supportdesk.vercel.app
 coinbase-vault.onrender.com
 coinbase.am.in
 coinbaseassets.com
+coinbaseguard.com
 coinbasehelpmgmt.com
 coinbaseplogininin.gitbook.io
 coinbaseprotect.com
+coinbaserescue.com
 coinbases-support.vercel.app
 coinbaseupdate.weebly.com
 coinbasevault.onrender.com
@@ -133,7 +134,6 @@ connect-trezorr-io-start-us.pages.dev
 coretechstructure.com
 correosncr.cc
 creyt.cl
-cryptoagent.top
 ct.ws
 customercareassist.com
 customersupport-bankofamerica.com
@@ -272,10 +272,12 @@ flyingnepal.com
 fmclassicos.com
 fnamazon.com
 forsakens-crew-teman-facebook.blogspot.com
+fort-google.live
 fwh.is
 gestorweb.cl
 ggzh-google.com.cn
 gls-protect.pro
+goaexplocation.com
 goku8.workers.dev
 google-advertising.co.za
 google-alerter.com
@@ -501,14 +503,10 @@ netflixa.shop
 netflixbymanoj.vercel.app
 netflixcasa.vercel.app
 netflixfeitoaqui.com.br
-netflixgcnaifeigon.pages.dev
-netflixgcpinpaisho.pages.dev
-netflixgcyonghuzhi.pages.dev
 netflixgpt-sigma.vercel.app
 netflixmedia.com
 netflixquebec.blogspot.com
 netflixsupport.help
-netflixyuanchuangn.pages.dev
 netflixzap.com
 network-facebook.blogspot.com
 new-netflix-eight.vercel.app
@@ -588,6 +586,7 @@ santanderarena.cl
 santandercitas.com
 saque-instagram.com
 schubert-kamphausen.de
+scotiaonline-preventfraud-scotiabank.com
 search.er.in
 secure-inbox.com
 securedsupport-coinbase.com
@@ -604,7 +603,6 @@ spotify-client-beta.vercel.app
 spotify-ggx2.onrender.com
 spotify-login-teal.vercel.app
 spotify-prasum.netlify.app
-spotifybd.netlify.app
 spotifycareerswebsite.com
 spotifypremium.sh
 spotifypremiumapk.pk
@@ -647,6 +645,7 @@ trezor---hardwar-wallet.pages.dev
 trezor-bridge--sso.pages.dev
 trezor-eo-startd.pages.dev
 trezor-io--guide-us.pages.dev
+trezor-support.dynv6.net
 trezorguide.vercel.app
 trezorsuite-app.gitbook.io
 truegamefishing.com
