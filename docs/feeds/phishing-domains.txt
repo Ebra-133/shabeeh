@@ -1,6 +1,6 @@
-# Shabeeh phishing-domain mirror - 740 domains
+# Shabeeh phishing-domain mirror - 734 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-24T17:49+00:00
+# Updated: 2026-12-24T23:04+00:00
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 1056804.com
@@ -96,7 +96,6 @@ cashappps.com
 cc-binance.hl.cn
 cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
 celalnuriakgun.com
-centre-google.com
 chat-whatsapp-phi.vercel.app
 chatgpt-breaf.com
 chatgpt-vwas-us.com
@@ -236,7 +235,6 @@ facebook24-facebook.blogspot.com
 facebookaccountsmanager.blogspot.com
 facebookbfacebook.blogspot.com
 facebookctf.vercel.app
-facebookes.com
 facebookfakelogin.blogspot.com
 facebookhints.blogspot.com
 facebookk.blogspot.com
@@ -268,7 +266,6 @@ facebookteamhelp.blogspot.com
 facebookverifyyouraccount.blogspot.com
 facebookwebsite9.blogspot.com
 fedexairline.shop
-fedexpr.com
 fedexsv.com
 fifa-careerpath.com
 firstjob.me
@@ -333,7 +330,6 @@ icloud-fotos.app
 icloud.ag
 icloud.edu.kg
 icloud.you
-icloudmx-ayuda.help
 images--google.com
 info-facebook.blogspot.com
 iniciamazon.com.br
@@ -617,7 +613,6 @@ spotify-prasum.netlify.app
 spotifycareerswebsite.com
 spotifypremium.sh
 spotifypremiumapk.pk
-spotifypremiummodapk.com.co
 spotifypremiumz.net
 sslip.io
 sso-auth-login.net
@@ -675,7 +670,6 @@ updata.net.cn
 update.microsofth.com
 us-trezr-start.pages.dev
 us-us05web-id2721.workers.dev
-us73zoom.us
 usps-vmts.azurewebsites.net
 uspsaunitedworkforce.com
 uspssmartparcellocker.tech
