@@ -1,12 +1,13 @@
-# Shabeeh phishing-domain mirror - 722 domains
+# Shabeeh phishing-domain mirror - 740 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-24T10:40+00:00
+# Updated: 2026-12-24T17:49+00:00
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 1056804.com
 19349144-coinbase.com
 1lets3.com
 2017-facebook.blogspot.com
+32.microsofth.com
 8331202-coinbase.com
 838328-coinbase.com
 a2zapk.co
@@ -35,6 +36,7 @@ amazon-slots.buzz
 amazon-slots.digital
 americanexpresstransportation.com
 amnesiacuracao.com
+api.icloudhelp.com
 app-facebook.vercel.app
 app-whatsapp-hl.com
 app81-facebook.blogspot.com
@@ -50,6 +52,7 @@ att-mail-108282.square.site
 att-mail-com-110087.square.site
 attmailerupdate-108544.square.site
 authaccess-control.com
+authorised-support.com
 avaturefed.net
 b35159-facebookebertlangcom-3133.site.rb-hosting.io
 bankofamericatreasury.info
@@ -73,6 +76,7 @@ binancereferralid.github.io
 binanceuz.co
 binancewallett.blogspot.com
 binancezhongwenguanwangdd.org.cn
+blog.ww6.icloudhelp.com
 bluewinggallery.com
 bnext.es
 boost-coinbase-verify.firebaseapp.com
@@ -82,7 +86,6 @@ bradesco-netempresa.digital
 bradesco-principalconvite.world
 bradescoconviteblackclub.world
 bradescodigital-american.express
-bradesconvitecenturion.com
 bradescoprincipalinvestimentos.com
 brasil-facebook.blogspot.com
 buscarmi-icloud.app
@@ -124,7 +127,6 @@ coinbaseupdate.weebly.com
 coinbasevault.onrender.com
 coinbasewalletsupport.vercel.app
 coinbaseweb3wallet.com
-com-login.cc
 com-microsoft-onedrive.ca
 com-microsoftonline-ondrive.ca
 com-onedrive-folder.com
@@ -133,6 +135,7 @@ com.tl
 connect-trezorr-io-start-us.pages.dev
 coretechstructure.com
 correosncr.cc
+cpcontacts.icloudhelp.com
 creyt.cl
 ct.ws
 customercareassist.com
@@ -230,10 +233,10 @@ facebook-vu.blogspot.com
 facebook-xi-coral.vercel.app
 facebook1019key.blogspot.com
 facebook24-facebook.blogspot.com
-facebookaccount.net
 facebookaccountsmanager.blogspot.com
 facebookbfacebook.blogspot.com
 facebookctf.vercel.app
+facebookes.com
 facebookfakelogin.blogspot.com
 facebookhints.blogspot.com
 facebookk.blogspot.com
@@ -265,6 +268,7 @@ facebookteamhelp.blogspot.com
 facebookverifyyouraccount.blogspot.com
 facebookwebsite9.blogspot.com
 fedexairline.shop
+fedexpr.com
 fedexsv.com
 fifa-careerpath.com
 firstjob.me
@@ -329,7 +333,7 @@ icloud-fotos.app
 icloud.ag
 icloud.edu.kg
 icloud.you
-icloudhelp.com
+icloudmx-ayuda.help
 images--google.com
 info-facebook.blogspot.com
 iniciamazon.com.br
@@ -394,6 +398,7 @@ isha-dev.com
 itau-cassino.com
 itau-snowy.vercel.app
 jayaram0550.github.io
+js-binance.cn
 kcucoin-login.gitbook.io
 kraken--17att.net
 kraken-cc.com
@@ -411,6 +416,7 @@ kucoinnxlogis.gitbook.io
 kucoinprologin.gitbook.io
 kucoinrewards.blogspot.com
 kucoinspro.com
+kunden-revolut.online
 ledger-live-login-web.square.site
 ledzer-live.square.site
 leia-santander.vercel.app
@@ -422,6 +428,7 @@ login-facebookaccount.blogspot.com
 login-my-facebook.blogspot.com
 login-page-instagram.blogspot.com
 login-page-instagram.vercel.app
+login.icloudhelp.com
 lovefive-facebook.blogspot.com
 ly-facebook.blogspot.com
 m--whatsapp.com
@@ -456,7 +463,6 @@ metamask-wallet.vercel.app
 metamask-web.vercel.app
 metamaskdiuxtension.gitbook.io
 metamaskemailverification.com
-metamaskeswallet.gitbook.io
 metamaskextensionnn.gitbook.io
 metamaskiologii.gitbook.io
 metamasksdiohrome.gitbook.io
@@ -520,6 +526,7 @@ openseadeals.shop
 opensealogin1.blogspot.com
 openseavxr.vercel.app
 orientethanol.com
+outlook-0ffice365.com
 outlook-mailer.com
 outlook-notifications.com
 outlook1.cc
@@ -554,8 +561,10 @@ premio-instagram.com
 prestamo-santander-cliente.vercel.app
 prodrivers.eu
 profil-facebook-saya.blogspot.com
+proxy-gateway.pages.dev
 pt-instagram.blogspot.com
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev
+pub-d7a50a1b6759481fb72019684b23f207.r2.dev
 qubetracker.com
 r-facebook.blogspot.com
 ratereset.net
@@ -596,6 +605,8 @@ service-microsoft.info
 seurespana2.wpenginepowered.com
 seurexpress.wpenginepowered.com
 sexy-whatsapp.blogspot.com
+shm.to
+shop.ww6.icloudhelp.com
 signin-myspace.com
 sk-facebook.blogspot.com
 smallflyingarts.net
@@ -633,6 +644,8 @@ tamil.bid
 tara-facebook.blogspot.com
 tb-facebook.blogspot.com
 teams-google.com
+teams.microsofth.com
+technet.microsofth.com
 temporary.site
 test198.icu
 theamazon.vercel.app
@@ -648,6 +661,7 @@ trezor-io--guide-us.pages.dev
 trezor-support.dynv6.net
 trezorguide.vercel.app
 trezorsuite-app.gitbook.io
+trezorwlthrds.gitbook.io
 truegamefishing.com
 trust-wallet-eligibility.vercel.app
 trust-wallet-omega.vercel.app
@@ -658,6 +672,7 @@ tunishopia.tn
 twitterkk.com
 undian-whatsapp58.blogspot.com
 updata.net.cn
+update.microsofth.com
 us-trezr-start.pages.dev
 us-us05web-id2721.workers.dev
 us73zoom.us
@@ -681,6 +696,7 @@ wasmer.app
 webaccess-alert.com
 webpage-edge-start-trezo.pages.dev
 weeblysite.com
+wellsfargo-finance.com
 wellsfargobanking.app
 wellsfargopayments.com
 whats-web-whatsapp.com
@@ -701,7 +717,9 @@ whatsappseprint.shop
 whatsappwebred.blogspot.com
 whatsappwebtop.blogspot.com
 whatsappzen.com
+winget.microsofth.com
 wise-transfer.com
+wvd.microsofth.com
 ww-facebook.blogspot.com
 www-uspstracking.com
 www.www.amazon-signin-update-payment-secure-verify-billing-mainsec.8-219-97-148.cpanel.site
