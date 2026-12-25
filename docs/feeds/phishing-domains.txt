@@ -1,10 +1,9 @@
-# Shabeeh phishing-domain mirror - 728 domains
+# Shabeeh phishing-domain mirror - 724 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-25T17:51+00:00
+# Updated: 2026-12-25T23:03+00:00
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 1056804.com
-19349144-coinbase.com
 1lets3.com
 2017-facebook.blogspot.com
 32.microsofth.com
@@ -21,7 +20,6 @@ accounts.google.com.ua.openai.supertest.icu
 accounts.google.openai.supertest.icu
 accounts.youtube.openai.supertest.icu
 acct-goog1e.com
-acessoseuemail.com
 add-tx2-kraken.com
 adobegivesthanks.com
 adobeinthepalms.com
@@ -64,7 +62,6 @@ authaccess-control.com
 authorised-support.com
 avaturefed.net
 b35159-facebookebertlangcom-3133.site.rb-hosting.io
-badiu.com
 bankofamericatreasury.info
 barclaysea.com
 bbvalues.uk
@@ -126,6 +123,7 @@ coinbase.am.in
 coinbaseassets.com
 coinbaseguard.com
 coinbasehelpmgmt.com
+coinbasepayment.company
 coinbaseplogininin.gitbook.io
 coinbaseprotect.com
 coinbaserescue.com
@@ -268,7 +266,6 @@ facebookpageslinkk.blogspot.com
 facebooksecurityhelp.blogspot.com
 facebookshops.best
 facebooksociallink.blogspot.com
-facebookteamhelp.blogspot.com
 facebookverifyyouraccount.blogspot.com
 facebookwebsite9.blogspot.com
 fedexairline.shop
@@ -572,7 +569,6 @@ rev.it
 roblox.com.bo
 roblox.com.ee
 roblox.com.et
-roblox.com.gr
 roblox.com.kz
 roblox.com.pt
 roblox.com.ss
