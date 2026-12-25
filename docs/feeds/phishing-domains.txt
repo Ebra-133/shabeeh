@@ -1,6 +1,6 @@
-# Shabeeh phishing-domain mirror - 734 domains
+# Shabeeh phishing-domain mirror - 722 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-24T23:04+00:00
+# Updated: 2026-12-25T03:13+00:00
 02-facebook-login-page.vercel.app
 0691323-coinbase.com
 1056804.com
@@ -36,7 +36,6 @@ amazon-slots.buzz
 amazon-slots.digital
 americanexpresstransportation.com
 amnesiacuracao.com
-api.icloudhelp.com
 app-facebook.vercel.app
 app-whatsapp-hl.com
 app81-facebook.blogspot.com
@@ -76,8 +75,6 @@ binancereferralid.github.io
 binanceuz.co
 binancewallett.blogspot.com
 binancezhongwenguanwangdd.org.cn
-blog.ww6.icloudhelp.com
-bluewinggallery.com
 bnext.es
 boost-coinbase-verify.firebaseapp.com
 boost-coinbase-verify.web.app
@@ -129,12 +126,10 @@ coinbaseweb3wallet.com
 com-microsoft-onedrive.ca
 com-microsoftonline-ondrive.ca
 com-onedrive-folder.com
-com-user.cc
 com.tl
 connect-trezorr-io-start-us.pages.dev
 coretechstructure.com
 correosncr.cc
-cpcontacts.icloudhelp.com
 creyt.cl
 ct.ws
 customercareassist.com
@@ -309,12 +304,14 @@ grupodns.com.br
 gruposuplidores.com
 hashnode.dev
 hellzing.my.id
+help-ledger-live-login-wallet-suppo-two.vercel.app
 help-ledger-live-loginwallet-suppor.vercel.app
 help-trezo-en-docs.pages.dev
 hk-whatsapp-live.com
 hk-whatsapp-now.com
 hk-whatsapp-talk.com
 home-suite-trezor-io.pages.dev
+homezh-binance.com.cn
 hopkinstrusted-onedrive.com
 hopkintrusted-onedrive.com
 hotmail-two.vercel.app
@@ -323,13 +320,11 @@ hsbc-sec.com
 hsbcukswift.net
 ic1oud-id.click
 icloud-a-in.com
-icloud-find.us
-icloud-findmy.dev
 icloud-finm.com
 icloud-fotos.app
-icloud.ag
 icloud.edu.kg
 icloud.you
+icloudhelp.com
 images--google.com
 info-facebook.blogspot.com
 iniciamazon.com.br
@@ -408,7 +403,6 @@ kucoindeep.com
 kucoinlogin.blogspot.com
 kucoinloginii-1.gitbook.io
 kucoinloign.gitbook.io
-kucoinnxlogis.gitbook.io
 kucoinprologin.gitbook.io
 kucoinrewards.blogspot.com
 kucoinspro.com
@@ -424,7 +418,6 @@ login-facebookaccount.blogspot.com
 login-my-facebook.blogspot.com
 login-page-instagram.blogspot.com
 login-page-instagram.vercel.app
-login.icloudhelp.com
 lovefive-facebook.blogspot.com
 ly-facebook.blogspot.com
 m--whatsapp.com
@@ -460,7 +453,6 @@ metamask-web.vercel.app
 metamaskdiuxtension.gitbook.io
 metamaskemailverification.com
 metamaskextensionnn.gitbook.io
-metamaskiologii.gitbook.io
 metamasksdiohrome.gitbook.io
 metamaskuxlogen.gitbook.io
 mi-santander.com
@@ -478,7 +470,6 @@ microsoftonlinesecurity.com
 microsoftsafety.com
 microsoftsignin.azurewebsites.net
 microsoftwordob.blogspot.com
-mirror-google.com
 monjaro-amazon.com
 moonstream-instagram-com.vercel.app
 my-coinbase.vercel.app
@@ -560,7 +551,6 @@ profil-facebook-saya.blogspot.com
 proxy-gateway.pages.dev
 pt-instagram.blogspot.com
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev
-pub-d7a50a1b6759481fb72019684b23f207.r2.dev
 qubetracker.com
 r-facebook.blogspot.com
 ratereset.net
@@ -601,8 +591,6 @@ service-microsoft.info
 seurespana2.wpenginepowered.com
 seurexpress.wpenginepowered.com
 sexy-whatsapp.blogspot.com
-shm.to
-shop.ww6.icloudhelp.com
 signin-myspace.com
 sk-facebook.blogspot.com
 smallflyingarts.net
