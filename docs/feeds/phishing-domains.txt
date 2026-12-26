@@ -1,8 +1,7 @@
-# Shabeeh phishing-domain mirror - 725 domains
+# Shabeeh phishing-domain mirror - 719 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-26T10:17+00:00
+# Updated: 2026-12-26T16:53+00:00
 02-facebook-login-page.vercel.app
-0691323-coinbase.com
 1056804.com
 1lets3.com
 2017-facebook.blogspot.com
@@ -92,7 +91,6 @@ boost-coinbase-verify.web.app
 bradesco-conviteprincipal.com
 bradesco-netempresa.digital
 bradesco-principalconvite.world
-bradescoconviteblackclub.world
 bradescodigital-american.express
 brasil-facebook.blogspot.com
 buscarmi-icloud.app
@@ -163,7 +161,6 @@ e-docssign.net
 ebay-phone-number.blogspot.com
 ebay-seller-center-managedpayments.vercel.app
 ebayoverseaonline.shop
-ec-apple.com
 email-microsoft.com
 en-trezor-hardware-wallets.pages.dev
 eng-starts-trezor-io.pages.dev
@@ -308,7 +305,6 @@ googleplaiby.com
 googleplaydown.com
 googleplsky.com
 googlerelayinbox.blogspot.com
-googleservices596.pages.dev
 googleyahooaol.com
 granometrics.io
 grupodns.com.br
@@ -397,7 +393,6 @@ isha-dev.com
 itau-cassino.com
 itau-snowy.vercel.app
 jayaram0550.github.io
-jobaid.shop
 js-binance.cn
 kcucoin-login.gitbook.io
 kraken-tor.co.com
@@ -448,7 +443,6 @@ meet-googlee7563454656.pages.dev
 meet-googlee7823629056.pages.dev
 meraksoul.com
 mercadonagpt-pt.fyi
-metalix.pk
 metamask-connect.vercel.app
 metamask-login.vercel.app
 metamask-six.vercel.app
@@ -459,7 +453,6 @@ metamaskdiuxtension.gitbook.io
 metamaskemailverification.com
 metamaskextensionnn.gitbook.io
 metamasksdiohrome.gitbook.io
-metamaskuxlogen.gitbook.io
 mi-santander.com
 microsoft-alerts.org
 microsoft-customer-center.gitbook.io
@@ -567,6 +560,7 @@ recreate-instagrampage.vercel.app
 remboursement-confirmation-vinted.bolt.host
 reserveringenavonturenboerderij.nl
 rev.it
+roblox.com.ag
 roblox.com.bo
 roblox.com.ee
 roblox.com.et
