@@ -1,10 +1,11 @@
-# Shabeeh phishing-domain mirror - 723 domains
+# Shabeeh phishing-domain mirror - 725 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-27T15:27+00:00
+# Updated: 2026-12-27T20:45+00:00
 02-facebook-login-page.vercel.app
 1056804.com
 1lets3.com
 2017-facebook.blogspot.com
+32173-coinbase.com
 838328-coinbase.com
 95921-kraken.com
 a2zapk.co
@@ -21,6 +22,7 @@ all-music-spotify-vnzx.netlify.app
 allegro.works
 amaz0n.com-verification-need-update.162-222-205-219.cpanel.site
 amaz0n.com-verification-need-updateam4r.162-222-205-219.cpanel.site
+amazon-a.com
 amazon-game-online.life
 amazon-harshdeep.vercel.app
 amazon-order-827b23.netlify.app
@@ -97,6 +99,7 @@ cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
 celalnuriakgun.com
 chat-whatsapp-phi.vercel.app
 chat-whatsapp-verif.vercel.app
+chat-whatsappgruppe.pages.dev
 chatgpt-vwas-us.com
 chatgptown.cn
 chatgptuser.cloud
@@ -270,7 +273,6 @@ fedex-consignment.onrender.com
 fedexairline.shop
 fedexlabelcheck.site
 fifa-careerpath.com
-firstjob.me
 flyingnepal.com
 fmclassicos.com
 fnamazon.com
@@ -285,7 +287,6 @@ goaexplocation.com
 goku8.workers.dev
 google-alerter.com
 google-apk.com
-google-host-server.com
 google-k12-alert.com
 google.қаз
 google1208.com
@@ -297,7 +298,6 @@ googleeppay.com
 googleeptay.com
 googleepway.com
 googleinboxablerelay.blogspot.com
-googlel0gin.netlify.app
 googlelikenadav.com
 googlelogos.com
 googlemapp.com
@@ -331,6 +331,7 @@ icloud-finm.com
 icloud-imaps.center
 icloud.edu.kg
 icloud.you
+icloudfindmy.click
 idfind-icloud.com
 images--google.com
 info-facebook.blogspot.com
@@ -460,7 +461,6 @@ microsoft-alerts.org
 microsoft-customer-center.gitbook.io
 microsoft-online.gr
 microsoft-ssl.com
-microsoft-storeupdater.com
 microsoft-telemetry.at
 microsoft0117.vercel.app
 microsoft365businessbasic.com
@@ -506,6 +506,7 @@ netflixzap.com
 network-facebook.blogspot.com
 new-netflix-eight.vercel.app
 noreply-icloud.app
+oa-binance.cn
 office365licensingsupport.com
 onedrive-live-shared-folder-attachment-microsoft365.com
 onedrive.business
@@ -711,6 +712,7 @@ www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 xcellservices.com
 xfinity-internetdeals.com
+xp-amazon.com
 xr-amazon.com
 yahoo888.xyz
 yahool.com.cn
