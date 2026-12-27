@@ -1,6 +1,6 @@
-# Shabeeh phishing-domain mirror - 715 domains
+# Shabeeh phishing-domain mirror - 717 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-26T20:58+00:00
+# Updated: 2026-12-27T00:56+00:00
 02-facebook-login-page.vercel.app
 1056804.com
 1lets3.com
@@ -9,14 +9,7 @@
 a2zapk.co
 a2zapk.dev
 account-g00gle-docsign-views.com
-accounts-co-uk.openai.supertest.icu
-accounts-com-ua.openai.supertest.icu
-accounts-de.openai.supertest.icu
 accounts-google.site
-accounts.google.co.uk.openai.supertest.icu
-accounts.google.com.ua.openai.supertest.icu
-accounts.google.openai.supertest.icu
-accounts.youtube.openai.supertest.icu
 acct-goog1e.com
 add-tx2-kraken.com
 adobegivesthanks.com
@@ -45,7 +38,10 @@ app-facebook.vercel.app
 app-whatsapp-hl.com
 app81-facebook.blogspot.com
 apple-account-check.com
+apple-account-check.top
+apple-account-verify.top
 apple-cl0ud.com
+apple-mac-support-repairs-upgrades-service.gr
 appleid-icloudmac.com
 appleid.icloudhelp.com
 appweb-wetransfer-assurances.world
@@ -146,6 +142,7 @@ dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
 de-paypal-sec.com
 delacion.com
 dhl-express-dev.firebaseapp.com
+dhl-express-france.com
 discoveryloft.com
 docs-google.com
 docs-ledgrr-eng.square.site
@@ -267,12 +264,14 @@ facebooksociallink.blogspot.com
 facebookverifyyouraccount.blogspot.com
 facebookwebsite9.blogspot.com
 fedexairline.shop
+fedexlabelcheck.site
 fedexsv.com
 fifa-careerpath.com
 firstjob.me
 flyingnepal.com
 fmclassicos.com
 fnamazon.com
+folder-onedrive-live.com
 forsakens-crew-teman-facebook.blogspot.com
 fort-google.live
 fwh.is
@@ -325,8 +324,10 @@ hotmail666.com
 hsbc-sec.com
 icloud-a-in.com
 icloud-finm.com
+icloud-imaps.center
 icloud.edu.kg
 icloud.you
+idfind-icloud.com
 images--google.com
 info-facebook.blogspot.com
 iniciamazon.com.br
@@ -391,7 +392,6 @@ isha-dev.com
 itau-cassino.com
 itau-snowy.vercel.app
 jayaram0550.github.io
-js-binance.cn
 kcucoin-login.gitbook.io
 kraken-tor.co.com
 kuc0inlgin2.gitbook.io
@@ -485,6 +485,7 @@ netflix-signin-update-payment-secured-billing-mainapp.35-179-33-128.cpanel.site
 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
 netflix-updateinfo.com
 netflix-updatepayment.com
+netflix-verification.online
 netflix-web-site-three.vercel.app
 netflix.surf
 netflix6.com
@@ -601,6 +602,7 @@ spotifycareerswebsite.com
 spotifypremium.sh
 spotifypremiumapk.pk
 spotifypremiumz.net
+srv7-coinbase.com
 sslip.io
 sso-auth-login.net
 start-faq-trezr.pages.dev
