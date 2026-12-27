@@ -1,6 +1,6 @@
-# Shabeeh phishing-domain mirror - 721 domains
+# Shabeeh phishing-domain mirror - 723 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-27T07:23+00:00
+# Updated: 2026-12-27T15:27+00:00
 02-facebook-login-page.vercel.app
 1056804.com
 1lets3.com
@@ -10,12 +10,10 @@
 a2zapk.co
 a2zapk.dev
 account-g00gle-docsign-views.com
-accounts-google.site
 acct-goog1e.com
 add-tx2-kraken.com
 adobegivesthanks.com
 adobeinthepalms.com
-aerotechnologies.site
 afkmacro.com
 agentforce.cc
 alibabamobaile.ir
@@ -60,6 +58,7 @@ avaturefed.net
 b35159-facebookebertlangcom-3133.site.rb-hosting.io
 bankofamericatreasury.info
 barclaysea.com
+battery-support-ledger-livelogin-e7.vercel.app
 bbvalues.uk
 berbagi-facebook.blogspot.com
 beritanasional.eu.org
@@ -128,9 +127,11 @@ coinbaseupdate.weebly.com
 coinbasevault.onrender.com
 coinbasewalletsupport.vercel.app
 coinbaseweb3wallet.com
+com-acc.cc
 com-microsoft-onedrive.ca
 com-microsoftonline-ondrive.ca
 com-onedrive-folder.com
+com.tl
 comcastflbulkmarketing.com
 connect-trezorr-io-start-us.pages.dev
 correosncr.cc
@@ -265,9 +266,9 @@ facebookshops.best
 facebooksociallink.blogspot.com
 facebookverifyyouraccount.blogspot.com
 facebookwebsite9.blogspot.com
+fedex-consignment.onrender.com
 fedexairline.shop
 fedexlabelcheck.site
-fedexsv.com
 fifa-careerpath.com
 firstjob.me
 flyingnepal.com
@@ -310,6 +311,7 @@ googleyahooaol.com
 granometrics.io
 grupodns.com.br
 gruposuplidores.com
+hardware-wallete7-ledger-live-login.vercel.app
 hashnode.dev
 hellzing.my.id
 help-ledger-live-login-wallet-suppo-two.vercel.app
@@ -319,7 +321,6 @@ hk-whatsapp-live.com
 hk-whatsapp-now.com
 hk-whatsapp-talk.com
 home-suite-trezor-io.pages.dev
-homezh-binance.com.cn
 hopkinstrusted-onedrive.com
 hopkintrusted-onedrive.com
 hotmail-two.vercel.app
@@ -567,6 +568,7 @@ roblox.com.ag
 roblox.com.bo
 roblox.com.ee
 roblox.com.et
+roblox.com.gr
 roblox.com.kz
 roblox.com.ps
 roblox.com.pt
@@ -601,6 +603,7 @@ smallflyingarts.net
 spotify-client-beta.vercel.app
 spotify-ggx2.onrender.com
 spotify-login-teal.vercel.app
+spotify-music-web-player.netlify.app
 spotify-prasum.netlify.app
 spotifycareerswebsite.com
 spotifypremium.sh
@@ -657,7 +660,6 @@ twitterkk.com
 undian-whatsapp58.blogspot.com
 updata.net.cn
 us-trezr-start.pages.dev
-us82zoom.us
 usps-vmts.azurewebsites.net
 uspsaunitedworkforce.com
 uspssmartparcellocker.tech
