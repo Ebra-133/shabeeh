@@ -1,15 +1,12 @@
-# Shabeeh phishing-domain mirror - 738 domains
+# Shabeeh phishing-domain mirror - 748 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-28T09:57+00:00
+# Updated: 2026-12-28T20:54+00:00
 02-facebook-login-page.vercel.app
-1010f-302.forum
 1056804.com
 1lets3.com
 2017-facebook.blogspot.com
-3029310foi.surf
 32173-coinbase.com
-43998r239.forum
-4i2390230f239.help
+525613.click
 838328-coinbase.com
 95921-kraken.com
 a2zapk.co
@@ -24,7 +21,12 @@ agentforce.cc
 alibabacn.cn
 alibabamobaile.ir
 all-music-spotify-vnzx.netlify.app
+allegro-lokalnie.order38131.shop
+allegro.order38131.shop
 allegro.works
+allegrolokainie.order38131.shop
+allegrolokalne.order38131.shop
+allegrolokalnie.order38131.shop
 amaz0n.com-verification-need-update.162-222-205-219.cpanel.site
 amaz0n.com-verification-need-updateam4r.162-222-205-219.cpanel.site
 amazon-a.com
@@ -34,7 +36,6 @@ amazon-order-827b23.netlify.app
 amazon-order-service.us
 amazon-publishers.co
 amazon-section-opal.vercel.app
-amazon-shopping-website.vercel.app
 amazon-slot.live
 amazon-slots.buzz
 amazon-slots.digital
@@ -54,11 +55,9 @@ aramazon.yachts
 arbisoft.pk
 argocts.com
 asso-entrautres.fr
-ativapp.us
 att-mail-108282.square.site
 att-mail-com-110087.square.site
 attmailerupdate-108544.square.site
-aukcja-71457432.cfd
 authaccess-control.com
 authorised-support.com
 avaturefed.net
@@ -101,7 +100,6 @@ cashapp-account-security-check.165-154-255-254.cpanel.site
 cashappps.com
 cc-binance.hl.cn
 cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
-celalnuriakgun.com
 chat-whatsapp-phi.vercel.app
 chat-whatsapp-verif.vercel.app
 chatgpt-vwas-us.com
@@ -119,9 +117,9 @@ coinbase-invest.com
 coinbase-redirector.web.app
 coinbase-signin.firebaseapp.com
 coinbase-signin.web.app
+coinbase-support-center.com
 coinbase-supportdesk.vercel.app
 coinbase-vault.onrender.com
-coinbase-wallet-login.org
 coinbase.am.in
 coinbaseassets.com
 coinbaseguard.com
@@ -142,6 +140,7 @@ com-onedrive-folder.com
 com.tl
 comcastflbulkmarketing.com
 connect-trezorr-io-start-us.pages.dev
+connectw.com.au
 correosncr.cc
 cpcontacts.icloudhelp.com
 creyt.cl
@@ -151,9 +150,7 @@ customersupport-bankofamerica.com
 daservglobal.com
 dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
 de-paypal-sec.com
-delacion.com
 dhl-express-dev.firebaseapp.com
-dhl-express-france.com
 discoveryloft.com
 docs-google.com
 docs-ledgrr-eng.square.site
@@ -231,6 +228,7 @@ facebook-services-login.blogspot.com
 facebook-seven-xi.vercel.app
 facebook-six-delta.vercel.app
 facebook-space.blogspot.com
+facebook-support-contact.vercel.app
 facebook-system.blogspot.com
 facebook-theta.vercel.app
 facebook-three-xi.vercel.app
@@ -289,7 +287,6 @@ gestorweb.cl
 ggzh-google.com.cn
 gls-protect.pro
 goaexplocation.com
-goexpress.sbs
 goku8.workers.dev
 google-alerter.com
 google-apk.com
@@ -314,6 +311,7 @@ googleplaiby.com
 googleplaydown.com
 googleplsky.com
 googlerelayinbox.blogspot.com
+googlereuniao.com.br
 googleyahooaol.com
 granometrics.io
 grupodns.com.br
@@ -424,7 +422,6 @@ leia-santander.vercel.app
 livepackagetracking.com
 lobster-cloud.com
 log-in-facebook.blogspot.com
-login-coinbase.net
 login-facebookaccount.blogspot.com
 login-my-facebook.blogspot.com
 login-page-instagram.blogspot.com
@@ -448,6 +445,7 @@ manage-cashapp-accountinformation.165-154-255-254.cpanel.site
 map-findmy-signin.live
 mathtype.top
 mb-facebook.blogspot.com
+meet-google.vip
 meet-google.xyz
 meet-googlee46347975696.pages.dev
 meet-googlee7563454656.pages.dev
@@ -515,6 +513,7 @@ network-facebook.blogspot.com
 new-netflix-eight.vercel.app
 noreply-icloud.app
 oa-binance.cn
+oferta09232.click
 office365licensingsupport.com
 onedrive-live-shared-folder-attachment-microsoft365.com
 onedrive.business
@@ -540,6 +539,7 @@ pagina-instagram.vercel.app
 paykmc.com
 payment-verify-amazon.com
 paypal-com-aspi-dll.us
+paypal-flax-three.vercel.app
 paypal-password.blogspot.com
 paypal-sicherheits-check.com
 paypal-verify.vercel.app
@@ -550,6 +550,7 @@ paypalmoneyfree.com
 perfectgiftchoice.life
 ph-whatsapp.com
 photos-instagram.vercel.app
+pi-ogloszenie92452.top
 pivotino.com
 pl-6435523432.shop
 plat-forme.com
@@ -558,6 +559,7 @@ play-amazon.site
 play-google.sk
 playstore-google.click
 playstore-google.info
+potrdilo-o-placilu-narocila-order3456.shop
 powerful-whatsapp.hk.cn
 premio-instagram.com
 prestamo-santander-cliente.vercel.app
@@ -566,7 +568,9 @@ profil-facebook-saya.blogspot.com
 proxy-gateway.pages.dev
 pt-instagram.blogspot.com
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev
+puerto-rico-post-usps.site
 qgisai.cn
+qo88930058.beer
 qubetracker.com
 r-facebook.blogspot.com
 ratereset.net
@@ -594,6 +598,7 @@ sagers.com
 samplel-ks6yxvur5-instagramm.vercel.app
 samuell334.github.io
 santander-dev-week.vercel.app
+santander-pt.weebly.com
 santanderarena.cl
 santandercitas.com
 saque-instagram.com
@@ -625,6 +630,7 @@ srv7-coinbase.com
 sslip.io
 sso-auth-login.net
 start-faq-trezr.pages.dev
+start-trezra-io.pages.dev
 steamcommunity.ing
 steuerquimica.cl
 strong-whatsapp.hk.cn
@@ -648,9 +654,9 @@ tara-facebook.blogspot.com
 tb-facebook.blogspot.com
 teams-google.com
 temporary.site
-test198.icu
 theamazon.vercel.app
 therelayservice.com
+tlmco.org
 tpb-google.pages.dev
 trackingnumbers.org
 trezo-webs.zapier.app
@@ -674,6 +680,9 @@ twitterkk.com
 undian-whatsapp58.blogspot.com
 updata.net.cn
 us-trezr-start.pages.dev
+us86zoom.us
+us88zoom.us
+us90zoom.us
 usps-delivery-service.duckdns.org
 usps-vmts.azurewebsites.net
 uspsaunitedworkforce.com
@@ -684,6 +693,7 @@ v0-trezor-suite-website.vercel.app
 verificaordine-vinted.com
 verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
 verifytoken.com
+view-google.com
 viewclass.com
 viewpackagetracking.com
 vinted-order453.com
