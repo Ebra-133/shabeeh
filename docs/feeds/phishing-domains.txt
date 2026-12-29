@@ -1,6 +1,6 @@
-# Shabeeh phishing-domain mirror - 780 domains
+# Shabeeh phishing-domain mirror - 737 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-29T03:46+00:00
+# Updated: 2026-12-29T12:47+00:00
 02-facebook-login-page.vercel.app
 1056804.com
 1lets3.com
@@ -8,7 +8,8 @@
 316713-kraken.com
 32173-coinbase.com
 525613.click
-543221-kraken.com
+5946282.xyz
+66393078.cc
 838328-coinbase.com
 95921-kraken.com
 a2zapk.co
@@ -16,7 +17,6 @@ a2zapk.dev
 account-g00gle-docsign-views.com
 acct-goog1e.com
 add-tx2-kraken.com
-adobe-exfndolrfplilqrrgojnxurf.pages.dev
 adobegivesthanks.com
 adobeinthepalms.com
 afkmacro.com
@@ -24,27 +24,7 @@ agentforce.cc
 alibabacn.cn
 alibabamobaile.ir
 all-music-spotify-vnzx.netlify.app
-allegro-lokalnie.1168906824ff96a05e4650fdaf659124.xyz
-allegro-lokalnie.6fa28233c7403dbf5d5e7a868dd2b5ae.xyz
-allegro-lokalnie.9a678cbb6baddc8bb2f4276210096237.xyz
-allegro-lokalnie.f467fd6147dae91ca3e438c1286556a0.xyz
-allegro.1168906824ff96a05e4650fdaf659124.xyz
-allegro.6fa28233c7403dbf5d5e7a868dd2b5ae.xyz
-allegro.9a678cbb6baddc8bb2f4276210096237.xyz
-allegro.f467fd6147dae91ca3e438c1286556a0.xyz
 allegro.works
-allegrolokainie.1168906824ff96a05e4650fdaf659124.xyz
-allegrolokainie.6fa28233c7403dbf5d5e7a868dd2b5ae.xyz
-allegrolokainie.9a678cbb6baddc8bb2f4276210096237.xyz
-allegrolokainie.f467fd6147dae91ca3e438c1286556a0.xyz
-allegrolokalne.1168906824ff96a05e4650fdaf659124.xyz
-allegrolokalne.6fa28233c7403dbf5d5e7a868dd2b5ae.xyz
-allegrolokalne.9a678cbb6baddc8bb2f4276210096237.xyz
-allegrolokalne.f467fd6147dae91ca3e438c1286556a0.xyz
-allegrolokalnie.1168906824ff96a05e4650fdaf659124.xyz
-allegrolokalnie.6fa28233c7403dbf5d5e7a868dd2b5ae.xyz
-allegrolokalnie.9a678cbb6baddc8bb2f4276210096237.xyz
-allegrolokalnie.f467fd6147dae91ca3e438c1286556a0.xyz
 amaz0n.com-verification-need-update.162-222-205-219.cpanel.site
 amaz0n.com-verification-need-updateam4r.162-222-205-219.cpanel.site
 amazon-a.com
@@ -54,7 +34,6 @@ amazon-order-827b23.netlify.app
 amazon-order-service.us
 amazon-publishers.co
 amazon-section-opal.vercel.app
-amazon-slots.buzz
 amazon-slots.digital
 americanexpresstransportation.com
 amnesiacuracao.com
@@ -67,7 +46,6 @@ apple-cl0ud.com
 apple-mac-support-repairs-upgrades-service.gr
 appleid-icloudmac.com
 appleid.icloudhelp.com
-appweb-wetransfer-assurances.world
 aramazon.yachts
 arbisoft.pk
 argocts.com
@@ -161,23 +139,18 @@ connectw.com.au
 correosncr.cc
 cpcontacts.icloudhelp.com
 creyt.cl
+crsimport2-455312475075.southamerica-east1.run.app
+crsimport3-455312475075.southamerica-east1.run.app
 ct.ws
 customercareassist.com
 customersupport-bankofamerica.com
 daservglobal.com
 dashboard-netflix-en-us-verification.8-219-97-148.cpanel.site
-ddb8e5391574e0b8b71553daca17115d.xyz
 de-paypal-sec.com
 dhl-express-dev.firebaseapp.com
 discoveryloft.com
 docs-google.com
 docs-ledgrr-eng.square.site
-docusign-server-stat-6k6a.bolt.host
-docusign-server-stat-9rra.bolt.host
-docusign-server-stat-ge40.bolt.host
-docusign-server-stat-pzaw.bolt.host
-docusign-share-page-0b4j.bolt.host
-docusign-static-page-nj1v.bolt.host
 dpd-lalnira.click
 dpd-norvexa.com
 dpd-packages.club
@@ -187,7 +160,6 @@ drive03.com
 dropboxpdf.com
 e-docssign.net
 e7-ledger-livelogin-battery-support.vercel.app
-e8054a405f430c1555cde7650923c00c.xyz
 ebay-phone-number.blogspot.com
 ebay-seller-center-managedpayments.vercel.app
 ebayoverseaonline.shop
@@ -202,7 +174,6 @@ eventshouse.app
 excelsoftcorp.com
 exodus-web3-saport.square.site
 ext-openai.com
-f492b3607ab6314f11cf982dc60019d0.xyz
 faceb0okk.blogspot.com
 facebok-facebook.blogspot.com
 facebook--br.blogspot.com
@@ -360,6 +331,7 @@ hopkintrusted-onedrive.com
 hotmail-two.vercel.app
 hotmail666.com
 hsbc-sec.com
+huge-whatsapp.hk.cn
 icloud-a-in.com
 icloud-finm.com
 icloud-imaps.center
@@ -445,7 +417,6 @@ kucoinprologin.gitbook.io
 kucoinrewards.blogspot.com
 kucoinspro.com
 kunden-revolut.online
-kup271.click
 ledger-live-login-web.square.site
 ledzer-live.square.site
 leia-santander.vercel.app
@@ -544,14 +515,12 @@ network-facebook.blogspot.com
 new-netflix-eight.vercel.app
 noreply-icloud.app
 oa-binance.cn
-oferta09232.click
-oferta83921.click
 office365licensingsupport.com
 onedrive-live-shared-folder-attachment-microsoft365.com
 onedrive.business
+onedriveway-homefile.pages.dev
 openanthropic.com
 opensea-six.vercel.app
-openseadeals.shop
 opensealogin1.blogspot.com
 openseavxr.vercel.app
 order38131.shop
@@ -577,12 +546,10 @@ paypal-sicherheits-check.com
 paypal-verify.vercel.app
 paypalbusterguanwangrukou.com.cn
 paypalcorp.blogspot.com
-paypall.shop
 paypalmoneyfree.com
 perfectgiftchoice.life
 ph-whatsapp.com
 photos-instagram.vercel.app
-pi-ogloszenie92452.top
 pivotino.com
 pl-6435523432.shop
 plat-forme.com
@@ -591,7 +558,6 @@ play-amazon.site
 play-google.sk
 playstore-google.click
 playstore-google.info
-potrdilo-o-placilu-narocila-order3456.shop
 powerful-whatsapp.hk.cn
 premio-instagram.com
 prestamo-santander-cliente.vercel.app
@@ -600,7 +566,6 @@ profil-facebook-saya.blogspot.com
 proxy-gateway.pages.dev
 pt-instagram.blogspot.com
 pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev
-puerto-rico-post-usps.site
 qgisai.cn
 qubetracker.com
 r-facebook.blogspot.com
@@ -627,9 +592,7 @@ ruddycruzc.github.io
 sa-onedrive.com
 sagers.com
 samplel-ks6yxvur5-instagramm.vercel.app
-samuell334.github.io
 santander-dev-week.vercel.app
-santander-pt.weebly.com
 santanderarena.cl
 santandercitas.com
 saque-instagram.com
@@ -657,7 +620,6 @@ spotifycareerswebsite.com
 spotifypremium.sh
 spotifypremiumapk.pk
 spotifypremiumz.net
-srv7-coinbase.com
 sslip.io
 sso-auth-login.net
 start-faq-trezr.pages.dev
@@ -668,7 +630,6 @@ strong-whatsapp.hk.cn
 strutsupportsystems.com
 sue-wellsfargo.com
 sugar-outlook.com
-support-apple.xyz
 support-coinbase-help.vercel.app
 support-netflix-konto.com
 support-wallet-ledger-live-login-cd-five.vercel.app
@@ -687,7 +648,6 @@ teams-google.com
 temporary.site
 theamazon.vercel.app
 therelayservice.com
-tlmco.org
 tpb-google.pages.dev
 trackingnumbers.org
 trezo-webs.zapier.app
@@ -703,7 +663,6 @@ trezorwlthrds.gitbook.io
 truegamefishing.com
 trust-wallet-eligibility.vercel.app
 trust-wallet-omega.vercel.app
-trustwallet-ai.web.app
 trustwallet-lime.vercel.app
 trustwallet-tokentwtowner.vercel.app
 trustwalletindia-beta.vercel.app
@@ -712,9 +671,6 @@ twitterkk.com
 undian-whatsapp58.blogspot.com
 updata.net.cn
 us-trezr-start.pages.dev
-us86zoom.us
-us88zoom.us
-us90zoom.us
 usps-delivery-service.duckdns.org
 usps-vmts.azurewebsites.net
 uspsaunitedworkforce.com
@@ -722,6 +678,7 @@ uspssmartparcellocker.tech
 uspstamps.top
 v0-rebrand-to-coinbase.vercel.app
 v0-trezor-suite-website.vercel.app
+vaultforlegacy.com
 verificaordine-vinted.com
 verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
 verifytoken.com
