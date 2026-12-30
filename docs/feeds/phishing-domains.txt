@@ -1,6 +1,6 @@
-# Shabeeh phishing-domain mirror - 716 domains
+# Shabeeh phishing-domain mirror - 718 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-30T21:38+00:00
+# Updated: 2026-12-30T23:45+00:00
 064951-coinbase.com
 1056804.com
 1lets3.com
@@ -38,6 +38,7 @@ app-whatsapp-hl.com
 app81-facebook.blogspot.com
 apple-account-check.com
 apple-icloudfind.info
+apple-supporter.com
 appleid-icloudmac.com
 aramazon.yachts
 arbisoft.pk
@@ -603,6 +604,7 @@ start-trezra-io.pages.dev
 static.notifice-google.pro
 steamcommunity.ing
 steuerquimica.cl
+storage-whatsapp.hk.cn
 strong-whatsapp.hk.cn
 strutsupportsystems.com
 sue-wellsfargo.com
