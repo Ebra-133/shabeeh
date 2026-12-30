@@ -1,13 +1,11 @@
-# Shabeeh phishing-domain mirror - 710 domains
+# Shabeeh phishing-domain mirror - 705 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-30T01:56+00:00
+# Updated: 2026-12-30T09:31+00:00
 1056804.com
 1lets3.com
 2017-facebook.blogspot.com
 316713-kraken.com
 32173-coinbase.com
-525613.click
-7586743.lat
 838328-coinbase.com
 95921-kraken.com
 a2zapk.co
@@ -24,7 +22,6 @@ amaz0n.com-verification-need-update.162-222-205-219.cpanel.site
 amaz0n.com-verification-need-updateam4r.162-222-205-219.cpanel.site
 amazon-a.com
 amazon-game-online.life
-amazon-harshdeep.vercel.app
 amazon-order-827b23.netlify.app
 amazon-order-service.us
 amazon-publishers.co
@@ -37,6 +34,7 @@ app-facebook.vercel.app
 app-whatsapp-hl.com
 app81-facebook.blogspot.com
 apple-account-check.com
+apple-icloudfind.info
 appleid-icloudmac.com
 aramazon.yachts
 arbisoft.pk
@@ -53,7 +51,6 @@ barclaysea.com
 battery-ledger-live-login-cdn-us-ch-nine.vercel.app
 battery-support-ledger-livelogin-e7-mu.vercel.app
 battery-support-ledger-livelogin-e7.vercel.app
-bbva-online.com
 bbvalues.uk
 berbagi-facebook.blogspot.com
 beritanasional.eu.org
@@ -211,7 +208,6 @@ facebook-services-login.blogspot.com
 facebook-seven-xi.vercel.app
 facebook-six-delta.vercel.app
 facebook-space.blogspot.com
-facebook-support-contact.vercel.app
 facebook-system.blogspot.com
 facebook-theta.vercel.app
 facebook-three-xi.vercel.app
@@ -340,7 +336,6 @@ instagram-one-alpha.vercel.app
 instagram-open.blogspot.com
 instagram-register.blogspot.com
 instagram-services.com
-instagram-seven-xi.vercel.app
 instagram-teal.vercel.app
 instagram-three-xi.vercel.app
 instagram-tip.blogspot.com
@@ -399,6 +394,7 @@ kucoinprologin.gitbook.io
 kucoinrewards.blogspot.com
 kucoins-logins.gitbook.io
 kucoinspro.com
+kucoinu.com
 kunden-revolut.online
 ledger-live-login-web.square.site
 ledzer-live.square.site
@@ -462,7 +458,6 @@ microsoftsafety.com
 microsoftsignin.azurewebsites.net
 microsoftwordob.blogspot.com
 monjaro-amazon.com
-moonstream-instagram-com.vercel.app
 my-coinbase.vercel.app
 my-kraken.com
 mydhlapp.com
@@ -503,6 +498,7 @@ openanthropic.com
 opensea-six.vercel.app
 opensealogin1.blogspot.com
 openseavxr.vercel.app
+order3194.shop
 order38131.shop
 orientethanol.com
 outlook-notifications.com
@@ -539,7 +535,6 @@ playstore-google.info
 powerful-whatsapp.hk.cn
 premio-instagram.com
 prestamo-santander-cliente.vercel.app
-privatebanking-hsbc.cc
 prodrivers.eu
 profil-facebook-saya.blogspot.com
 proxy-gateway.pages.dev
