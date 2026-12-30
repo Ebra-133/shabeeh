@@ -1,13 +1,13 @@
-# Shabeeh phishing-domain mirror - 706 domains
+# Shabeeh phishing-domain mirror - 710 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-29T20:51+00:00
+# Updated: 2026-12-30T01:56+00:00
 1056804.com
 1lets3.com
 2017-facebook.blogspot.com
-2919200f93f.casa
 316713-kraken.com
 32173-coinbase.com
 525613.click
+7586743.lat
 838328-coinbase.com
 95921-kraken.com
 a2zapk.co
@@ -30,6 +30,7 @@ amazon-order-service.us
 amazon-publishers.co
 amazon-section-opal.vercel.app
 amazon-slots.digital
+amazon-us-1k.netlify.app
 americanexpresstransportation.com
 amnesiacuracao.com
 app-facebook.vercel.app
@@ -79,6 +80,7 @@ bradesco-conviteprincipal.com
 bradesco-netempresa.digital
 bradesco-principalconvite.world
 bradescodigital-american.express
+bradescoempresa.pro
 brasil-facebook.blogspot.com
 buscarmi-icloud.app
 by-binance.cn
@@ -122,7 +124,9 @@ com-microsoft-onedrive.ca
 com-microsoftonline-ondrive.ca
 com-onedrive-folder.com
 com-security.vip
-com.tl
+com-token.cc
+com-user.cc
+com-web3.cc
 connect-trezorr-io-start-us.pages.dev
 connectw.com.au
 correosncr.cc
@@ -190,7 +194,6 @@ facebook-ilham.blogspot.com
 facebook-in.blogspot.com
 facebook-links.blogspot.com
 facebook-login-be.blogspot.com
-facebook-login-center.vercel.app
 facebook-login-it.blogspot.com
 facebook-login-page.blogspot.com
 facebook-login-pages.blogspot.com
@@ -257,6 +260,7 @@ fedexairline.shop
 fedexlabelcheck.site
 fedextrackinc.vercel.app
 fifa-careerpath.com
+findiphone-icloud.com
 flyingnepal.com
 fmclassicos.com
 fnamazon.com
@@ -313,7 +317,6 @@ hsbc-sec.com
 huge-whatsapp.hk.cn
 icloud-a-in.com
 icloud-finm.com
-icloud-imaps.center
 icloudfindmy.click
 icloudhelp.com
 idfind-icloud.com
@@ -331,7 +334,6 @@ instagram-frontpage.vercel.app
 instagram-groupe-invite.vercel.app
 instagram-inky.vercel.app
 instagram-jennifer.blogspot.com
-instagram-login-account.vercel.app
 instagram-login-pi-seven.vercel.app
 instagram-new-version.vercel.app
 instagram-one-alpha.vercel.app
@@ -477,7 +479,6 @@ netflix-signin-update-payment-secured-billing-mainapp.35-179-33-128.cpanel.site
 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
 netflix-updateinfo.com
 netflix-updatepayment.com
-netflix-verification.online
 netflix-web-site-three.vercel.app
 netflix.surf
 netflix6.com
@@ -538,6 +539,7 @@ playstore-google.info
 powerful-whatsapp.hk.cn
 premio-instagram.com
 prestamo-santander-cliente.vercel.app
+privatebanking-hsbc.cc
 prodrivers.eu
 profil-facebook-saya.blogspot.com
 proxy-gateway.pages.dev
@@ -546,12 +548,12 @@ pub-0cfebde8c0e84b7c8d3ca8168e9e7217.r2.dev
 qgisai.cn
 qubetracker.com
 r-facebook.blogspot.com
-rbxprime.vip
 recover-paypal-p73809.com
 recreate-instagrampage.vercel.app
 remboursement-confirmation-vinted.bolt.host
 reserveringenavonturenboerderij.nl
 rev.it
+roblox-login.com
 roblox.com.ag
 roblox.com.bo
 roblox.com.ee
@@ -582,6 +584,7 @@ seurexpress.wpenginepowered.com
 seurivxl.com
 seurivxl.vip
 sexy-whatsapp.blogspot.com
+shugarts-lawn-garden.com
 signin-myspace.com
 sk-facebook.blogspot.com
 smallflyingarts.net
@@ -661,6 +664,7 @@ vodafone-business-berlin.store
 vpnuse.eu.org
 wap--whatsapp.com
 wapstatic--whatsapp.com
+webopens.com
 webpage-edge-start-trezo.pages.dev
 weeblysite.com
 wellsfargo-finance.com
