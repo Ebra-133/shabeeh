@@ -1,6 +1,6 @@
-# Shabeeh phishing-domain mirror - 704 domains
+# Shabeeh phishing-domain mirror - 698 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-31T06:48+00:00
+# Updated: 2026-12-31T15:27+00:00
 064951-coinbase.com
 1056804.com
 1lets3.com
@@ -53,6 +53,7 @@ avaturefed.net
 b35159-facebookebertlangcom-3133.site.rb-hosting.io
 bankofamericatreasury.info
 barclaysea.com
+bbvaclub.buzz
 bbvalues.uk
 berbagi-facebook.blogspot.com
 beritanasional.eu.org
@@ -76,7 +77,6 @@ bnext.es
 boost-coinbase-verify.firebaseapp.com
 boost-coinbase-verify.web.app
 bradesco-netempresa.digital
-bradescodigital-american.express
 bradescoempresa.pro
 brasil-facebook.blogspot.com
 buscarmi-icloud.app
@@ -92,6 +92,7 @@ chatgptown.cn
 chatgptuser.cloud
 christchapel.org.ng
 click-facebook.blogspot.com
+cloudsign.site
 coinbase-109015.square.site
 coinbase-advanced-trial.pages.dev
 coinbase-beryl.vercel.app
@@ -115,14 +116,9 @@ coinbases-support.vercel.app
 coinbaseupdate.weebly.com
 coinbasewalletsupport.vercel.app
 coinbaseweb3wallet.com
-com-acc.cc
 com-microsoft-onedrive.ca
 com-microsoftonline-ondrive.ca
 com-onedrive-folder.com
-com-s.cc
-com-token.cc
-com-user.cc
-com-web3.cc
 connect-trezorr-io-start-us.pages.dev
 content.notifice-google.pro
 correosncr.cc
@@ -163,6 +159,7 @@ facebook-2025.blogspot.com
 facebook-5645464.blogspot.com
 facebook-9.blogspot.com
 facebook-account-login-page.blogspot.com
+facebook-ads-to-amazon-affiliate-arbitrage-guide.pages.dev
 facebook-alpha.blogspot.com
 facebook-ba.blogspot.com
 facebook-benjamin.blogspot.com
@@ -445,7 +442,6 @@ microsoft365businessbasic.com
 microsoft365updates.com
 microsoftjk.eu.org
 microsoftonline-sharepoint.online
-microsoftonlinesecurity.com
 microsoftsafety.com
 microsoftsignin.azurewebsites.net
 microsoftwordob.blogspot.com
@@ -506,7 +502,6 @@ page-kucoin-en-us.typedream.app
 pagina-inicial-instagram-anesoledar.vercel.app
 pagina-inicial-instagram.vercel.app
 pagina-instagram.vercel.app
-paykmc.com
 payment-verify-amazon.com
 paypal-flax-three.vercel.app
 paypal-password.blogspot.com
@@ -520,7 +515,6 @@ ph-whatsapp.com
 photos-instagram.vercel.app
 pivotino.com
 pl-6435523432.shop
-pl-offerta-72082-80280-80281-13312.sbs
 plat-forme.com
 platform-kraken.cc
 play-amazon.site
@@ -546,6 +540,7 @@ rev.it
 roblox-login.com
 roblox.com.ag
 roblox.com.et
+roblox.com.gr
 roblox.com.kz
 roblox.com.pt
 roblox.com.ss
@@ -566,7 +561,6 @@ secure-inbox.com
 securedsupport-coinbase.com
 securelinkvault.com
 security-google.my.id
-sell-roblox-accounts-for-robux-discord.pages.dev
 service-microsoft.info
 seurespana2.wpenginepowered.com
 seurexpress.wpenginepowered.com
@@ -670,6 +664,7 @@ whatsapp.blogspot.com
 whatsapp.my.canvasite.cn
 whatsapp11-cnj.pages.dev
 whatsapp724.blogspot.com
+whatsappall-f3l.pages.dev
 whatsappapk.org
 whatsappcampaign.online
 whatsappfreewhatsapp.blogspot.com
@@ -689,7 +684,6 @@ www.www.login.microsoftonline-billing-verification-secured-help.8-219-97-148.cpa
 www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
 www.www.www.netflix-dashboard-login.8-219-97-148.cpanel.site
 www.www.www.www.appleid-support-security-verify.8-219-97-148.cpanel.site
-xcellservices.com
 xp-amazon.com
 xr-amazon.com
 yahoo888.xyz
