@@ -1,6 +1,6 @@
 # Shabeeh phishing-domain mirror - 698 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-31T15:27+00:00
+# Updated: 2026-12-31T21:56+00:00
 064951-coinbase.com
 1056804.com
 1lets3.com
@@ -19,14 +19,13 @@ adobeinthepalms.com
 agentforce.cc
 alibabacn.cn
 alibabamobaile.ir
-all-music-spotify-vnzx.netlify.app
 allegro.works
 amaz0n.com-verification-need-update.162-222-205-219.cpanel.site
 amaz0n.com-verification-need-updateam4r.162-222-205-219.cpanel.site
 amazon-a.com
 amazon-game-online.life
 amazon-order-827b23.netlify.app
-amazon-order-service.us
+amazon-promocode.com
 amazon-publishers.co
 amazon-section-opal.vercel.app
 amazon-slots.digital
@@ -64,7 +63,6 @@ bill-account-netflix-dashboard.8-219-97-148.cpanel.site
 bill-netflix-dashboard-account.03-022-22-000.cpanel.site
 binance-pnl.vercel.app
 binance-promo-code.vercel.app
-binance-red-packet.vercel.app
 binance-referral-code-btcbonus.vercel.app
 binance-register.blogspot.com
 binanceii.com
@@ -87,6 +85,7 @@ cc-binance.hl.cn
 cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
 chat-whatsapp-phi.vercel.app
 chat-whatsapp-verif.vercel.app
+chatgpt-8kg.pages.dev
 chatgpt-vwas-us.com
 chatgptown.cn
 chatgptuser.cloud
@@ -102,7 +101,6 @@ coinbase-official.vercel.app
 coinbase-redirector.web.app
 coinbase-signin.firebaseapp.com
 coinbase-signin.web.app
-coinbase-support-center.com
 coinbase-supportdesk.vercel.app
 coinbase.am.in
 coinbaseassets.com
@@ -134,6 +132,8 @@ de-paypal-sec.com
 dhl-express-dev.firebaseapp.com
 discoveryloft.com
 docs-ledgrr-eng.square.site
+dpd-ie-pack.ink
+dpd-ie-pack.xin
 dpd-lalnira.click
 dpd-norvexa.com
 dpd-packages.club
@@ -159,7 +159,6 @@ facebook-2025.blogspot.com
 facebook-5645464.blogspot.com
 facebook-9.blogspot.com
 facebook-account-login-page.blogspot.com
-facebook-ads-to-amazon-affiliate-arbitrage-guide.pages.dev
 facebook-alpha.blogspot.com
 facebook-ba.blogspot.com
 facebook-benjamin.blogspot.com
@@ -202,6 +201,7 @@ facebook-services-login.blogspot.com
 facebook-seven-xi.vercel.app
 facebook-six-delta.vercel.app
 facebook-space.blogspot.com
+facebook-support-189876.de
 facebook-system.blogspot.com
 facebook-theta.vercel.app
 facebook-three-xi.vercel.app
@@ -250,6 +250,7 @@ fedexairline.shop
 fedexlabelcheck.site
 fedextrackinc.vercel.app
 findiphone-icloud.com
+findmysystem-icloud.site
 flyingnepal.com
 fmclassicos.com
 fnamazon.com
@@ -367,9 +368,11 @@ ionoscloud.com
 isha-dev.com
 itau-cassino.com
 itau-snowy.vercel.app
+itauempresa.com
 itunes-cards.com
 jayaram0550.github.io
 jobson-whatsapp.com
+join-my-group-whatsapp-13k.pages.dev
 kata0003.net
 kcucoin-login.gitbook.io
 kraken-tor.co.com
@@ -381,7 +384,6 @@ kucoinlogin.blogspot.com
 kucoinloign.gitbook.io
 kucoinprologin.gitbook.io
 kucoinrewards.blogspot.com
-kucoins-logins.gitbook.io
 kucoinspro.com
 kucoinu.com
 kunden-revolut.online
@@ -394,7 +396,6 @@ log-in-facebook.blogspot.com
 login-facebookaccount.blogspot.com
 login-my-facebook.blogspot.com
 login-page-instagram.blogspot.com
-login-page-instagram.vercel.app
 lovefive-facebook.blogspot.com
 ly-facebook.blogspot.com
 m--whatsapp.com
@@ -451,7 +452,6 @@ my-kraken.com
 myaccount.notifice-google.pro
 mydhlapp.com
 neda-facebook.blogspot.com
-nenadic.net
 netflix-app-u4o2.vercel.app
 netflix-clown-blush.vercel.app
 netflix-coral-zeta.vercel.app
@@ -515,6 +515,7 @@ ph-whatsapp.com
 photos-instagram.vercel.app
 pivotino.com
 pl-6435523432.shop
+pl-offerta-59215-47011-23317-30858.sbs
 plat-forme.com
 platform-kraken.cc
 play-amazon.site
@@ -642,7 +643,6 @@ vaultforlegacy.com
 verifica.notifice-google.pro
 verificaordine-vinted.com
 verification-amaz0n-u8aw2.162-222-205-219.cpanel.site
-view-google.com
 viewclass.com
 viewpackagetracking.com
 vinted-order453.com
@@ -664,7 +664,6 @@ whatsapp.blogspot.com
 whatsapp.my.canvasite.cn
 whatsapp11-cnj.pages.dev
 whatsapp724.blogspot.com
-whatsappall-f3l.pages.dev
 whatsappapk.org
 whatsappcampaign.online
 whatsappfreewhatsapp.blogspot.com
@@ -693,6 +692,7 @@ ytaccounts.notifice-google.pro
 ytopenai.eu.org
 z-facebook.blogspot.com
 z-instagram.blogspot.com
+zakupy.click
 zco.mx
 zda.com
 zeta-facebook.blogspot.com
