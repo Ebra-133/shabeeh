@@ -1,13 +1,13 @@
-# Shabeeh phishing-domain mirror - 698 domains
+# Shabeeh phishing-domain mirror - 696 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2026-12-31T21:56+00:00
+# Updated: 2027-01-01T02:51+00:00
 064951-coinbase.com
 1056804.com
 1lets3.com
 2017-facebook.blogspot.com
 32173-coinbase.com
 838328-coinbase.com
-95921-kraken.com
+8i49032f023f-0d129.forum
 a2zapk.co
 a2zapk.dev
 account-apple.app
@@ -32,9 +32,11 @@ amazon-slots.digital
 americanexpresstransportation.com
 amnesiacuracao.com
 apis.notifice-google.pro
+apk-binance.cc
 app-facebook.vercel.app
 app-whatsapp-hl.com
 app81-facebook.blogspot.com
+appcn-binance.com.cn
 apple-account-check.com
 apple-icloudfind.info
 apple-supporter.com
@@ -52,7 +54,6 @@ avaturefed.net
 b35159-facebookebertlangcom-3133.site.rb-hosting.io
 bankofamericatreasury.info
 barclaysea.com
-bbvaclub.buzz
 bbvalues.uk
 berbagi-facebook.blogspot.com
 beritanasional.eu.org
@@ -85,14 +86,12 @@ cc-binance.hl.cn
 cek-profil-facebook-com1fgv234vdxytr6.blogspot.com
 chat-whatsapp-phi.vercel.app
 chat-whatsapp-verif.vercel.app
-chatgpt-8kg.pages.dev
 chatgpt-vwas-us.com
 chatgptown.cn
 chatgptuser.cloud
 christchapel.org.ng
 click-facebook.blogspot.com
 cloudsign.site
-coinbase-109015.square.site
 coinbase-advanced-trial.pages.dev
 coinbase-beryl.vercel.app
 coinbase-connetct.vercel.app
@@ -111,7 +110,6 @@ coinbaseplogininin.gitbook.io
 coinbaseprotect.com
 coinbaserescue.com
 coinbases-support.vercel.app
-coinbaseupdate.weebly.com
 coinbasewalletsupport.vercel.app
 coinbaseweb3wallet.com
 com-microsoft-onedrive.ca
@@ -150,11 +148,9 @@ epicgtx.com
 estudioballester.com
 eu-facebook.blogspot.com
 eventshouse.app
-exodus-web3-saport.square.site
 faceb0okk.blogspot.com
 facebok-facebook.blogspot.com
 facebook--br.blogspot.com
-facebook-2-0-dun.vercel.app
 facebook-2025.blogspot.com
 facebook-5645464.blogspot.com
 facebook-9.blogspot.com
@@ -181,6 +177,7 @@ facebook-groups-new.blogspot.com
 facebook-hack-accounts.blogspot.com
 facebook-ic.blogspot.com
 facebook-ilham.blogspot.com
+facebook-images.eu
 facebook-in.blogspot.com
 facebook-links.blogspot.com
 facebook-login-be.blogspot.com
@@ -296,6 +293,8 @@ hk-whatsapp-live.com
 hk-whatsapp-now.com
 hk-whatsapp-talk.com
 home-suite-trezor-io.pages.dev
+homecn-binance.com.cn
+homezh-binance.com.cn
 hopkinstrusted-onedrive.com
 hopkintrusted-onedrive.com
 hotmail-two.vercel.app
@@ -312,7 +311,6 @@ images--google.com
 info-facebook.blogspot.com
 iniciamazon.com.br
 instagram-2-blond.vercel.app
-instagram-account-verify.vercel.app
 instagram-baittouts-login.blogspot.com
 instagram-change-password.blogspot.com
 instagram-copy.vercel.app
@@ -365,6 +363,7 @@ io--trezorr.pages.dev
 io-binance.cn
 io-trezostarts.pages.dev
 ionoscloud.com
+ios-binance.cc
 isha-dev.com
 itau-cassino.com
 itau-snowy.vercel.app
@@ -372,9 +371,9 @@ itauempresa.com
 itunes-cards.com
 jayaram0550.github.io
 jobson-whatsapp.com
-join-my-group-whatsapp-13k.pages.dev
 kata0003.net
 kcucoin-login.gitbook.io
+knoxcloud.tech
 kraken-tor.co.com
 kuc0inlgin5.gitbook.io
 kucoin-referral-code-pt.vercel.app
@@ -388,7 +387,6 @@ kucoinspro.com
 kucoinu.com
 kunden-revolut.online
 ledger-live-login-web.square.site
-ledzer-live.square.site
 leia-santander.vercel.app
 livepackagetracking.com
 lobster-cloud.com
@@ -422,6 +420,7 @@ meraksoul.com
 mercadonagpt-pt.fyi
 merkuramazon.best
 mesontags.com
+meta-facebook-security.site
 metamask-connect.vercel.app
 metamask-login.vercel.app
 metamask-six.vercel.app
@@ -452,6 +451,7 @@ my-kraken.com
 myaccount.notifice-google.pro
 mydhlapp.com
 neda-facebook.blogspot.com
+netflix-2.vercel.app
 netflix-app-u4o2.vercel.app
 netflix-clown-blush.vercel.app
 netflix-coral-zeta.vercel.app
@@ -462,7 +462,6 @@ netflix-homepage-pi.vercel.app
 netflix-secure.online
 netflix-signin-update-payment-secured-billing-mainapp.35-179-33-128.cpanel.site
 netflix-signin-update-payment-secured-billing-mainapp.8-219-97-148.cpanel.site
-netflix-support-customer.com
 netflix-updateinfo.com
 netflix-updatepayment.com
 netflix-web-site-three.vercel.app
@@ -481,6 +480,7 @@ netflixzap.com
 network-facebook.blogspot.com
 new-netflix-eight.vercel.app
 noreply-icloud.app
+oa-binance.cc
 oa-binance.cn
 office365licensingsupport.com
 onedrive-live-shared-folder-attachment-microsoft365.com
@@ -513,8 +513,10 @@ paypalmoneyfree.com
 perfectgiftchoice.life
 ph-whatsapp.com
 photos-instagram.vercel.app
+pi-ogioszenie152063.top
 pivotino.com
 pl-6435523432.shop
+pl-oferta914896.cfd
 pl-offerta-59215-47011-23317-30858.sbs
 plat-forme.com
 platform-kraken.cc
@@ -547,6 +549,7 @@ roblox.com.pt
 roblox.com.ss
 roblox.mw
 rodjagalli.com
+root-binance.cn
 ruddycruzc.github.io
 sa-onedrive.com
 sagers.com
@@ -576,15 +579,14 @@ spotify-client-beta.vercel.app
 spotify-ggx2.onrender.com
 spotify-login-teal.vercel.app
 spotifycareerswebsite.com
+spotifygit.netlify.app
 spotifypremium.sh
 spotifypremiumapk.pk
-spotifypremiumz.net
 ssacffio.com
 ssl.notifice-google.pro
 sslip.io
 sso-auth-login.net
 stagging-server786.com
-start-faq-trezr.pages.dev
 start-trezra-io.pages.dev
 static.notifice-google.pro
 steamcommunity.ing
@@ -621,7 +623,6 @@ trezorsuite-app.gitbook.io
 trezorwlthrds.gitbook.io
 truegamefishing.com
 trust-wallet-eligibility.vercel.app
-trust-wallet-omega.vercel.app
 trustwallet-lime.vercel.app
 trustwallet-tokentwtowner.vercel.app
 trustwalletindia-beta.vercel.app
@@ -629,7 +630,6 @@ tunishopia.tn
 twitterkk.com
 undian-whatsapp58.blogspot.com
 updata.net.cn
-update-netflix.net
 us-coinbase-pro-login.gitbook.io
 us-trezr-start.pages.dev
 usps-delivery-service.duckdns.org
@@ -638,7 +638,6 @@ uspsaunitedworkforce.com
 uspssmartparcellocker.tech
 uspstamps.top
 v0-rebrand-to-coinbase.vercel.app
-v0-trezor-suite-website.vercel.app
 vaultforlegacy.com
 verifica.notifice-google.pro
 verificaordine-vinted.com
@@ -652,7 +651,6 @@ wap--whatsapp.com
 wapstatic--whatsapp.com
 webopens.com
 webpage-edge-start-trezo.pages.dev
-weeblysite.com
 wellsfargo-finance.com
 wellsfargobanking.app
 wellsfargopayments.com
@@ -692,10 +690,10 @@ ytaccounts.notifice-google.pro
 ytopenai.eu.org
 z-facebook.blogspot.com
 z-instagram.blogspot.com
-zakupy.click
 zco.mx
 zda.com
 zeta-facebook.blogspot.com
 zh-google-chrome.com
+zhapp-binance.com.cn
 zya.me
 ınstagram.net
