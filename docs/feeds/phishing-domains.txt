@@ -1,13 +1,12 @@
-# Shabeeh phishing-domain mirror - 696 domains
+# Shabeeh phishing-domain mirror - 699 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2027-01-01T02:51+00:00
+# Updated: 2027-01-01T11:25+00:00
 064951-coinbase.com
 1056804.com
 1lets3.com
 2017-facebook.blogspot.com
 32173-coinbase.com
 838328-coinbase.com
-8i49032f023f-0d129.forum
 a2zapk.co
 a2zapk.dev
 account-apple.app
@@ -19,7 +18,12 @@ adobeinthepalms.com
 agentforce.cc
 alibabacn.cn
 alibabamobaile.ir
+allegro-lokalnie.80a58208d44f1782407e2a4521629661.xyz
+allegro.80a58208d44f1782407e2a4521629661.xyz
 allegro.works
+allegrolokainie.80a58208d44f1782407e2a4521629661.xyz
+allegrolokalne.80a58208d44f1782407e2a4521629661.xyz
+allegrolokalnie.80a58208d44f1782407e2a4521629661.xyz
 amaz0n.com-verification-need-update.162-222-205-219.cpanel.site
 amaz0n.com-verification-need-updateam4r.162-222-205-219.cpanel.site
 amazon-a.com
@@ -91,7 +95,6 @@ chatgptown.cn
 chatgptuser.cloud
 christchapel.org.ng
 click-facebook.blogspot.com
-cloudsign.site
 coinbase-advanced-trial.pages.dev
 coinbase-beryl.vercel.app
 coinbase-connetct.vercel.app
@@ -198,7 +201,6 @@ facebook-services-login.blogspot.com
 facebook-seven-xi.vercel.app
 facebook-six-delta.vercel.app
 facebook-space.blogspot.com
-facebook-support-189876.de
 facebook-system.blogspot.com
 facebook-theta.vercel.app
 facebook-three-xi.vercel.app
@@ -244,7 +246,7 @@ facebooksociallink.blogspot.com
 facebookverifyyouraccount.blogspot.com
 facebookwebsite9.blogspot.com
 fedexairline.shop
-fedexlabelcheck.site
+fedexcoin.com
 fedextrackinc.vercel.app
 findiphone-icloud.com
 findmysystem-icloud.site
@@ -299,6 +301,7 @@ hopkinstrusted-onedrive.com
 hopkintrusted-onedrive.com
 hotmail-two.vercel.app
 hotmail666.com
+hotters24.com
 hsbc-sec.com
 huge-whatsapp.hk.cn
 icloud-a-in.com
@@ -373,7 +376,6 @@ jayaram0550.github.io
 jobson-whatsapp.com
 kata0003.net
 kcucoin-login.gitbook.io
-knoxcloud.tech
 kraken-tor.co.com
 kuc0inlgin5.gitbook.io
 kucoin-referral-code-pt.vercel.app
@@ -482,6 +484,7 @@ new-netflix-eight.vercel.app
 noreply-icloud.app
 oa-binance.cc
 oa-binance.cn
+oa-binance.com
 office365licensingsupport.com
 onedrive-live-shared-folder-attachment-microsoft365.com
 onedrive.business
@@ -516,7 +519,6 @@ photos-instagram.vercel.app
 pi-ogioszenie152063.top
 pivotino.com
 pl-6435523432.shop
-pl-oferta914896.cfd
 pl-offerta-59215-47011-23317-30858.sbs
 plat-forme.com
 platform-kraken.cc
@@ -674,6 +676,7 @@ whatsappzen.com
 wide-whatsapp.hk.cn
 wise-transfer.com
 ww-facebook.blogspot.com
+www-app-google.com
 www-uspstracking.com
 www.www.amazon-signin-update-payment-secure-verify-billing-mainsec.8-219-97-148.cpanel.site
 www.www.dwiylwkp.amazon-signin-update-payment-secure-verify-billing-mainsec.8-219-97-148.cpanel.site
