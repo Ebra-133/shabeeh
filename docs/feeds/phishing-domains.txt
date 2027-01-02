@@ -1,20 +1,16 @@
-# Shabeeh phishing-domain mirror - 686 domains
+# Shabeeh phishing-domain mirror - 681 domains
 # Source: https://phishunt.io/blocklist/domains.txt (CC0 1.0 Universal)
-# Updated: 2027-01-02T01:17+00:00
-064951-coinbase.com
+# Updated: 2027-01-02T09:19+00:00
 1056804.com
 1lets3.com
 2017-facebook.blogspot.com
-32173-coinbase.com
 838328-coinbase.com
 a2zapk.co
 a2zapk.dev
 account-apple.app
 accounts.notifice-google.pro
 add-tx2-kraken.com
-adobe-nruwmnzzfglccuakwftyscfw.pages.dev
 adobegivesthanks.com
-adobeinthepalms.com
 agentforce.cc
 alibabacn.cn
 alibabamobaile.ir
@@ -40,7 +36,6 @@ apk-binance.cc
 app-facebook.vercel.app
 app-whatsapp-hl.com
 app81-facebook.blogspot.com
-appcn-binance.com.cn
 apple-account-check.com
 apple-icloudfind.info
 apple-supporter.com
@@ -116,6 +111,7 @@ coinbaseweb3wallet.com
 com-microsoft-onedrive.ca
 com-microsoftonline-ondrive.ca
 com-onedrive-folder.com
+com-wallet.cc
 connect-trezorr-io-start-us.pages.dev
 content.notifice-google.pro
 correosncr.cc
@@ -144,7 +140,6 @@ ebay-phone-number.blogspot.com
 ebaydess.com
 ebayoverseaonline.shop
 en-trezor-hardware-wallets.pages.dev
-encuestasseleccionadasconrecompensa.lat
 eng-starts-trezor-io.pages.dev
 epicgenetics.com
 epicgtx.com
@@ -282,6 +277,7 @@ googleplaydown.com
 googleplsky.com
 googlerelayinbox.blogspot.com
 googlereuniao.com.br
+googlettp.shop
 googleyahooaol.com
 granometrics.io
 grupodns.com.br
@@ -293,7 +289,6 @@ hk-whatsapp-live.com
 hk-whatsapp-now.com
 hk-whatsapp-talk.com
 home-suite-trezor-io.pages.dev
-homecn-binance.com.cn
 homezh-binance.com.cn
 hopkinstrusted-onedrive.com
 hopkintrusted-onedrive.com
@@ -362,6 +357,7 @@ ionoscloud.com
 ios-binance.cc
 isha-dev.com
 itau-cassino.com
+itau-personnalite.org
 itau-snowy.vercel.app
 itunes-cards.com
 jayaram0550.github.io
@@ -485,6 +481,7 @@ openanthropic.com
 opensea-six.vercel.app
 opensealogin1.blogspot.com
 openseavxr.vercel.app
+order28498.shop
 orientethanol.com
 outlook-notifications.com
 outlook1.cc
@@ -493,7 +490,6 @@ outlookmails.de
 padmaelectricals.com
 page-instagram.vercel.app
 page-kucoin-en-us.typedream.app
-page19529.pro
 pagina-inicial-instagram-anesoledar.vercel.app
 pagina-inicial-instagram.vercel.app
 pagina-instagram.vercel.app
@@ -551,7 +547,6 @@ saque-instagram.com
 satanderconsumers.ca
 scan-whatsapp.com.cn
 schubert-kamphausen.de
-scotiabank-secure.info
 search.er.in
 secure-inbox.com
 securedsupport-coinbase.com
@@ -647,6 +642,7 @@ wellsfargopayments.com
 whats-web-whatsapp.com
 whatsapp-adeline-amara-angelica.vercel.app
 whatsapp-dp-images.in
+whatsapp-message-queue.pages.dev
 whatsapp-verify.blogspot.com
 whatsapp.blogspot.com
 whatsapp.my.canvasite.cn
@@ -684,6 +680,5 @@ zco.mx
 zda.com
 zeta-facebook.blogspot.com
 zh-google-chrome.com
-zhapp-binance.com.cn
 zya.me
 ınstagram.net
